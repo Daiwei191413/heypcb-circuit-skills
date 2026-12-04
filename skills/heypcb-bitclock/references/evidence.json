@@ -1,0 +1,1599 @@
+{
+  "board": "canary.kicad_pcb",
+  "copper_layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+  ],
+  "footprints": [
+    {
+      "ref": "C10",
+      "value": "4.7µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        68.44375,
+        72.35
+      ],
+      "pads": {
+        "1": "/Display Port/D_VGH_BD",
+        "2": "/Display Port/D_VGL_PD"
+      }
+    },
+    {
+      "ref": "R10",
+      "value": "0Ω",
+      "side": "F.Cu",
+      "xy_mm": [
+        88.0,
+        64.0
+      ],
+      "pads": {
+        "1": "/USB/USB_D+",
+        "2": "/D+"
+      }
+    },
+    {
+      "ref": "G***",
+      "value": "LOGO",
+      "side": "F.Cu",
+      "xy_mm": [
+        58.5,
+        52.5
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "C7",
+      "value": "10pF",
+      "side": "F.Cu",
+      "xy_mm": [
+        115.5,
+        74.0
+      ],
+      "pads": {
+        "1": "/BOOT",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "L1",
+      "value": "600mA 10uH ±20% SPH3010H100MT",
+      "side": "F.Cu",
+      "xy_mm": [
+        68.75,
+        69.75
+      ],
+      "pads": {
+        "1": "+3.3V",
+        "2": "/Display Port/D_VGH_BD"
+      }
+    },
+    {
+      "ref": "TP7",
+      "value": "TestPoint",
+      "side": "F.Cu",
+      "xy_mm": [
+        82.0,
+        58.5
+      ],
+      "pads": {
+        "1": "/D-"
+      }
+    },
+    {
+      "ref": "TP10",
+      "value": "TestPoint",
+      "side": "F.Cu",
+      "xy_mm": [
+        66.5,
+        88.0
+      ],
+      "pads": {
+        "1": "/D_DC"
+      }
+    },
+    {
+      "ref": "C5",
+      "value": "10µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        105.0,
+        52.25
+      ],
+      "pads": {
+        "1": "+3.3V",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "TP1",
+      "value": "TestPoint",
+      "side": "F.Cu",
+      "xy_mm": [
+        101.0,
+        64.0
+      ],
+      "pads": {
+        "1": "+5V"
+      }
+    },
+    {
+      "ref": "D1",
+      "value": "KT-0603R",
+      "side": "F.Cu",
+      "xy_mm": [
+        100.5,
+        69.5
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "/LED_R"
+      }
+    },
+    {
+      "ref": "R6",
+      "value": "470mΩ",
+      "side": "F.Cu",
+      "xy_mm": [
+        68.44375,
+        77.35
+      ],
+      "pads": {
+        "1": "/Display Port/D_RESE",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C25",
+      "value": "1µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        76.5,
+        68.5
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "+3.3V"
+      }
+    },
+    {
+      "ref": "R4",
+      "value": "5.1kΩ",
+      "side": "F.Cu",
+      "xy_mm": [
+        106.0,
+        65.5
+      ],
+      "pads": {
+        "1": "/I2C_SDA",
+        "2": "+3.3V"
+      }
+    },
+    {
+      "ref": "TP11",
+      "value": "TestPoint",
+      "side": "F.Cu",
+      "xy_mm": [
+        66.5,
+        84.0
+      ],
+      "pads": {
+        "1": "/SPI_SCL"
+      }
+    },
+    {
+      "ref": "TP5",
+      "value": "TestPoint",
+      "side": "F.Cu",
+      "xy_mm": [
+        86.5,
+        88.0
+      ],
+      "pads": {
+        "1": "/I2C_SCL"
+      }
+    },
+    {
+      "ref": "SW1",
+      "value": "SW_Push",
+      "side": "F.Cu",
+      "xy_mm": [
+        102.0,
+        77.5
+      ],
+      "pads": {
+        "1": "/CHIP_EN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "TP4",
+      "value": "TestPoint",
+      "side": "F.Cu",
+      "xy_mm": [
+        81.5,
+        88.0
+      ],
+      "pads": {
+        "1": "/I2C_SDA"
+      }
+    },
+    {
+      "ref": "D9",
+      "value": "1N5819HW-7-F",
+      "side": "F.Cu",
+      "xy_mm": [
+        94.25,
+        68.0
+      ],
+      "pads": {
+        "1": "+5V",
+        "2": "VBUS"
+      }
+    },
+    {
+      "ref": "C1",
+      "value": "1µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        96.5,
+        64.3875
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "+5V"
+      }
+    },
+    {
+      "ref": "C18",
+      "value": "10µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        115.5,
+        89.0
+      ],
+      "pads": {
+        "1": "+3.3V",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R3",
+      "value": "470R",
+      "side": "F.Cu",
+      "xy_mm": [
+        93.0375,
+        56.5
+      ],
+      "pads": {
+        "1": "+3.3V",
+        "2": "/LED_Y"
+      }
+    },
+    {
+      "ref": "U4",
+      "value": "SCD40-D-R2",
+      "side": "F.Cu",
+      "xy_mm": [
+        109.0,
+        90.85
+      ],
+      "pads": {
+        "6": "GND",
+        "7": "+3.3V",
+        "9": "/I2C_SCL",
+        "10": "/I2C_SDA",
+        "19": "+3.3V",
+        "20": "GND",
+        "21": "GND"
+      }
+    },
+    {
+      "ref": "TP3",
+      "value": "TestPoint",
+      "side": "F.Cu",
+      "xy_mm": [
+        86.5,
+        84.0
+      ],
+      "pads": {
+        "1": "GND"
+      }
+    },
+    {
+      "ref": "R5",
+      "value": "5.1kΩ",
+      "side": "F.Cu",
+      "xy_mm": [
+        112.5,
+        71.5
+      ],
+      "pads": {
+        "1": "/I2C_SCL",
+        "2": "+3.3V"
+      }
+    },
+    {
+      "ref": "C17",
+      "value": "1µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        66.75,
+        65.25
+      ],
+      "pads": {
+        "1": "/Display Port/D_VDDD",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "TP9",
+      "value": "TestPoint",
+      "side": "F.Cu",
+      "xy_mm": [
+        71.5,
+        84.0
+      ],
+      "pads": {
+        "1": "/SPI_CS_DISP"
+      }
+    },
+    {
+      "ref": "C20",
+      "value": "1µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        86.75,
+        94.0
+      ],
+      "pads": {
+        "1": "/Sensors/SGP4X_VDD",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C14",
+      "value": "1µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        66.75,
+        62.25
+      ],
+      "pads": {
+        "1": "/Display Port/D_VDL",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C15",
+      "value": "1µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        66.75,
+        63.25
+      ],
+      "pads": {
+        "1": "/Display Port/D_VGH",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "D8",
+      "value": "LESD5D5.0CT1G",
+      "side": "F.Cu",
+      "xy_mm": [
+        90.0,
+        68.75
+      ],
+      "pads": {
+        "1": "/USB/USB_D-",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C2",
+      "value": "1µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        105.52,
+        55.5
+      ],
+      "pads": {
+        "1": "/CHIP_EN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "D5",
+      "value": "1N5819HW-7-F",
+      "side": "F.Cu",
+      "xy_mm": [
+        74.85,
+        59.5
+      ],
+      "pads": {
+        "1": "/Display Port/D_VGH",
+        "2": "/Display Port/D_VGH_BD"
+      }
+    },
+    {
+      "ref": "Q1",
+      "value": "AO3400A",
+      "side": "F.Cu",
+      "xy_mm": [
+        68.44375,
+        74.85
+      ],
+      "pads": {
+        "1": "/Display Port/D_GDR",
+        "2": "/Display Port/D_RESE",
+        "3": "/Display Port/D_VGH_BD"
+      }
+    },
+    {
+      "ref": "C16",
+      "value": "1µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        66.75,
+        64.25
+      ],
+      "pads": {
+        "1": "/Display Port/D_VDH",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R1",
+      "value": "10kΩ",
+      "side": "F.Cu",
+      "xy_mm": [
+        105.5,
+        54.5
+      ],
+      "pads": {
+        "1": "+3.3V",
+        "2": "/CHIP_EN"
+      }
+    },
+    {
+      "ref": "D6",
+      "value": "LESD5D5.0CT1G",
+      "side": "F.Cu",
+      "xy_mm": [
+        92.0,
+        68.7
+      ],
+      "pads": {
+        "1": "VBUS",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C13",
+      "value": "1µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        66.75,
+        61.25
+      ],
+      "pads": {
+        "1": "/Display Port/D_VGL",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "U2",
+      "value": "ESP32-S3-WROOM-1-N8",
+      "side": "F.Cu",
+      "xy_mm": [
+        117.0,
+        59.75
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "+3.3V",
+        "3": "/CHIP_EN",
+        "4": "/D_BUSY_N",
+        "5": "/D_RST_N",
+        "6": "/SPI_SCL",
+        "7": "/D_DC",
+        "8": "unconnected-(U2-GPIO15/U0RTS/ADC2_CH4/XTAL_32K_P-Pad8)",
+        "9": "unconnected-(U2-GPIO16/U0CTS/ADC2_CH5/XTAL_32K_N-Pad9)",
+        "10": "unconnected-(U2-GPIO17/U1TXD/ADC2_CH6-Pad10)",
+        "11": "unconnected-(U2-GPIO18/U1RXD/ADC2_CH7/CLK_OUT3-Pad11)",
+        "12": "/I2C_SDA",
+        "13": "/D-",
+        "14": "/D+",
+        "15": "unconnected-(U2-GPIO3/TOUCH3/ADC1_CH2-Pad15)",
+        "16": "unconnected-(U2-GPIO46-Pad16)",
+        "17": "/I2C_SCL",
+        "18": "/SPI_CS_DISP",
+        "19": "/SPI_CS_BMV",
+        "20": "/BMV_IRQ1",
+        "21": "/BMV_IRQ2",
+        "22": "unconnected-(U2-GPIO14/TOUCH14/ADC2_CH3/FSPIWP/FSPIDQS/SUBSPIWP-Pad22)",
+        "23": "unconnected-(U2-GPIO21-Pad23)",
+        "24": "unconnected-(U2-GPIO47/SPICLK_P/SUBSPICLK_P_DIFF-Pad24)",
+        "25": "unconnected-(U2-GPIO48/SPICLK_N/SUBSPICLK_N_DIFF-Pad25)",
+        "26": "unconnected-(U2-GPIO45-Pad26)",
+        "27": "/BOOT",
+        "28": "unconnected-(U2-SPIIO6/GPIO35/FSPID/SUBSPID-Pad28)",
+        "29": "unconnected-(U2-SPIIO7/GPIO36/FSPICLK/SUBSPICLK-Pad29)",
+        "30": "unconnected-(U2-SPIDQS/GPIO37/FSPIQ/SUBSPIQ-Pad30)",
+        "31": "unconnected-(U2-GPIO38/FSPIWP/SUBSPIWP-Pad31)",
+        "32": "unconnected-(U2-MTCK/GPIO39/CLK_OUT3/SUBSPICS1-Pad32)",
+        "33": "unconnected-(U2-MTDO/GPIO40/CLK_OUT2-Pad33)",
+        "34": "unconnected-(U2-MTDI/GPIO41/CLK_OUT1-Pad34)",
+        "35": "unconnected-(U2-MTMS/GPIO42-Pad35)",
+        "36": "unconnected-(U2-U0RXD/GPIO44/CLK_OUT2-Pad36)",
+        "37": "unconnected-(U2-U0TXD/GPIO43/CLK_OUT1-Pad37)",
+        "38": "/SPI_MISO",
+        "39": "/SPI_MOSI",
+        "40": "GND",
+        "41": "GND"
+      }
+    },
+    {
+      "ref": "C21",
+      "value": "1µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        91.25,
+        95.0
+      ],
+      "pads": {
+        "1": "+3.3V",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "D4",
+      "value": "1N5819HW-7-F",
+      "side": "F.Cu",
+      "xy_mm": [
+        74.85,
+        56.5
+      ],
+      "pads": {
+        "1": "/Display Port/D_VGL_PD",
+        "2": "/Display Port/D_VGL"
+      }
+    },
+    {
+      "ref": "TP2",
+      "value": "TestPoint",
+      "side": "F.Cu",
+      "xy_mm": [
+        81.5,
+        84.0
+      ],
+      "pads": {
+        "1": "+3.3V"
+      }
+    },
+    {
+      "ref": "D2",
+      "value": "19-213/Y2C-CQ2R2L/3T(CY)",
+      "side": "F.Cu",
+      "xy_mm": [
+        96.0,
+        56.5
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "/LED_Y"
+      }
+    },
+    {
+      "ref": "SW2",
+      "value": "SW_Push",
+      "side": "F.Cu",
+      "xy_mm": [
+        112.0,
+        77.5
+      ],
+      "pads": {
+        "1": "/BOOT",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "TP12",
+      "value": "TestPoint",
+      "side": "F.Cu",
+      "xy_mm": [
+        76.5,
+        84.0
+      ],
+      "pads": {
+        "1": "/SPI_MOSI"
+      }
+    },
+    {
+      "ref": "J1",
+      "value": "FH34SRJ-24S-0.5SH",
+      "side": "F.Cu",
+      "xy_mm": [
+        63.5,
+        67.3
+      ],
+      "pads": {
+        "1": "unconnected-(J1-NC-Pad1)",
+        "2": "/Display Port/D_GDR",
+        "3": "/Display Port/D_RESE",
+        "4": "unconnected-(J1-NC-Pad4)",
+        "5": "/Display Port/D_VDHR",
+        "6": "unconnected-(J1-NC-Pad6)",
+        "7": "unconnected-(J1-NC-Pad7)",
+        "8": "GND",
+        "9": "/D_BUSY_N",
+        "10": "/D_RST_N",
+        "11": "/D_DC",
+        "12": "/SPI_CS_DISP",
+        "13": "/SPI_SCL",
+        "14": "/SPI_MOSI",
+        "15": "+3.3V",
+        "16": "+3.3V",
+        "17": "GND",
+        "18": "/Display Port/D_VDDD",
+        "19": "unconnected-(J1-NC-Pad19)",
+        "20": "/Display Port/D_VDH",
+        "21": "/Display Port/D_VGH",
+        "22": "/Display Port/D_VDL",
+        "23": "/Display Port/D_VGL",
+        "24": "/Display Port/D_VCOM",
+        "S": "GND"
+      }
+    },
+    {
+      "ref": "J4",
+      "value": "TYPE-C 16PLC-H10.0",
+      "side": "F.Cu",
+      "xy_mm": [
+        89.0,
+        74.0
+      ],
+      "pads": {
+        "A1": "GND",
+        "A4": "VBUS",
+        "A5": "/USB/CC1",
+        "A6": "/USB/USB_D+",
+        "A7": "/USB/USB_D-",
+        "A8": "unconnected-(J4-SBU1-PadA8)",
+        "A9": "VBUS",
+        "A12": "GND",
+        "B1": "GND",
+        "B4": "VBUS",
+        "B5": "/USB/CC2",
+        "B6": "/USB/USB_D+",
+        "B7": "/USB/USB_D-",
+        "B8": "unconnected-(J4-SBU2-PadB8)",
+        "B9": "VBUS",
+        "B12": "GND",
+        "S1": "GND"
+      }
+    },
+    {
+      "ref": "R11",
+      "value": "0Ω",
+      "side": "F.Cu",
+      "xy_mm": [
+        90.0,
+        64.0
+      ],
+      "pads": {
+        "1": "/USB/USB_D-",
+        "2": "/D-"
+      }
+    },
+    {
+      "ref": "R7",
+      "value": "4.7Ω",
+      "side": "F.Cu",
+      "xy_mm": [
+        89.5,
+        92.25
+      ],
+      "pads": {
+        "1": "+3.3V",
+        "2": "/Sensors/SGP4X_VDD"
+      }
+    },
+    {
+      "ref": "C19",
+      "value": "100nF",
+      "side": "F.Cu",
+      "xy_mm": [
+        66.75,
+        95.25
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "+3.3V"
+      }
+    },
+    {
+      "ref": "C8",
+      "value": "100nF",
+      "side": "F.Cu",
+      "xy_mm": [
+        66.75,
+        66.25
+      ],
+      "pads": {
+        "1": "+3.3V",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "U5",
+      "value": "SHT40-AD1B-R2",
+      "side": "F.Cu",
+      "xy_mm": [
+        64.75,
+        95.25
+      ],
+      "pads": {
+        "1": "/I2C_SDA",
+        "2": "/I2C_SCL",
+        "3": "+3.3V",
+        "4": "GND"
+      }
+    },
+    {
+      "ref": "C22",
+      "value": "1µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        84.0,
+        68.0
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "+3.3V"
+      }
+    },
+    {
+      "ref": "C4",
+      "value": "100nF",
+      "side": "F.Cu",
+      "xy_mm": [
+        106.5,
+        52.25
+      ],
+      "pads": {
+        "1": "+3.3V",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C12",
+      "value": "1µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        66.75,
+        60.25
+      ],
+      "pads": {
+        "1": "/Display Port/D_VCOM",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C3",
+      "value": "2.2µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        96.0,
+        60.1375
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "+3.3V"
+      }
+    },
+    {
+      "ref": "R12",
+      "value": "10kΩ",
+      "side": "F.Cu",
+      "xy_mm": [
+        123.75,
+        71.5
+      ],
+      "pads": {
+        "1": "/BOOT",
+        "2": "+3.3V"
+      }
+    },
+    {
+      "ref": "C26",
+      "value": "22pF",
+      "side": "F.Cu",
+      "xy_mm": [
+        88.0,
+        62.0
+      ],
+      "pads": {
+        "1": "/D+",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C9",
+      "value": "1µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        66.75,
+        67.25
+      ],
+      "pads": {
+        "1": "+3.3V",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "U1",
+      "value": "TLV76733DRVT",
+      "side": "F.Cu",
+      "xy_mm": [
+        96.0,
+        62.3875
+      ],
+      "pads": {
+        "1": "+3.3V",
+        "2": "+3.3V",
+        "3": "GND",
+        "4": "+5V",
+        "5": "GND",
+        "6": "+5V",
+        "7": "GND"
+      }
+    },
+    {
+      "ref": "TP6",
+      "value": "TestPoint",
+      "side": "F.Cu",
+      "xy_mm": [
+        82.0,
+        62.5
+      ],
+      "pads": {
+        "1": "/D+"
+      }
+    },
+    {
+      "ref": "C24",
+      "value": "1µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        75.5,
+        68.5
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "+3.3V"
+      }
+    },
+    {
+      "ref": "TP13",
+      "value": "TestPoint",
+      "side": "F.Cu",
+      "xy_mm": [
+        76.5,
+        88.0
+      ],
+      "pads": {
+        "1": "/SPI_MISO"
+      }
+    },
+    {
+      "ref": "TP8",
+      "value": "TestPoint",
+      "side": "F.Cu",
+      "xy_mm": [
+        71.5,
+        88.0
+      ],
+      "pads": {
+        "1": "/SPI_CS_BMV"
+      }
+    },
+    {
+      "ref": "D7",
+      "value": "LESD5D5.0CT1G",
+      "side": "F.Cu",
+      "xy_mm": [
+        88.0,
+        68.75
+      ],
+      "pads": {
+        "1": "/USB/USB_D+",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R2",
+      "value": "1k",
+      "side": "F.Cu",
+      "xy_mm": [
+        100.5,
+        71.5
+      ],
+      "pads": {
+        "1": "+5V",
+        "2": "/LED_R"
+      }
+    },
+    {
+      "ref": "J3",
+      "value": "TYPE-C16PIN",
+      "side": "F.Cu",
+      "xy_mm": [
+        124.105,
+        78.3
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "GND",
+        "3": "GND",
+        "4": "GND",
+        "A1B12": "GND",
+        "A4B9": "VBUS",
+        "A5": "/USB/CC1",
+        "A6": "/USB/USB_D+",
+        "A7": "/USB/USB_D-",
+        "A8": "unconnected-(J3-SBU1-PadA8)",
+        "B1A12": "GND",
+        "B4A9": "VBUS",
+        "B5": "/USB/CC2",
+        "B6": "/USB/USB_D+",
+        "B7": "/USB/USB_D-",
+        "B8": "unconnected-(J3-SBU2-PadB8)"
+      }
+    },
+    {
+      "ref": "C11",
+      "value": "1µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        66.25,
+        70.5
+      ],
+      "pads": {
+        "1": "/Display Port/D_VDHR",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C27",
+      "value": "22pF",
+      "side": "F.Cu",
+      "xy_mm": [
+        90.0,
+        62.0
+      ],
+      "pads": {
+        "1": "/D-",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R9",
+      "value": "5.1kΩ",
+      "side": "F.Cu",
+      "xy_mm": [
+        90.5,
+        78.0
+      ],
+      "pads": {
+        "1": "/USB/CC2",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R8",
+      "value": "5.1kΩ",
+      "side": "F.Cu",
+      "xy_mm": [
+        88.0,
+        78.0
+      ],
+      "pads": {
+        "1": "/USB/CC1",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "J2",
+      "value": "ECT818001568",
+      "side": "F.Cu",
+      "xy_mm": [
+        80.0,
+        68.4
+      ],
+      "pads": {
+        "1": "+3.3V",
+        "2": "GND",
+        "3": "+3.3V",
+        "4": "/SPI_CS_BMV",
+        "5": "/SPI_MOSI",
+        "6": "/SPI_SCL",
+        "7": "GND",
+        "8": "+3.3V",
+        "9": "GND",
+        "10": "+3.3V",
+        "11": "/SPI_MISO",
+        "12": "/BMV_IRQ2",
+        "13": "/BMV_IRQ1",
+        "14": "GND",
+        "15": "GND"
+      }
+    },
+    {
+      "ref": "U3",
+      "value": "SGP41-D-R4",
+      "side": "F.Cu",
+      "xy_mm": [
+        89.0,
+        94.75
+      ],
+      "pads": {
+        "1": "/Sensors/SGP4X_VDD",
+        "2": "GND",
+        "3": "/I2C_SDA",
+        "4": "GND",
+        "5": "+3.3V",
+        "6": "/I2C_SCL",
+        "7": "GND"
+      }
+    },
+    {
+      "ref": "C23",
+      "value": "1µF",
+      "side": "F.Cu",
+      "xy_mm": [
+        84.0,
+        66.5
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "+3.3V"
+      }
+    },
+    {
+      "ref": "D3",
+      "value": "1N5819HW-7-F",
+      "side": "F.Cu",
+      "xy_mm": [
+        78.6,
+        59.75
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "/Display Port/D_VGL_PD"
+      }
+    },
+    {
+      "ref": "EINK1",
+      "value": "EInk_Display_2.71_E2271KS0C1",
+      "side": "B.Cu",
+      "xy_mm": [
+        86.25,
+        74.0
+      ],
+      "pads": {}
+    }
+  ],
+  "routes": {
+    "GND": {
+      "tracks": 105,
+      "vias": 77,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3,
+        0.5
+      ]
+    },
+    "/CHIP_EN": {
+      "tracks": 14,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/BOOT": {
+      "tracks": 8,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "+5V": {
+      "tracks": 16,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3
+      ]
+    },
+    "VBUS": {
+      "tracks": 29,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3
+      ]
+    },
+    "/D+": {
+      "tracks": 22,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.278638
+      ]
+    },
+    "/D-": {
+      "tracks": 18,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.278638
+      ]
+    },
+    "/D_RST_N": {
+      "tracks": 13,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/D_BUSY_N": {
+      "tracks": 13,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/Sensors/SGP4X_VDD": {
+      "tracks": 4,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/Display Port/D_VCOM": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3
+      ]
+    },
+    "/Display Port/D_VGL": {
+      "tracks": 7,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3
+      ]
+    },
+    "/Display Port/D_VDL": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3
+      ]
+    },
+    "/Display Port/D_VGH": {
+      "tracks": 9,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3
+      ]
+    },
+    "/Display Port/D_VDH": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3
+      ]
+    },
+    "/Display Port/D_VDDD": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3
+      ]
+    },
+    "+3.3V": {
+      "tracks": 76,
+      "vias": 19,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3,
+        0.5
+      ]
+    },
+    "/Display Port/D_RESE": {
+      "tracks": 7,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/Display Port/D_GDR": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/Display Port/D_VGH_BD": {
+      "tracks": 6,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3
+      ]
+    },
+    "/Display Port/D_VGL_PD": {
+      "tracks": 7,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3
+      ]
+    },
+    "/LED_R": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/LED_Y": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/Display Port/D_VDHR": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3
+      ]
+    },
+    "/USB/USB_D+": {
+      "tracks": 35,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.278638
+      ]
+    },
+    "/USB/USB_D-": {
+      "tracks": 33,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.278638
+      ]
+    },
+    "/USB/CC1": {
+      "tracks": 17,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/USB/CC2": {
+      "tracks": 11,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/SPI_MOSI": {
+      "tracks": 27,
+      "vias": 5,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/SPI_MISO": {
+      "tracks": 24,
+      "vias": 4,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/BMV_IRQ1": {
+      "tracks": 15,
+      "vias": 4,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/BMV_IRQ2": {
+      "tracks": 10,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/SPI_SCL": {
+      "tracks": 20,
+      "vias": 3,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/SPI_CS_BMV": {
+      "tracks": 24,
+      "vias": 4,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/SPI_CS_DISP": {
+      "tracks": 23,
+      "vias": 6,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/D_DC": {
+      "tracks": 23,
+      "vias": 4,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/I2C_SDA": {
+      "tracks": 32,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/I2C_SCL": {
+      "tracks": 31,
+      "vias": 5,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    }
+  },
+  "zones": [
+    {
+      "net": "",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": true
+    },
+    {
+      "net": "+5V",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "VBUS",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "+3.3V",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": true
+    },
+    {
+      "net": "+3.3V",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": true
+    },
+    {
+      "net": "",
+      "layers": [
+        "F.Cu",
+        "In1.Cu",
+        "In2.Cu",
+        "B.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "",
+      "layers": [
+        "F.Cu",
+        "In1.Cu",
+        "In2.Cu",
+        "B.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "F&B.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "In1.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "+3.3V",
+      "layers": [
+        "In2.Cu"
+      ],
+      "rule_area": false
+    }
+  ],
+  "edge_control_point_span_mm": [
+    78.0,
+    48.0
+  ],
+  "netlist_compare_2plus": {
+    "sch": 38,
+    "pcb": 38,
+    "shared": 38,
+    "schematic_only": [],
+    "pcb_only": []
+  }
+}

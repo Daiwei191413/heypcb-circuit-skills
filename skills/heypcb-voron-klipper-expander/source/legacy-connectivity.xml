@@ -1,0 +1,236 @@
+<?xml version='1.0' encoding='utf-8'?>
+<export generator="legacy-connectivity from source wires, symbol transforms and cache pins">
+  <nets>
+    <net name="SDA">
+      <node ref="J2" pin="2" />
+      <node ref="R5" pin="1" />
+      <node ref="U1" pin="2" />
+    </net>
+    <net name="SCL">
+      <node ref="J2" pin="3" />
+      <node ref="R4" pin="1" />
+      <node ref="U1" pin="3" />
+    </net>
+    <net name="wire-2">
+      <node ref="U2" pin="4" />
+    </net>
+    <net name="PWM0">
+      <node ref="R11" pin="1" />
+      <node ref="R7" pin="1" />
+      <node ref="U1" pin="6" />
+    </net>
+    <net name="PWM1">
+      <node ref="R12" pin="1" />
+      <node ref="R8" pin="1" />
+      <node ref="U1" pin="7" />
+    </net>
+    <net name="PWM2">
+      <node ref="R13" pin="1" />
+      <node ref="R9" pin="1" />
+      <node ref="U1" pin="8" />
+    </net>
+    <net name="T1">
+      <node ref="C6" pin="2" />
+      <node ref="J9" pin="2" />
+      <node ref="R17" pin="1" />
+      <node ref="U1" pin="11" />
+    </net>
+    <net name="T0">
+      <node ref="C5" pin="2" />
+      <node ref="J8" pin="2" />
+      <node ref="R16" pin="1" />
+      <node ref="U1" pin="12" />
+    </net>
+    <net name="BOOT0">
+      <node ref="J7" pin="2" />
+      <node ref="R1" pin="2" />
+      <node ref="U1" pin="1" />
+    </net>
+    <net name="LED">
+      <node ref="D1" pin="1" />
+      <node ref="U1" pin="10" />
+    </net>
+    <net name="wire-10">
+      <node ref="D1" pin="2" />
+      <node ref="R3" pin="1" />
+    </net>
+    <net name="+3V3">
+      <node ref="C1" pin="2" />
+      <node ref="C3" pin="2" />
+      <node ref="C4" pin="2" />
+      <node ref="J12" pin="2" />
+      <node ref="J2" pin="1" />
+      <node ref="J7" pin="1" />
+      <node ref="R16" pin="2" />
+      <node ref="R17" pin="2" />
+      <node ref="R2" pin="1" />
+      <node ref="R3" pin="2" />
+      <node ref="R4" pin="2" />
+      <node ref="R5" pin="2" />
+      <node ref="R6" pin="2" />
+      <node ref="U1" pin="16" />
+      <node ref="U1" pin="5" />
+      <node ref="U2" pin="5" />
+    </net>
+    <net name="VBUS">
+      <node ref="C2" pin="2" />
+      <node ref="J1" pin="1" />
+      <node ref="R21" pin="2" />
+      <node ref="U2" pin="1" />
+      <node ref="U2" pin="3" />
+      <node ref="U3" pin="5" />
+    </net>
+    <net name="wire-13">
+      <node ref="D6" pin="2" />
+      <node ref="R21" pin="1" />
+    </net>
+    <net name="D+">
+      <node ref="J1" pin="3" />
+      <node ref="U1" pin="18" />
+    </net>
+    <net name="D-">
+      <node ref="J1" pin="2" />
+      <node ref="U1" pin="17" />
+    </net>
+    <net name="wire-16">
+      <node ref="D7" pin="2" />
+      <node ref="R22" pin="1" />
+    </net>
+    <net name="GND">
+      <node ref="C1" pin="1" />
+      <node ref="C2" pin="1" />
+      <node ref="C3" pin="1" />
+      <node ref="C4" pin="1" />
+      <node ref="C5" pin="1" />
+      <node ref="C6" pin="1" />
+      <node ref="D6" pin="1" />
+      <node ref="D7" pin="1" />
+      <node ref="J1" pin="4" />
+      <node ref="J1" pin="5" />
+      <node ref="J1" pin="6" />
+      <node ref="J11" pin="3" />
+      <node ref="J12" pin="3" />
+      <node ref="J2" pin="4" />
+      <node ref="J5" pin="1" />
+      <node ref="J8" pin="1" />
+      <node ref="J9" pin="1" />
+      <node ref="Q1" pin="2" />
+      <node ref="Q2" pin="2" />
+      <node ref="Q3" pin="2" />
+      <node ref="Q4" pin="2" />
+      <node ref="R1" pin="1" />
+      <node ref="R11" pin="2" />
+      <node ref="R12" pin="2" />
+      <node ref="R13" pin="2" />
+      <node ref="R14" pin="2" />
+      <node ref="SW2" pin="1" />
+      <node ref="U1" pin="15" />
+      <node ref="U2" pin="2" />
+      <node ref="U3" pin="3" />
+    </net>
+    <net name="GPIO">
+      <node ref="J12" pin="1" />
+      <node ref="U1" pin="13" />
+    </net>
+    <net name="Vin">
+      <node ref="F1" pin="1" />
+      <node ref="J6" pin="1" />
+      <node ref="J6" pin="3" />
+      <node ref="J6" pin="5" />
+      <node ref="J6" pin="7" />
+      <node ref="R15" pin="1" />
+      <node ref="R18" pin="1" />
+      <node ref="R19" pin="1" />
+      <node ref="R20" pin="1" />
+      <node ref="R22" pin="2" />
+    </net>
+    <net name="SWDIO">
+      <node ref="J4" pin="1" />
+      <node ref="U1" pin="19" />
+    </net>
+    <net name="SWDCLK">
+      <node ref="J4" pin="2" />
+      <node ref="R6" pin="1" />
+      <node ref="U1" pin="20" />
+    </net>
+    <net name="~RESET">
+      <node ref="J4" pin="3" />
+      <node ref="R2" pin="2" />
+      <node ref="SW2" pin="2" />
+      <node ref="U1" pin="4" />
+    </net>
+    <net name="Neopixel">
+      <node ref="U1" pin="14" />
+      <node ref="U3" pin="2" />
+    </net>
+    <net name="wire-24">
+      <node ref="J10" pin="1" />
+      <node ref="J11" pin="1" />
+    </net>
+    <net name="wire-25">
+      <node ref="J11" pin="2" />
+      <node ref="U3" pin="4" />
+    </net>
+    <net name="Mosfet0">
+      <node ref="D2" pin="1" />
+      <node ref="J6" pin="2" />
+      <node ref="Q1" pin="3" />
+    </net>
+    <net name="Mosfet1">
+      <node ref="D3" pin="1" />
+      <node ref="J6" pin="4" />
+      <node ref="Q2" pin="3" />
+    </net>
+    <net name="Mosfet2">
+      <node ref="D4" pin="1" />
+      <node ref="J6" pin="6" />
+      <node ref="Q3" pin="3" />
+    </net>
+    <net name="Mosfet3">
+      <node ref="D5" pin="1" />
+      <node ref="J6" pin="8" />
+      <node ref="Q4" pin="3" />
+    </net>
+    <net name="wire-30">
+      <node ref="D2" pin="2" />
+      <node ref="R15" pin="2" />
+    </net>
+    <net name="wire-31">
+      <node ref="D3" pin="2" />
+      <node ref="R18" pin="2" />
+    </net>
+    <net name="wire-32">
+      <node ref="D4" pin="2" />
+      <node ref="R19" pin="2" />
+    </net>
+    <net name="wire-33">
+      <node ref="D5" pin="2" />
+      <node ref="R20" pin="2" />
+    </net>
+    <net name="wire-34">
+      <node ref="F1" pin="2" />
+      <node ref="J5" pin="2" />
+    </net>
+    <net name="PWM3">
+      <node ref="R10" pin="1" />
+      <node ref="R14" pin="1" />
+      <node ref="U1" pin="9" />
+    </net>
+    <net name="wire-36">
+      <node ref="Q1" pin="1" />
+      <node ref="R7" pin="2" />
+    </net>
+    <net name="wire-37">
+      <node ref="Q2" pin="1" />
+      <node ref="R8" pin="2" />
+    </net>
+    <net name="wire-38">
+      <node ref="Q3" pin="1" />
+      <node ref="R9" pin="2" />
+    </net>
+    <net name="wire-39">
+      <node ref="Q4" pin="1" />
+      <node ref="R10" pin="2" />
+    </net>
+  </nets>
+</export>

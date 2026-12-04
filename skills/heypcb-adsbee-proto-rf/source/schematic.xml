@@ -1,0 +1,817 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>D:\Codex\Projects\HeyPCB-Circuit-World\references\heypcb-adsbee-proto-rf\proto_ads_bee_rf_board.kicad_sch</source>
+    <date>2026-11-29T15:19:00</date>
+    <tool>Eeschema 10.0.7</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>proto_ads_bee_rf_board.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>22nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ba689c9b-a4d2-4cd4-83d5-636e2d745b92</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bbf4b9af-56f9-432d-b5a5-4af4ca8152e5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>39pF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1c30e9da-b788-454d-a25d-ebc2d1343dea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>39pF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>76bae328-c82c-4fd9-a022-710f8f73774e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>39pF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4d5ce08f-4e0f-428d-9fcf-e053cd5d25ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>72263c90-5bcb-4738-845b-e3ab0da4ed7e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb2b5c45-62a8-4b02-9f38-a85e4c170f8c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>39pF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>63bbcedb-5611-46b3-9115-a390d2e9e323</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>40V 1A</value>
+      <footprint>Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="MPN">1N5819</field>
+        <field name="Footprint">Diode_THT:D_DO-41_SOD81_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="MPN" value="1N5819"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3b6ab3f0-d8eb-4bdf-9d1a-c346aebdf85d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="GRAPHIC1">
+      <value>Graphic</value>
+      <footprint>Custom_Graphic:bird_with_pants_small_flipped</footprint>
+      <fields>
+        <field name="MPN"/>
+        <field name="Standard Cost"/>
+        <field name="Footprint">Custom_Graphic:bird_with_pants_small_flipped</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Custom_Placeholder" part="Graphic" description="Placeholder for silkscreen graphic to be included on PCB."/>
+      <property name="MPN" value=""/>
+      <property name="Standard Cost" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6474370c-2271-4645-9cd3-ece2cd989617</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H1">
+      <value>MountingHole</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>80986799-ed09-4fcf-bd7f-ccb5e29dbade</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H2">
+      <value>MountingHole</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d313ef04-5f77-4a02-a834-b56bf951299f</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H3">
+      <value>MountingHole</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>51b27f7b-fce4-4b1c-b144-418a98a4ecc7</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H4">
+      <value>MountingHole</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3ecbdad0-d738-477b-a7dd-48590df7b23d</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>Conn_Coaxial</value>
+      <footprint>Custom_Connector_Coaxial:SMA_Amphenol_132289_EdgeMount</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">132289</field>
+        <field name="Standard Cost">1.00</field>
+        <field name="Footprint">Custom_Connector_Coaxial:SMA_Amphenol_132289_EdgeMount</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="Conn_Coaxial" description="coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"/>
+      <property name="MPN" value="132289"/>
+      <property name="Standard Cost" value="1.00"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="BNC SMA SMB SMC LEMO coaxial connector CINCH RCA"/>
+      <property name="ki_fp_filters" value="*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4de444fa-0317-41a6-b985-8faffe096818</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>Conn_01x02_Male</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x02_Pin" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c7470304-3f71-45e3-80a8-7ff5066dfdec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>Conn_Coaxial</value>
+      <footprint>Custom_Connector_Coaxial:SMA_Amphenol_132289_EdgeMount</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">132289</field>
+        <field name="Standard Cost">1.00</field>
+        <field name="Footprint">Custom_Connector_Coaxial:SMA_Amphenol_132289_EdgeMount</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="Conn_Coaxial" description="coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"/>
+      <property name="MPN" value="132289"/>
+      <property name="Standard Cost" value="1.00"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="BNC SMA SMB SMC LEMO coaxial connector CINCH RCA"/>
+      <property name="ki_fp_filters" value="*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a54c239a-4220-4e58-8059-5ad61cac39b7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>AZ1117-3.3</value>
+      <footprint>Package_TO_SOT_SMD:SOT-223-3_TabPin2</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/AZ1117.pdf</datasheet>
+      <fields>
+        <field name="MPN"/>
+        <field name="Standard Cost"/>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-223-3_TabPin2</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/AZ1117.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Regulator_Linear" part="AZ1117-3.3" description="1A 20V Fixed LDO Linear Regulator, 3.3V, SOT-89/SOT-223/TO-220/TO-252/TO-263"/>
+      <property name="MPN" value=""/>
+      <property name="Standard Cost" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="Fixed Voltage Regulator 1A Positive LDO"/>
+      <property name="ki_fp_filters" value="SOT?223* SOT?89* TO?220* TO?252* TO?263*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d6036777-2b02-4c7f-82cb-6475813bf03a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>BGA2818</value>
+      <footprint>Package_TO_SOT_SMD:SOT-363_SC-70-6</footprint>
+      <datasheet>https://www.nxp.com/docs/en/data-sheet/BGA2818.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-363_SC-70-6</field>
+        <field name="Datasheet">https://www.nxp.com/docs/en/data-sheet/BGA2818.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RF_Amplifier" part="BGA2818" description="MMIC wideband amplifier, DC-2.2GHz, +30dB @ 2150MHz, 3.3V, SOT-363"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="RF GAIN BLOCK"/>
+      <property name="ki_fp_filters" value="SOT*363*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>baee0a51-4185-4eec-bca4-22ab3e08be0c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="6"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X1">
+      <value>SF2321D</value>
+      <footprint>Custom_Filter:Filter_SAW-6_3.8x3.8mm</footprint>
+      <datasheet>https://www.mouser.com/datasheet/2/1100/sf2321d-1917641.pdf</datasheet>
+      <fields>
+        <field name="MPN">SF2321D</field>
+        <field name="Standard Cost">1.10</field>
+        <field name="Footprint">Custom_Filter:Filter_SAW-6_3.8x3.8mm</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/2/1100/sf2321d-1917641.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Custom_RF_Filter" part="SAW-6 Filter" description="Bandpass Filter, SAW filter 6-pin"/>
+      <property name="MPN" value="SF2321D"/>
+      <property name="Standard Cost" value="1.10"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="SAW Filter bandpass"/>
+      <property name="ki_fp_filters" value="Filter*SAW*3.8x3.8mm*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a9452ccc-39c4-4f71-a7a6-5b9037a174e5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X2">
+      <value>SF2321D</value>
+      <footprint>Custom_Filter:Filter_SAW-6_3.8x3.8mm</footprint>
+      <datasheet>https://www.mouser.com/datasheet/2/1100/sf2321d-1917641.pdf</datasheet>
+      <fields>
+        <field name="MPN">SF2321D</field>
+        <field name="Standard Cost">1.10</field>
+        <field name="Footprint">Custom_Filter:Filter_SAW-6_3.8x3.8mm</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/2/1100/sf2321d-1917641.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Custom_RF_Filter" part="SAW-6 Filter" description="Bandpass Filter, SAW filter 6-pin"/>
+      <property name="MPN" value="SF2321D"/>
+      <property name="Standard Cost" value="1.10"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-rf/proto_ads_bee_rf_board.kicad_sch"/>
+      <property name="ki_keywords" value="SAW Filter bandpass"/>
+      <property name="ki_fp_filters" value="Filter*SAW*3.8x3.8mm*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f1fd1787-651e-420a-bba8-7afca29f3b76</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Connector" part="Conn_01x02_Pin">
+      <description>Generic connector, single row, 01x02, script generated</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02_Pin</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Conn_Coaxial">
+      <description>coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>*BNC*</fp>
+        <fp>*SMA*</fp>
+        <fp>*SMB*</fp>
+        <fp>*SMC*</fp>
+        <fp>*Cinch*</fp>
+        <fp>*LEMO*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_Coaxial</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="In" type="passive"/>
+        <pin num="2" name="Ext" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Custom_Placeholder" part="Graphic">
+      <description>Placeholder for silkscreen graphic to be included on PCB.</description>
+      <fields>
+        <field name="Reference">GRAPHIC</field>
+        <field name="Value">Graphic</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Placeholder for silkscreen graphic to be included on PCB.</field>
+      </fields>
+    </libpart>
+    <libpart lib="Custom_RF_Filter" part="SAW-6 Filter">
+      <description>Bandpass Filter, SAW filter 6-pin</description>
+      <footprints>
+        <fp>Filter*SAW*3.8x3.8mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">X</field>
+        <field name="Value">SAW-6 Filter</field>
+        <field name="Footprint">Filter:Filter_SAW-6_3.8x3.8mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Bandpass Filter, SAW filter 6-pin</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="IN" type="input"/>
+        <pin num="3" name="GND" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="OUT" type="output"/>
+        <pin num="6" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D_Schottky">
+      <description>Schottky diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Schottky</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mechanical" part="MountingHole">
+      <description>Mounting Hole without connection</description>
+      <footprints>
+        <fp>MountingHole*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">MountingHole</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+    </libpart>
+    <libpart lib="RF_Amplifier" part="BGA2818">
+      <description>MMIC wideband amplifier, DC-2.2GHz, +30dB @ 2150MHz, 3.3V, SOT-363</description>
+      <docs>https://www.nxp.com/docs/en/data-sheet/BGA2818.pdf</docs>
+      <footprints>
+        <fp>SOT*363*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BGA2818</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-363_SC-70-6</field>
+        <field name="Datasheet">https://www.nxp.com/docs/en/data-sheet/BGA2818.pdf</field>
+        <field name="Description">MMIC wideband amplifier, DC-2.2GHz, +30dB @ 2150MHz, 3.3V, SOT-363</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Vcc" type="power_in"/>
+        <pin num="2" name="G" type="power_in"/>
+        <pin num="3" name="" type="output"/>
+        <pin num="4" name="G" type="passive"/>
+        <pin num="5" name="G" type="passive"/>
+        <pin num="6" name="" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="Regulator_Linear" part="AZ1117-3.3">
+      <description>1A 20V Fixed LDO Linear Regulator, 3.3V, SOT-89/SOT-223/TO-220/TO-252/TO-263</description>
+      <docs>https://www.diodes.com/assets/Datasheets/AZ1117.pdf</docs>
+      <footprints>
+        <fp>SOT?223*</fp>
+        <fp>SOT?89*</fp>
+        <fp>TO?220*</fp>
+        <fp>TO?252*</fp>
+        <fp>TO?263*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AZ1117-3.3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/AZ1117.pdf</field>
+        <field name="Description">1A 20V Fixed LDO Linear Regulator, 3.3V, SOT-89/SOT-223/TO-220/TO-252/TO-263</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="VO" type="power_out"/>
+        <pin num="3" name="VI" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Connector">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="Mechanical">
+      <uri>${KICAD10_SYMBOL_DIR}/Mechanical.kicad_sym</uri>
+    </library>
+    <library logical="RF_Amplifier">
+      <uri>${KICAD10_SYMBOL_DIR}/RF_Amplifier.kicad_sym</uri>
+    </library>
+    <library logical="Regulator_Linear">
+      <uri>${KICAD10_SYMBOL_DIR}/Regulator_Linear.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3V3" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="VO_2" pintype="power_out"/>
+      <node ref="U2" pin="1" pinfunction="Vcc_1" pintype="power_in"/>
+    </net>
+    <net code="2" name="+5V" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+    </net>
+    <net code="3" name="/IN" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="In_1" pintype="passive"/>
+    </net>
+    <net code="4" name="/OUT" class="Default">
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="In_1" pintype="passive"/>
+    </net>
+    <net code="5" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="Ext_2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="Ext_2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="U2" pin="2" pinfunction="G_2" pintype="power_in"/>
+      <node ref="U2" pin="4" pinfunction="G_4" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="G_5" pintype="passive"/>
+      <node ref="X1" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="X1" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="X1" pin="4" pinfunction="GND_4" pintype="passive"/>
+      <node ref="X1" pin="6" pinfunction="GND_6" pintype="passive"/>
+      <node ref="X2" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="X2" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="X2" pin="4" pinfunction="GND_4" pintype="passive"/>
+      <node ref="X2" pin="6" pinfunction="GND_6" pintype="passive"/>
+    </net>
+    <net code="6" name="Net-(C4-Pad2)" class="Default">
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="U2" pin="6" pintype="input"/>
+    </net>
+    <net code="7" name="Net-(C5-Pad1)" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="U2" pin="3" pintype="output"/>
+    </net>
+    <net code="8" name="Net-(D1-K)" class="Default">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="VI_3" pintype="power_in"/>
+    </net>
+    <net code="9" name="Net-(X1-IN)" class="Default">
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="X1" pin="2" pinfunction="IN_2" pintype="input"/>
+    </net>
+    <net code="10" name="Net-(X1-OUT)" class="Default">
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="X1" pin="5" pinfunction="OUT_5" pintype="output"/>
+    </net>
+    <net code="11" name="Net-(X2-IN)" class="Default">
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="X2" pin="2" pinfunction="IN_2" pintype="input"/>
+    </net>
+    <net code="12" name="Net-(X2-OUT)" class="Default">
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="X2" pin="5" pinfunction="OUT_5" pintype="output"/>
+    </net>
+  </nets>
+</export>

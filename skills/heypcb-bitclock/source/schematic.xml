@@ -1,0 +1,3209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>D:\Codex\Projects\HeyPCB-Circuit-World\tools\scratch\clock-study\bitclock\source\canary.kicad_sch</source>
+    <date>2026-11-29T17:25:36</date>
+    <tool>Eeschema 10.0.7</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Canary</title>
+        <company>Babl, LLC</company>
+        <rev>2.000</rev>
+        <date>2024-03-27</date>
+        <source>canary.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/Display Port/" tstamps="/942c76f7-cc34-41f5-b1a4-88e81a6add7b/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>display_port.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/Sensors/" tstamps="/cfe54844-f8e4-42ce-a031-ed9075e5c5b6/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>sensors.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/USB/" tstamps="/3e1b0be7-24af-4b2c-bcad-10b32492ab3f/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>usb.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>1µF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="JLCPCB Part #">C52923</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="JLCPCB Part #" value="C52923"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f4ac5f07-20a6-44ec-b448-f607db6c67df</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>1µF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="JLCPCB Part #">C52923</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="JLCPCB Part #" value="C52923"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7039418a-71bb-48c5-b70e-501a69ccdb98</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>2.2µF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="JLCPCB Part #">C23630</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="JLCPCB Part #" value="C23630"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7a3b1c1c-27bc-4ffa-ad16-854fdf1f910f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="JLCPCB Part #">C1525</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="JLCPCB Part #" value="C1525"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>18b6c179-9266-46d5-93bc-6bd83764149a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>10µF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="JLCPCB Part #">C96446</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="JLCPCB Part #" value="C96446"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1fb7ab10-2cf0-48f7-8cba-90a756f5c9db</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>10pF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="JLCPCB Part #">C32949</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="JLCPCB Part #" value="C32949"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ad87443d-ee8e-4f33-b3c1-a4c69c064ac1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>KT-0603R</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="JLCPCB Part #">C2286</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="JLCPCB Part #" value="C2286"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>41224995-d803-44fe-9ca6-fb231a5efdea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>19-213/Y2C-CQ2R2L/3T(CY)</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="JLCPCB Part #">C72038</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="JLCPCB Part #" value="C72038"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eb0c6612-a39a-4b92-9626-05d15c67d3f4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>10kΩ</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="JLCPCB Part #">C25744</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="JLCPCB Part #" value="C25744"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8bc5ff52-8f76-4ff6-b05b-c53b98b908f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="JLCPCB Part #">C11702</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="JLCPCB Part #" value="C11702"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0ae39c4c-0bc0-4157-b69d-af8225a5c03a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>470R</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="JLCPCB Part #">C25117</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="JLCPCB Part #" value="C25117"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>edd42e4b-b133-4a25-880c-6dd679b99395</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>5.1kΩ</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="JLCPCB Part #">C25905</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="JLCPCB Part #" value="C25905"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2d623c2b-92ce-4cc8-90e3-18e24b7a559e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>5.1kΩ</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="JLCPCB Part #">C25905</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="JLCPCB Part #" value="C25905"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0eecd795-87eb-44f8-9fa8-4e9703238c35</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>10kΩ</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="JLCPCB Part #">C25744</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="JLCPCB Part #" value="C25744"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>915ed8ba-2088-451a-99e6-0db73482ca72</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>SW_Push</value>
+      <footprint>Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A</footprint>
+      <datasheet>https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_XKB-Connectivity-TS-1187A-B-A-B_C318884.pdf</datasheet>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="JLCPCB Part #">C318884</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A</field>
+        <field name="Datasheet">https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_XKB-Connectivity-TS-1187A-B-A-B_C318884.pdf</field>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="JLCPCB Part #" value="C318884"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5d369d42-8148-4d98-9a23-0dfe3caa7b8e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>SW_Push</value>
+      <footprint>Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A</footprint>
+      <datasheet>https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_XKB-Connectivity-TS-1187A-B-A-B_C318884.pdf</datasheet>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="JLCPCB Part #">C318884</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A</field>
+        <field name="Datasheet">https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_XKB-Connectivity-TS-1187A-B-A-B_C318884.pdf</field>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="JLCPCB Part #" value="C318884"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>58a469d7-096b-40cf-9114-6ceffbf394c2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="JLCPCB Part #"/>
+        <field name="I2C Address"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="JLCPCB Part #" value=""/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>edb949e9-cc6b-4de0-87e5-27359ea782a5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="JLCPCB Part #"/>
+        <field name="I2C Address"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="JLCPCB Part #" value=""/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>77b96ff6-5b92-4976-a1fe-f42d8b7aedb6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="JLCPCB Part #"/>
+        <field name="I2C Address"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="JLCPCB Part #" value=""/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>779d7588-1b4e-4cc2-b099-e2fb65bd673c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="JLCPCB Part #"/>
+        <field name="I2C Address"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="JLCPCB Part #" value=""/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>67f2c250-76d2-4224-9d5d-7dca601e25d3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="JLCPCB Part #"/>
+        <field name="I2C Address"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="JLCPCB Part #" value=""/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>47efaf23-92ff-4625-8ca6-6eca3a51c405</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="JLCPCB Part #"/>
+        <field name="I2C Address"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="JLCPCB Part #" value=""/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6d8504b7-17a4-43a6-a5d9-cf32dfc0bb01</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP7">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="JLCPCB Part #"/>
+        <field name="I2C Address"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="JLCPCB Part #" value=""/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1a0cef85-7f6c-4fdc-9e73-7de3dd9d5e16</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP8">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="JLCPCB Part #"/>
+        <field name="I2C Address"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="JLCPCB Part #" value=""/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8c2e879e-7864-447b-878d-02cff430d6b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP9">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="JLCPCB Part #"/>
+        <field name="I2C Address"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="JLCPCB Part #" value=""/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c702e806-a924-48a0-b3d7-7935ae191ad4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP10">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="JLCPCB Part #"/>
+        <field name="I2C Address"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="JLCPCB Part #" value=""/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ec50772b-061f-4e33-8ea0-6797dd54412a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP11">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="JLCPCB Part #"/>
+        <field name="I2C Address"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="JLCPCB Part #" value=""/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>52902609-4fa1-4ae2-8ea9-64c192291f5d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP12">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="JLCPCB Part #"/>
+        <field name="I2C Address"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="JLCPCB Part #" value=""/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ec0c4301-c38c-4290-9df6-56f132bfc717</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP13">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="JLCPCB Part #"/>
+        <field name="I2C Address"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="JLCPCB Part #" value=""/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7aa2b6b2-cfb1-41c1-81f5-179d1e8d7966</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>TLV76733DRVT</value>
+      <footprint>Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm</footprint>
+      <datasheet>www.ti.com/lit/gpn/TLV767</datasheet>
+      <description>1A Precision Linear Voltage Regulator, with enable pin, Fixed Output 3.3V, WSON6</description>
+      <fields>
+        <field name="JLCPCB Part #">C2867572</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm</field>
+        <field name="Datasheet">www.ti.com/lit/gpn/TLV767</field>
+        <field name="Description">1A Precision Linear Voltage Regulator, with enable pin, Fixed Output 3.3V, WSON6</field>
+      </fields>
+      <libsource lib="Regulator_Linear" part="TLV76733DRVx" description="1A Precision Linear Voltage Regulator, with enable pin, Fixed Output 3.3V, WSON6"/>
+      <property name="JLCPCB Part #" value="C2867572"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <property name="ki_keywords" value="1A Precision Linear Voltage Regulator"/>
+      <property name="ki_fp_filters" value="WSON*1EP*2x2mm*P0.65*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6268c9a8-8692-460f-88c2-c16cb38f344e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="6"/>
+            <pin num="4"/>
+            <pin num="7"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>ESP32-S3-WROOM-1-N8</value>
+      <footprint>PCM_Espressif:ESP32-S3-WROOM-1</footprint>
+      <datasheet>https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf</datasheet>
+      <description>2.4 GHz WiFi (802.11 b/g/n) and Bluetooth ® 5 (LE) module Built around ESP32S3 series of SoCs, Xtensa ® dualcore 32bit LX7 microprocessor Flash up to 16 MB, PSRAM up to 8 MB 36 GPIOs, rich set of peripherals Onboard PCB antenna</description>
+      <fields>
+        <field name="JLCPCB Part #">C2913198</field>
+        <field name="Footprint">PCM_Espressif:ESP32-S3-WROOM-1</field>
+        <field name="Datasheet">https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf</field>
+        <field name="Description">2.4 GHz WiFi (802.11 b/g/n) and Bluetooth ® 5 (LE) module Built around ESP32S3 series of SoCs, Xtensa ® dualcore 32bit LX7 microprocessor Flash up to 16 MB, PSRAM up to 8 MB 36 GPIOs, rich set of peripherals Onboard PCB antenna</field>
+      </fields>
+      <libsource lib="PCM_Espressif" part="ESP32-S3-WROOM-1" description="2.4 GHz WiFi (802.11 b/g/n) and Bluetooth ® 5 (LE) module Built around ESP32S3 series of SoCs, Xtensa ® dualcore 32bit LX7 microprocessor Flash up to 16 MB, PSRAM up to 8 MB 36 GPIOs, rich set of peripherals Onboard PCB antenna"/>
+      <property name="JLCPCB Part #" value="C2913198"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="tools/scratch/clock-study/bitclock/source/canary.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9d9eff92-258f-4d61-a781-7bfad7917464</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="41"/>
+            <pin num="40"/>
+            <pin num="37"/>
+            <pin num="36"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="27"/>
+            <pin num="39"/>
+            <pin num="38"/>
+            <pin num="15"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="12"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="23"/>
+            <pin num="31"/>
+            <pin num="26"/>
+            <pin num="16"/>
+            <pin num="24"/>
+            <pin num="25"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C1525</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="JLCPCB Part #" value="C1525"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Display Port"/>
+      <property name="Sheetfile" value="display_port.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Display Port/" tstamps="/942c76f7-cc34-41f5-b1a4-88e81a6add7b/"/>
+      <tstamps>73e484d8-7460-409d-afae-0d70245195ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>1µF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C52923</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="JLCPCB Part #" value="C52923"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Display Port"/>
+      <property name="Sheetfile" value="display_port.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Display Port/" tstamps="/942c76f7-cc34-41f5-b1a4-88e81a6add7b/"/>
+      <tstamps>e6d58743-db80-47cc-9d00-e2db9310e938</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>4.7µF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C19666</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="JLCPCB Part #" value="C19666"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Display Port"/>
+      <property name="Sheetfile" value="display_port.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Display Port/" tstamps="/942c76f7-cc34-41f5-b1a4-88e81a6add7b/"/>
+      <tstamps>3738bd13-2c11-443f-919e-1cf548fd6905</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>1µF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C52923</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="JLCPCB Part #" value="C52923"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Display Port"/>
+      <property name="Sheetfile" value="display_port.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Display Port/" tstamps="/942c76f7-cc34-41f5-b1a4-88e81a6add7b/"/>
+      <tstamps>52c9895b-31f4-411e-9131-f6549bd48681</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>1µF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C52923</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="JLCPCB Part #" value="C52923"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Display Port"/>
+      <property name="Sheetfile" value="display_port.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Display Port/" tstamps="/942c76f7-cc34-41f5-b1a4-88e81a6add7b/"/>
+      <tstamps>45b299d7-98dc-4dea-af2d-9bcfdb5d8578</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>1µF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C52923</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="JLCPCB Part #" value="C52923"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Display Port"/>
+      <property name="Sheetfile" value="display_port.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Display Port/" tstamps="/942c76f7-cc34-41f5-b1a4-88e81a6add7b/"/>
+      <tstamps>58f9f293-ab2b-4b75-a3e6-102062a753f9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>1µF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C52923</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="JLCPCB Part #" value="C52923"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Display Port"/>
+      <property name="Sheetfile" value="display_port.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Display Port/" tstamps="/942c76f7-cc34-41f5-b1a4-88e81a6add7b/"/>
+      <tstamps>4477a256-217e-44ec-929d-9e9a191623e1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>1µF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C52923</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="JLCPCB Part #" value="C52923"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Display Port"/>
+      <property name="Sheetfile" value="display_port.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Display Port/" tstamps="/942c76f7-cc34-41f5-b1a4-88e81a6add7b/"/>
+      <tstamps>1584c0d4-4ba6-44f4-94e8-508fe6a6133d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>1µF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C52923</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="JLCPCB Part #" value="C52923"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Display Port"/>
+      <property name="Sheetfile" value="display_port.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Display Port/" tstamps="/942c76f7-cc34-41f5-b1a4-88e81a6add7b/"/>
+      <tstamps>0811420c-a3e1-4b9e-a72f-c668b2b451ba</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>1µF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C52923</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="JLCPCB Part #" value="C52923"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Display Port"/>
+      <property name="Sheetfile" value="display_port.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Display Port/" tstamps="/942c76f7-cc34-41f5-b1a4-88e81a6add7b/"/>
+      <tstamps>33bac718-5fe4-4735-89de-c54f88457d8e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>1N5819HW-7-F</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <datasheet>https://datasheet.lcsc.com/lcsc/1811121309_Diodes-Incorporated-1N5819HW-7-F_C82544.pdf?_gl=1*sakdyv*_ga*NTQwMjk0NTAuMTcxMTQ3ODUxNQ..*_ga_98M84MKSZH*MTcxMTY3MDg0OC4xMC4xLjE3MTE2NzEwODkuNjAuMC4w</datasheet>
+      <description>Schottky diode, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C82544</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet">https://datasheet.lcsc.com/lcsc/1811121309_Diodes-Incorporated-1N5819HW-7-F_C82544.pdf?_gl=1*sakdyv*_ga*NTQwMjk0NTAuMTcxMTQ3ODUxNQ..*_ga_98M84MKSZH*MTcxMTY3MDg0OC4xMC4xLjE3MTE2NzEwODkuNjAuMC4w</field>
+        <field name="Description">Schottky diode, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky_Small" description="Schottky diode, small symbol"/>
+      <property name="JLCPCB Part #" value="C82544"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Display Port"/>
+      <property name="Sheetfile" value="display_port.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/Display Port/" tstamps="/942c76f7-cc34-41f5-b1a4-88e81a6add7b/"/>
+      <tstamps>a1187f03-b83f-40b5-9161-23e5c7f87c62</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>1N5819HW-7-F</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <datasheet>https://datasheet.lcsc.com/lcsc/1811121309_Diodes-Incorporated-1N5819HW-7-F_C82544.pdf?_gl=1*sakdyv*_ga*NTQwMjk0NTAuMTcxMTQ3ODUxNQ..*_ga_98M84MKSZH*MTcxMTY3MDg0OC4xMC4xLjE3MTE2NzEwODkuNjAuMC4w</datasheet>
+      <description>Schottky diode, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C82544</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet">https://datasheet.lcsc.com/lcsc/1811121309_Diodes-Incorporated-1N5819HW-7-F_C82544.pdf?_gl=1*sakdyv*_ga*NTQwMjk0NTAuMTcxMTQ3ODUxNQ..*_ga_98M84MKSZH*MTcxMTY3MDg0OC4xMC4xLjE3MTE2NzEwODkuNjAuMC4w</field>
+        <field name="Description">Schottky diode, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky_Small" description="Schottky diode, small symbol"/>
+      <property name="JLCPCB Part #" value="C82544"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Display Port"/>
+      <property name="Sheetfile" value="display_port.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/Display Port/" tstamps="/942c76f7-cc34-41f5-b1a4-88e81a6add7b/"/>
+      <tstamps>bb96ba46-00f7-4c2b-b9d2-ad5672b8f4ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D5">
+      <value>1N5819HW-7-F</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <datasheet>https://datasheet.lcsc.com/lcsc/1811121309_Diodes-Incorporated-1N5819HW-7-F_C82544.pdf?_gl=1*sakdyv*_ga*NTQwMjk0NTAuMTcxMTQ3ODUxNQ..*_ga_98M84MKSZH*MTcxMTY3MDg0OC4xMC4xLjE3MTE2NzEwODkuNjAuMC4w</datasheet>
+      <description>Schottky diode, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C82544</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet">https://datasheet.lcsc.com/lcsc/1811121309_Diodes-Incorporated-1N5819HW-7-F_C82544.pdf?_gl=1*sakdyv*_ga*NTQwMjk0NTAuMTcxMTQ3ODUxNQ..*_ga_98M84MKSZH*MTcxMTY3MDg0OC4xMC4xLjE3MTE2NzEwODkuNjAuMC4w</field>
+        <field name="Description">Schottky diode, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky_Small" description="Schottky diode, small symbol"/>
+      <property name="JLCPCB Part #" value="C82544"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Display Port"/>
+      <property name="Sheetfile" value="display_port.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/Display Port/" tstamps="/942c76f7-cc34-41f5-b1a4-88e81a6add7b/"/>
+      <tstamps>b32c233a-8669-4ec0-bfef-b85c0e45d29c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>FH34SRJ-24S-0.5SH</value>
+      <footprint>Babldev:HRS_FH34SRJ-24S-0.5SH_99_</footprint>
+      <fields>
+        <field name="PARTREV">NA</field>
+        <field name="STANDARD">Manufacturer Recommendations</field>
+        <field name="MAXIMUM_PACKAGE_HEIGHT">1.75mm</field>
+        <field name="MANUFACTURER">HIROSE ELECTRIC</field>
+        <field name="JLCPCB Part #">C324726</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Babldev:HRS_FH34SRJ-24S-0.5SH_99_</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Babldev" part="E2271KS0C1" description=""/>
+      <property name="PARTREV" value="NA"/>
+      <property name="STANDARD" value="Manufacturer Recommendations"/>
+      <property name="MAXIMUM_PACKAGE_HEIGHT" value="1.75mm"/>
+      <property name="MANUFACTURER" value="HIROSE ELECTRIC"/>
+      <property name="JLCPCB Part #" value="C324726"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Display Port"/>
+      <property name="Sheetfile" value="display_port.kicad_sch"/>
+      <sheetpath names="/Display Port/" tstamps="/942c76f7-cc34-41f5-b1a4-88e81a6add7b/"/>
+      <tstamps>ac54ccb5-d1a0-4b52-b4e4-22e492087364</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="S"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="5"/>
+            <pin num="1"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="19"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L1">
+      <value>600mA 10uH ±20% SPH3010H100MT</value>
+      <footprint>Inductor_SMD:L_Sunlord_SWPA3010S</footprint>
+      <description>Inductor, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C279861</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Inductor_SMD:L_Sunlord_SWPA3010S</field>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="L_Small" description="Inductor, small symbol"/>
+      <property name="JLCPCB Part #" value="C279861"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Display Port"/>
+      <property name="Sheetfile" value="display_port.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/Display Port/" tstamps="/942c76f7-cc34-41f5-b1a4-88e81a6add7b/"/>
+      <tstamps>84ab9752-2244-4bf1-816e-2b0ccc719874</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf</datasheet>
+      <description>30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</description>
+      <fields>
+        <field name="JLCPCB Part #">C20917</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf</field>
+        <field name="Description">30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</field>
+      </fields>
+      <libsource lib="Transistor_FET" part="AO3400A" description="30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"/>
+      <property name="JLCPCB Part #" value="C20917"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Display Port"/>
+      <property name="Sheetfile" value="display_port.kicad_sch"/>
+      <property name="ki_keywords" value="N-Channel MOSFET"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/Display Port/" tstamps="/942c76f7-cc34-41f5-b1a4-88e81a6add7b/"/>
+      <tstamps>11db3410-3e98-4aba-86c6-08e77ef73023</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>470mΩ</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <description>Resistor, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C158958</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="R_Small" description="Resistor, small symbol"/>
+      <property name="JLCPCB Part #" value="C158958"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Display Port"/>
+      <property name="Sheetfile" value="display_port.kicad_sch"/>
+      <property name="ki_keywords" value="R resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Display Port/" tstamps="/942c76f7-cc34-41f5-b1a4-88e81a6add7b/"/>
+      <tstamps>b2ebc9d4-eafd-487b-953e-8b380154b5e2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>10µF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="JLCPCB Part #">C96446</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="JLCPCB Part #" value="C96446"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Sensors"/>
+      <property name="Sheetfile" value="sensors.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Sensors/" tstamps="/cfe54844-f8e4-42ce-a031-ed9075e5c5b6/"/>
+      <tstamps>1efc075f-51d8-4944-bdee-a704897328d2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C19">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="JLCPCB Part #">C1525</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="JLCPCB Part #" value="C1525"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Sensors"/>
+      <property name="Sheetfile" value="sensors.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Sensors/" tstamps="/cfe54844-f8e4-42ce-a031-ed9075e5c5b6/"/>
+      <tstamps>4c07e413-f4a3-4a74-b42c-8d6ea6733873</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>1µF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="JLCPCB Part #">C52923</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="JLCPCB Part #" value="C52923"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Sensors"/>
+      <property name="Sheetfile" value="sensors.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Sensors/" tstamps="/cfe54844-f8e4-42ce-a031-ed9075e5c5b6/"/>
+      <tstamps>73c4d18b-35e3-4a27-b49d-ef491c0cc44b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>1µF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="JLCPCB Part #">C52923</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="JLCPCB Part #" value="C52923"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Sensors"/>
+      <property name="Sheetfile" value="sensors.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Sensors/" tstamps="/cfe54844-f8e4-42ce-a031-ed9075e5c5b6/"/>
+      <tstamps>eed0ace7-f1b1-4288-9e77-cc1ab1f1af3e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>1µF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C52923</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="JLCPCB Part #" value="C52923"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Sensors"/>
+      <property name="Sheetfile" value="sensors.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Sensors/" tstamps="/cfe54844-f8e4-42ce-a031-ed9075e5c5b6/"/>
+      <tstamps>d19c56b0-7c43-44e6-982b-a9aa144188b6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C23">
+      <value>1µF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C52923</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="JLCPCB Part #" value="C52923"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Sensors"/>
+      <property name="Sheetfile" value="sensors.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Sensors/" tstamps="/cfe54844-f8e4-42ce-a031-ed9075e5c5b6/"/>
+      <tstamps>94478a2e-2770-44aa-be5f-ebe3b7ae43ae</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C24">
+      <value>1µF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C52923</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="JLCPCB Part #" value="C52923"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Sensors"/>
+      <property name="Sheetfile" value="sensors.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Sensors/" tstamps="/cfe54844-f8e4-42ce-a031-ed9075e5c5b6/"/>
+      <tstamps>4636a00a-4d8c-4513-aad9-ecf34c570f4a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C25">
+      <value>1µF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C52923</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="C_Small" description="Unpolarized capacitor, small symbol"/>
+      <property name="JLCPCB Part #" value="C52923"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Sensors"/>
+      <property name="Sheetfile" value="sensors.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor cap"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Sensors/" tstamps="/cfe54844-f8e4-42ce-a031-ed9075e5c5b6/"/>
+      <tstamps>7542293c-5b0f-43fe-8ca9-cb9316f8363e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>ECT818001568</value>
+      <footprint>EasyEDA2Kicad:FPC-SMD_ECT818001568</footprint>
+      <datasheet>https://lcsc.com/product-detail/FFC-FPC-Connectors_ECT-ECT818001568_C711417.html</datasheet>
+      <fields>
+        <field name="LCSC Part">C711417</field>
+        <field name="JLCPCB Part #">C711417</field>
+        <field name="Footprint">EasyEDA2Kicad:FPC-SMD_ECT818001568</field>
+        <field name="Datasheet">https://lcsc.com/product-detail/FFC-FPC-Connectors_ECT-ECT818001568_C711417.html</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="EasyEDA2Kicad" part="ECT818001568" description=""/>
+      <property name="LCSC Part" value="C711417"/>
+      <property name="JLCPCB Part #" value="C711417"/>
+      <property name="Sheetname" value="Sensors"/>
+      <property name="Sheetfile" value="sensors.kicad_sch"/>
+      <sheetpath names="/Sensors/" tstamps="/cfe54844-f8e4-42ce-a031-ed9075e5c5b6/"/>
+      <tstamps>6de698d3-524d-4866-80fa-ef0789a5e5e3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="7"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="14"/>
+            <pin num="10"/>
+            <pin num="15"/>
+            <pin num="11"/>
+            <pin num="13"/>
+            <pin num="12"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>4.7Ω</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="JLCPCB Part #">C23164</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="JLCPCB Part #" value="C23164"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="Sensors"/>
+      <property name="Sheetfile" value="sensors.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Sensors/" tstamps="/cfe54844-f8e4-42ce-a031-ed9075e5c5b6/"/>
+      <tstamps>ee0ad18c-f776-435e-95ff-ed009ff3c7cc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>SGP41-D-R4</value>
+      <footprint>Babldev:XDCR_SGP41-D-R4</footprint>
+      <fields>
+        <field name="PARTREV">1.0</field>
+        <field name="STANDARD">Manufacturer Recommendations</field>
+        <field name="MAXIMUM_PACKAGE_HEIGHT">0.95 mm</field>
+        <field name="MANUFACTURER">Sensirion</field>
+        <field name="JLCPCB Part #">C3659325</field>
+        <field name="I2C Address">0x59</field>
+        <field name="Footprint">Babldev:XDCR_SGP41-D-R4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Babldev" part="SGP41-D-R4" description=""/>
+      <property name="PARTREV" value="1.0"/>
+      <property name="STANDARD" value="Manufacturer Recommendations"/>
+      <property name="MAXIMUM_PACKAGE_HEIGHT" value="0.95 mm"/>
+      <property name="MANUFACTURER" value="Sensirion"/>
+      <property name="JLCPCB Part #" value="C3659325"/>
+      <property name="I2C Address" value="0x59"/>
+      <property name="Sheetname" value="Sensors"/>
+      <property name="Sheetfile" value="sensors.kicad_sch"/>
+      <sheetpath names="/Sensors/" tstamps="/cfe54844-f8e4-42ce-a031-ed9075e5c5b6/"/>
+      <tstamps>87a79d87-4615-480f-8016-2c305261b04c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="6"/>
+            <pin num="1"/>
+            <pin num="5"/>
+            <pin num="4"/>
+            <pin num="7"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>SCD40-D-R2</value>
+      <footprint>Sensor:Sensirion_SCD4x-1EP_10.1x10.1mm_P1.25mm_EP4.8x4.8mm</footprint>
+      <datasheet>https://sensirion.com/media/documents/E0F04247/631EF271/CD_DS_SCD40_SCD41_Datasheet_D1.pdf</datasheet>
+      <description>Photoacoustic CO2 sensor, 40 000 ppm, I2C, 2.4-5.5 V, Base accuracy  400 - 2000 ppm</description>
+      <fields>
+        <field name="JLCPCB Part #">C3659421</field>
+        <field name="I2C Address">0x62</field>
+        <field name="Footprint">Sensor:Sensirion_SCD4x-1EP_10.1x10.1mm_P1.25mm_EP4.8x4.8mm</field>
+        <field name="Datasheet">https://sensirion.com/media/documents/E0F04247/631EF271/CD_DS_SCD40_SCD41_Datasheet_D1.pdf</field>
+        <field name="Description">Photoacoustic CO2 sensor, 40 000 ppm, I2C, 2.4-5.5 V, Base accuracy  400 - 2000 ppm</field>
+      </fields>
+      <libsource lib="Sensor_Gas" part="SCD40-D-R2" description="Photoacoustic CO2 sensor, 40 000 ppm, I2C, 2.4-5.5 V, Base accuracy  400 - 2000 ppm"/>
+      <property name="JLCPCB Part #" value="C3659421"/>
+      <property name="I2C Address" value="0x62"/>
+      <property name="Sheetname" value="Sensors"/>
+      <property name="Sheetfile" value="sensors.kicad_sch"/>
+      <property name="ki_keywords" value="CO2 sensor I2C"/>
+      <property name="ki_fp_filters" value="Sensirion*SCD4?*"/>
+      <sheetpath names="/Sensors/" tstamps="/cfe54844-f8e4-42ce-a031-ed9075e5c5b6/"/>
+      <tstamps>9350575e-6064-4b44-8e3a-3567ae910582</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="7"/>
+            <pin num="19"/>
+            <pin num="6"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="10"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>SHT40-AD1B-R2</value>
+      <footprint>Sensor_Humidity:Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad</footprint>
+      <datasheet>https://sensirion.com/media/documents/33FD6951/624C4357/Datasheet_SHT4x.pdf</datasheet>
+      <description>Digital Humidity and Temperature Sensor, +/-1%RH, +/-0.1degC, I2C, 1.08-3.6V, 16bit, DFN-4</description>
+      <fields>
+        <field name="JLCPCB Part #">C2909890</field>
+        <field name="I2C Address">0x44</field>
+        <field name="Footprint">Sensor_Humidity:Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad</field>
+        <field name="Datasheet">https://sensirion.com/media/documents/33FD6951/624C4357/Datasheet_SHT4x.pdf</field>
+        <field name="Description">Digital Humidity and Temperature Sensor, +/-1%RH, +/-0.1degC, I2C, 1.08-3.6V, 16bit, DFN-4</field>
+      </fields>
+      <libsource lib="Sensor_Humidity" part="SHT4x" description="Digital Humidity and Temperature Sensor, +/-1%RH, +/-0.1degC, I2C, 1.08-3.6V, 16bit, DFN-4"/>
+      <property name="JLCPCB Part #" value="C2909890"/>
+      <property name="I2C Address" value="0x44"/>
+      <property name="Sheetname" value="Sensors"/>
+      <property name="Sheetfile" value="sensors.kicad_sch"/>
+      <property name="ki_keywords" value="Sensirion environment environmental measurement digital SHT40 SHT41 SHT45"/>
+      <property name="ki_fp_filters" value="Sensirion?DFN*1.5x1.5mm*P0.8mm*SHT4x*"/>
+      <sheetpath names="/Sensors/" tstamps="/cfe54844-f8e4-42ce-a031-ed9075e5c5b6/"/>
+      <tstamps>41e6f7ac-23b6-41e5-b30f-82eb730a692b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C26">
+      <value>22pF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="JLCPCB Part #"/>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="JLCPCB Part #" value=""/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="USB"/>
+      <property name="Sheetfile" value="usb.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/USB/" tstamps="/3e1b0be7-24af-4b2c-bcad-10b32492ab3f/"/>
+      <tstamps>4fe71a7d-1720-483c-a43d-fabac315a9c5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C27">
+      <value>22pF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="JLCPCB Part #"/>
+        <field name="I2C Address"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="JLCPCB Part #" value=""/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="USB"/>
+      <property name="Sheetfile" value="usb.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/USB/" tstamps="/3e1b0be7-24af-4b2c-bcad-10b32492ab3f/"/>
+      <tstamps>0b86af6f-4f01-495a-be55-3ad1b38e7976</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D6">
+      <value>LESD5D5.0CT1G</value>
+      <footprint>Diode_SMD:D_SOD-523</footprint>
+      <description>Bidirectional transient-voltage-suppression diode, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C383211</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Diode_SMD:D_SOD-523</field>
+        <field name="Datasheet"/>
+        <field name="Description">Bidirectional transient-voltage-suppression diode, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="D_TVS_Small" description="Bidirectional transient-voltage-suppression diode, small symbol"/>
+      <property name="JLCPCB Part #" value="C383211"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="USB"/>
+      <property name="Sheetfile" value="usb.kicad_sch"/>
+      <property name="ki_keywords" value="diode TVS thyrector"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/USB/" tstamps="/3e1b0be7-24af-4b2c-bcad-10b32492ab3f/"/>
+      <tstamps>a2ca46b8-1880-4d40-a52f-e6d19d5780f5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D7">
+      <value>LESD5D5.0CT1G</value>
+      <footprint>Diode_SMD:D_SOD-523</footprint>
+      <description>Bidirectional transient-voltage-suppression diode, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C383211</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Diode_SMD:D_SOD-523</field>
+        <field name="Datasheet"/>
+        <field name="Description">Bidirectional transient-voltage-suppression diode, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="D_TVS_Small" description="Bidirectional transient-voltage-suppression diode, small symbol"/>
+      <property name="JLCPCB Part #" value="C383211"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="USB"/>
+      <property name="Sheetfile" value="usb.kicad_sch"/>
+      <property name="ki_keywords" value="diode TVS thyrector"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/USB/" tstamps="/3e1b0be7-24af-4b2c-bcad-10b32492ab3f/"/>
+      <tstamps>e3cbcf92-06ac-4698-961c-d88b3ef3558d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D8">
+      <value>LESD5D5.0CT1G</value>
+      <footprint>Diode_SMD:D_SOD-523</footprint>
+      <description>Bidirectional transient-voltage-suppression diode, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C383211</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Diode_SMD:D_SOD-523</field>
+        <field name="Datasheet"/>
+        <field name="Description">Bidirectional transient-voltage-suppression diode, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="D_TVS_Small" description="Bidirectional transient-voltage-suppression diode, small symbol"/>
+      <property name="JLCPCB Part #" value="C383211"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="USB"/>
+      <property name="Sheetfile" value="usb.kicad_sch"/>
+      <property name="ki_keywords" value="diode TVS thyrector"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/USB/" tstamps="/3e1b0be7-24af-4b2c-bcad-10b32492ab3f/"/>
+      <tstamps>d37320d2-5448-40a6-99c7-b8060eb00407</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D9">
+      <value>1N5819HW-7-F</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <description>Schottky diode, small symbol</description>
+      <fields>
+        <field name="JLCPCB Part #">C82544</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky_Small" description="Schottky diode, small symbol"/>
+      <property name="JLCPCB Part #" value="C82544"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="USB"/>
+      <property name="Sheetfile" value="usb.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/USB/" tstamps="/3e1b0be7-24af-4b2c-bcad-10b32492ab3f/"/>
+      <tstamps>a74ff5fe-a9e8-4a6f-b124-904df06256da</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>TYPE-C16PIN</value>
+      <footprint>EasyEDA2Kicad:USB-C-SMD_TYPE-C16PIN</footprint>
+      <datasheet>https://lcsc.com/product-detail/USB-Connectors_SHOU-HAN-TYPE-C16PIN_C393939.html</datasheet>
+      <fields>
+        <field name="LCSC Part">C393939</field>
+        <field name="JLCPCB Part #">C393939</field>
+        <field name="Footprint">EasyEDA2Kicad:USB-C-SMD_TYPE-C16PIN</field>
+        <field name="Datasheet">https://lcsc.com/product-detail/USB-Connectors_SHOU-HAN-TYPE-C16PIN_C393939.html</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="EasyEDA2Kicad" part="TYPE-C16PIN" description=""/>
+      <property name="LCSC Part" value="C393939"/>
+      <property name="JLCPCB Part #" value="C393939"/>
+      <property name="Sheetname" value="USB"/>
+      <property name="Sheetfile" value="usb.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/USB/" tstamps="/3e1b0be7-24af-4b2c-bcad-10b32492ab3f/"/>
+      <tstamps>a5499d84-a573-403b-b944-89ef0ee2918d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="A1B12"/>
+            <pin num="B1A12"/>
+            <pin num="A4B9"/>
+            <pin num="B4A9"/>
+            <pin num="A5"/>
+            <pin num="B5"/>
+            <pin num="A6"/>
+            <pin num="B6"/>
+            <pin num="A7"/>
+            <pin num="B7"/>
+            <pin num="A8"/>
+            <pin num="B8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>TYPE-C 16PLC-H10.0</value>
+      <footprint>EasyEDA2Kicad:TYPE-C-TH_16PLC-H10.0</footprint>
+      <fields>
+        <field name="LCSC Part">C3151747</field>
+        <field name="JLCPCB Part #">C3151747</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">EasyEDA2Kicad:TYPE-C-TH_16PLC-H10.0</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="EasyEDA2Kicad" part="TYPE-C16PLC-H10.0" description=""/>
+      <property name="LCSC Part" value="C3151747"/>
+      <property name="JLCPCB Part #" value="C3151747"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="USB"/>
+      <property name="Sheetfile" value="usb.kicad_sch"/>
+      <sheetpath names="/USB/" tstamps="/3e1b0be7-24af-4b2c-bcad-10b32492ab3f/"/>
+      <tstamps>619d5a07-65dc-45a3-9dde-5e7c58dfa377</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="S1"/>
+            <pin num="A4"/>
+            <pin num="A1"/>
+            <pin num="A9"/>
+            <pin num="A12"/>
+            <pin num="B4"/>
+            <pin num="B1"/>
+            <pin num="B9"/>
+            <pin num="B12"/>
+            <pin num="A6"/>
+            <pin num="B6"/>
+            <pin num="A7"/>
+            <pin num="B7"/>
+            <pin num="A5"/>
+            <pin num="B5"/>
+            <pin num="A8"/>
+            <pin num="B8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>5.1kΩ</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="JLCPCB Part #">C25905</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="JLCPCB Part #" value="C25905"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="USB"/>
+      <property name="Sheetfile" value="usb.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/USB/" tstamps="/3e1b0be7-24af-4b2c-bcad-10b32492ab3f/"/>
+      <tstamps>161b0023-c32b-4e1e-bd43-48e403603da4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>5.1kΩ</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="JLCPCB Part #">C25905</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="JLCPCB Part #" value="C25905"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="USB"/>
+      <property name="Sheetfile" value="usb.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/USB/" tstamps="/3e1b0be7-24af-4b2c-bcad-10b32492ab3f/"/>
+      <tstamps>ce4913eb-356d-4a58-b28f-6c042344314c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>0Ω</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="JLCPCB Part #">C17168</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="JLCPCB Part #" value="C17168"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="USB"/>
+      <property name="Sheetfile" value="usb.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/USB/" tstamps="/3e1b0be7-24af-4b2c-bcad-10b32492ab3f/"/>
+      <tstamps>d7206f43-b2bd-47a3-9713-b5004e297183</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>0Ω</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="JLCPCB Part #">C17168</field>
+        <field name="I2C Address"/>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="JLCPCB Part #" value="C17168"/>
+      <property name="I2C Address" value=""/>
+      <property name="Sheetname" value="USB"/>
+      <property name="Sheetfile" value="usb.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/USB/" tstamps="/3e1b0be7-24af-4b2c-bcad-10b32492ab3f/"/>
+      <tstamps>92d80b13-47b8-4b7b-8ec7-fb89fccaf3e7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Babldev" part="E2271KS0C1">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">E2271KS0C1</field>
+        <field name="Footprint">FH34SRJ-24S-0.5SH_99_:HRS_FH34SRJ-24S-0.5SH_99_</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="PARTREV">NA</field>
+        <field name="STANDARD">Manufacturer Recommendations</field>
+        <field name="MAXIMUM_PACKAGE_HEIGHT">1.75mm</field>
+        <field name="MANUFACTURER">HIROSE ELECTRIC</field>
+      </fields>
+      <pins>
+        <pin num="1" name="NC" type="no_connect"/>
+        <pin num="2" name="GDR" type="passive"/>
+        <pin num="3" name="RESE" type="passive"/>
+        <pin num="4" name="NC" type="no_connect"/>
+        <pin num="5" name="VDHR" type="passive"/>
+        <pin num="6" name="NC" type="no_connect"/>
+        <pin num="7" name="NC" type="no_connect"/>
+        <pin num="8" name="BS" type="passive"/>
+        <pin num="9" name="BUSY_N" type="passive"/>
+        <pin num="10" name="RST_N" type="passive"/>
+        <pin num="11" name="DC" type="passive"/>
+        <pin num="12" name="CSB" type="passive"/>
+        <pin num="13" name="SCL" type="passive"/>
+        <pin num="14" name="SDA" type="passive"/>
+        <pin num="15" name="VDDIO" type="power_in"/>
+        <pin num="16" name="VDD" type="power_in"/>
+        <pin num="17" name="GND" type="power_in"/>
+        <pin num="18" name="VDDD" type="passive"/>
+        <pin num="19" name="NC" type="no_connect"/>
+        <pin num="20" name="VDH" type="passive"/>
+        <pin num="21" name="VGH" type="passive"/>
+        <pin num="22" name="VDL" type="passive"/>
+        <pin num="23" name="VGL" type="passive"/>
+        <pin num="24" name="VCOM" type="passive"/>
+        <pin num="S" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Babldev" part="SGP41-D-R4">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SGP41-D-R4</field>
+        <field name="Footprint">SGP41-D-R4:XDCR_SGP41-D-R4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="PARTREV">1.0</field>
+        <field name="STANDARD">Manufacturer Recommendations</field>
+        <field name="MAXIMUM_PACKAGE_HEIGHT">0.95 mm</field>
+        <field name="MANUFACTURER">Sensirion</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="VSS" type="power_in"/>
+        <pin num="3" name="SDA" type="bidirectional"/>
+        <pin num="4" name="N/A" type="passive"/>
+        <pin num="5" name="VDDH" type="power_in"/>
+        <pin num="6" name="SCL" type="bidirectional"/>
+        <pin num="7" name="EXP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="TestPoint">
+      <description>test point</description>
+      <footprints>
+        <fp>Pin*</fp>
+        <fp>Test*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TestPoint</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C_Small">
+      <description>Unpolarized capacitor, small symbol</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_Small</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor, small symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D_Schottky_Small">
+      <description>Schottky diode, small symbol</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Schottky_Small</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode, small symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D_TVS_Small">
+      <description>Bidirectional transient-voltage-suppression diode, small symbol</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_TVS_Small</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Bidirectional transient-voltage-suppression diode, small symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="A2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="LED">
+      <description>Light emitting diode</description>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="L_Small">
+      <description>Inductor, small symbol</description>
+      <footprints>
+        <fp>Choke_*</fp>
+        <fp>*Coil*</fp>
+        <fp>Inductor_*</fp>
+        <fp>L_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L_Small</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor, small symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R_Small">
+      <description>Resistor, small symbol</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R_Small</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor, small symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="EasyEDA2Kicad" part="ECT818001568">
+      <docs>https://lcsc.com/product-detail/FFC-FPC-Connectors_ECT-ECT818001568_C711417.html</docs>
+      <fields>
+        <field name="Reference">FPC1</field>
+        <field name="Value">ECT818001568</field>
+        <field name="Footprint">EasyEDA2Kicad:FPC-SMD_ECT818001568</field>
+        <field name="Datasheet">https://lcsc.com/product-detail/FFC-FPC-Connectors_ECT-ECT818001568_C711417.html</field>
+        <field name="Description"/>
+        <field name="LCSC Part">C711417</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VDDL" type="power_in"/>
+        <pin num="2" name="VSSA" type="power_in"/>
+        <pin num="3" name="VDDA" type="power_in"/>
+        <pin num="4" name="CSB" type="input"/>
+        <pin num="5" name="MOSI" type="input"/>
+        <pin num="6" name="SCK" type="input"/>
+        <pin num="7" name="PS" type="input"/>
+        <pin num="8" name="VDDIO" type="power_in"/>
+        <pin num="9" name="VSSD" type="power_in"/>
+        <pin num="10" name="VDDD" type="power_in"/>
+        <pin num="11" name="MISO" type="output"/>
+        <pin num="12" name="IRQ2" type="output"/>
+        <pin num="13" name="IRQ1" type="output"/>
+        <pin num="14" name="SHELL" type="passive"/>
+        <pin num="15" name="SHELL" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="EasyEDA2Kicad" part="TYPE-C16PIN">
+      <docs>https://lcsc.com/product-detail/USB-Connectors_SHOU-HAN-TYPE-C16PIN_C393939.html</docs>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">TYPE-C16PIN</field>
+        <field name="Footprint">easyeda2kicad:USB-C-SMD_TYPE-C16PIN</field>
+        <field name="Datasheet">https://lcsc.com/product-detail/USB-Connectors_SHOU-HAN-TYPE-C16PIN_C393939.html</field>
+        <field name="Description"/>
+        <field name="LCSC Part">C393939</field>
+      </fields>
+      <pins>
+        <pin num="1" name="SHELL" type="unspecified"/>
+        <pin num="2" name="SHELL" type="unspecified"/>
+        <pin num="3" name="SHELL" type="unspecified"/>
+        <pin num="4" name="SHELL" type="unspecified"/>
+        <pin num="A1B12" name="GND" type="unspecified"/>
+        <pin num="A4B9" name="VBUS" type="unspecified"/>
+        <pin num="A5" name="CC1" type="unspecified"/>
+        <pin num="A6" name="DP1" type="unspecified"/>
+        <pin num="A7" name="DN1" type="unspecified"/>
+        <pin num="A8" name="SBU1" type="unspecified"/>
+        <pin num="B1A12" name="GND" type="unspecified"/>
+        <pin num="B4A9" name="VBUS" type="unspecified"/>
+        <pin num="B5" name="CC2" type="unspecified"/>
+        <pin num="B6" name="DP2" type="unspecified"/>
+        <pin num="B7" name="DN2" type="unspecified"/>
+        <pin num="B8" name="SBU2" type="unspecified"/>
+      </pins>
+    </libpart>
+    <libpart lib="EasyEDA2Kicad" part="TYPE-C16PLC-H10.0">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">TYPE-C 16PLC-H10.0</field>
+        <field name="Footprint">EasyEDA2Kicad:TYPE-C-TH_16PLC-H10.0</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="LCSC Part">C3151747</field>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="unspecified"/>
+        <pin num="A4" name="VBUS" type="unspecified"/>
+        <pin num="A5" name="CC1" type="unspecified"/>
+        <pin num="A6" name="D+" type="unspecified"/>
+        <pin num="A7" name="D-" type="unspecified"/>
+        <pin num="A8" name="SBU1" type="unspecified"/>
+        <pin num="A9" name="VBUS" type="unspecified"/>
+        <pin num="A12" name="GND" type="unspecified"/>
+        <pin num="B1" name="GND" type="unspecified"/>
+        <pin num="B4" name="VBUS" type="unspecified"/>
+        <pin num="B5" name="CC2" type="unspecified"/>
+        <pin num="B6" name="D+" type="unspecified"/>
+        <pin num="B7" name="D-" type="unspecified"/>
+        <pin num="B8" name="SBU2" type="unspecified"/>
+        <pin num="B9" name="VBUS" type="unspecified"/>
+        <pin num="B12" name="GND" type="unspecified"/>
+        <pin num="S1" name="SHIELD" type="unspecified"/>
+      </pins>
+    </libpart>
+    <libpart lib="PCM_Espressif" part="ESP32-S3-WROOM-1">
+      <description>2.4 GHz WiFi (802.11 b/g/n) and Bluetooth ® 5 (LE) module Built around ESP32S3 series of SoCs, Xtensa ® dualcore 32bit LX7 microprocessor Flash up to 16 MB, PSRAM up to 8 MB 36 GPIOs, rich set of peripherals Onboard PCB antenna</description>
+      <docs>https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ESP32-S3-WROOM-1</field>
+        <field name="Footprint">PCM_Espressif:ESP32-S3-WROOM-1</field>
+        <field name="Datasheet">https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf</field>
+        <field name="Description">2.4 GHz WiFi (802.11 b/g/n) and Bluetooth ® 5 (LE) module Built around ESP32S3 series of SoCs, Xtensa ® dualcore 32bit LX7 microprocessor Flash up to 16 MB, PSRAM up to 8 MB 36 GPIOs, rich set of peripherals Onboard PCB antenna</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="3V3" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="GPIO4/TOUCH4/ADC1_CH3" type="bidirectional"/>
+        <pin num="5" name="GPIO5/TOUCH5/ADC1_CH4" type="bidirectional"/>
+        <pin num="6" name="GPIO6/TOUCH6/ADC1_CH5" type="bidirectional"/>
+        <pin num="7" name="GPIO7/TOUCH7/ADC1_CH6" type="bidirectional"/>
+        <pin num="8" name="GPIO15/U0RTS/ADC2_CH4/XTAL_32K_P" type="bidirectional"/>
+        <pin num="9" name="GPIO16/U0CTS/ADC2_CH5/XTAL_32K_N" type="bidirectional"/>
+        <pin num="10" name="GPIO17/U1TXD/ADC2_CH6" type="bidirectional"/>
+        <pin num="11" name="GPIO18/U1RXD/ADC2_CH7/CLK_OUT3" type="bidirectional"/>
+        <pin num="12" name="GPIO8/TOUCH8/ADC1_CH7/SUBSPICS1" type="bidirectional"/>
+        <pin num="13" name="GPIO19/U1RTS/ADC2_CH8/CLK_OUT2/USB_D-" type="bidirectional"/>
+        <pin num="14" name="GPIO20/U1CTS/ADC2_CH9/CLK_OUT1/USB_D+" type="bidirectional"/>
+        <pin num="15" name="GPIO3/TOUCH3/ADC1_CH2" type="bidirectional"/>
+        <pin num="16" name="GPIO46" type="bidirectional"/>
+        <pin num="17" name="GPIO9/TOUCH9/ADC1_CH8/FSPIHD/SUBSPIHD" type="bidirectional"/>
+        <pin num="18" name="GPIO10/TOUCH10/ADC1_CH9/FSPICS0/FSPIIO4/SUBSPICS0" type="bidirectional"/>
+        <pin num="19" name="GPIO11/TOUCH11/ADC2_CH0/FSPID/FSPIIO5/SUBSPID" type="bidirectional"/>
+        <pin num="20" name="GPIO12/TOUCH12/ADC2_CH1/FSPICLK/FSPIIO6/SUBSPICLK" type="bidirectional"/>
+        <pin num="21" name="GPIO13/TOUCH13/ADC2_CH2/FSPIQ/FSPIIO7/SUBSPIQ" type="bidirectional"/>
+        <pin num="22" name="GPIO14/TOUCH14/ADC2_CH3/FSPIWP/FSPIDQS/SUBSPIWP" type="bidirectional"/>
+        <pin num="23" name="GPIO21" type="bidirectional"/>
+        <pin num="24" name="GPIO47/SPICLK_P/SUBSPICLK_P_DIFF" type="bidirectional"/>
+        <pin num="25" name="GPIO48/SPICLK_N/SUBSPICLK_N_DIFF" type="bidirectional"/>
+        <pin num="26" name="GPIO45" type="bidirectional"/>
+        <pin num="27" name="GPIO0/BOOT" type="bidirectional"/>
+        <pin num="28" name="SPIIO6/GPIO35/FSPID/SUBSPID" type="bidirectional"/>
+        <pin num="29" name="SPIIO7/GPIO36/FSPICLK/SUBSPICLK" type="bidirectional"/>
+        <pin num="30" name="SPIDQS/GPIO37/FSPIQ/SUBSPIQ" type="bidirectional"/>
+        <pin num="31" name="GPIO38/FSPIWP/SUBSPIWP" type="bidirectional"/>
+        <pin num="32" name="MTCK/GPIO39/CLK_OUT3/SUBSPICS1" type="bidirectional"/>
+        <pin num="33" name="MTDO/GPIO40/CLK_OUT2" type="bidirectional"/>
+        <pin num="34" name="MTDI/GPIO41/CLK_OUT1" type="bidirectional"/>
+        <pin num="35" name="MTMS/GPIO42" type="bidirectional"/>
+        <pin num="36" name="U0RXD/GPIO44/CLK_OUT2" type="bidirectional"/>
+        <pin num="37" name="U0TXD/GPIO43/CLK_OUT1" type="bidirectional"/>
+        <pin num="38" name="GPIO2/TOUCH2/ADC1_CH1" type="bidirectional"/>
+        <pin num="39" name="GPIO1/TOUCH1/ADC1_CH0" type="bidirectional"/>
+        <pin num="40" name="GND" type="passive"/>
+        <pin num="41" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Regulator_Linear" part="TLV76733DRVx">
+      <description>1A Precision Linear Voltage Regulator, with enable pin, Fixed Output 3.3V, WSON6</description>
+      <docs>www.ti.com/lit/gpn/TLV767</docs>
+      <footprints>
+        <fp>WSON*1EP*2x2mm*P0.65*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TLV76733DRVx</field>
+        <field name="Footprint">Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm_ThermalVias</field>
+        <field name="Datasheet">www.ti.com/lit/gpn/TLV767</field>
+        <field name="Description">1A Precision Linear Voltage Regulator, with enable pin, Fixed Output 3.3V, WSON6</field>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT" type="power_out"/>
+        <pin num="2" name="SNS" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="EN" type="input"/>
+        <pin num="5" name="GND" type="passive"/>
+        <pin num="6" name="IN" type="power_in"/>
+        <pin num="7" name="PAD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Sensor_Gas" part="SCD40-D-R2">
+      <description>Photoacoustic CO2 sensor, 40 000 ppm, I2C, 2.4-5.5 V, Base accuracy  400 - 2000 ppm</description>
+      <docs>https://sensirion.com/media/documents/E0F04247/631EF271/CD_DS_SCD40_SCD41_Datasheet_D1.pdf</docs>
+      <footprints>
+        <fp>Sensirion*SCD4?*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SCD40-D-R2</field>
+        <field name="Footprint">Sensor:Sensirion_SCD4x-1EP_10.1x10.1mm_P1.25mm_EP4.8x4.8mm</field>
+        <field name="Datasheet">https://sensirion.com/media/documents/E0F04247/631EF271/CD_DS_SCD40_SCD41_Datasheet_D1.pdf</field>
+        <field name="Description">Photoacoustic CO2 sensor, 40 000 ppm, I2C, 2.4-5.5 V, Base accuracy  400 - 2000 ppm</field>
+      </fields>
+      <pins>
+        <pin num="6" name="GND" type="power_in"/>
+        <pin num="7" name="VDD" type="power_in"/>
+        <pin num="9" name="SCL" type="input"/>
+        <pin num="10" name="SDA" type="bidirectional"/>
+        <pin num="19" name="VDD" type="passive"/>
+        <pin num="20" name="GND" type="passive"/>
+        <pin num="21" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Sensor_Humidity" part="SHT4x">
+      <description>Digital Humidity and Temperature Sensor, +/-1%RH, +/-0.1degC, I2C, 1.08-3.6V, 16bit, DFN-4</description>
+      <docs>https://sensirion.com/media/documents/33FD6951/624C4357/Datasheet_SHT4x.pdf</docs>
+      <footprints>
+        <fp>Sensirion?DFN*1.5x1.5mm*P0.8mm*SHT4x*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SHT4x</field>
+        <field name="Footprint">Sensor_Humidity:Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad</field>
+        <field name="Datasheet">https://sensirion.com/media/documents/33FD6951/624C4357/Datasheet_SHT4x.pdf</field>
+        <field name="Description">Digital Humidity and Temperature Sensor, +/-1%RH, +/-0.1degC, I2C, 1.08-3.6V, 16bit, DFN-4</field>
+      </fields>
+      <pins>
+        <pin num="1" name="SDA" type="bidirectional"/>
+        <pin num="2" name="SCL" type="input"/>
+        <pin num="3" name="VDD" type="power_in"/>
+        <pin num="4" name="VSS" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Switch" part="SW_Push">
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_Push</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Transistor_FET" part="AO3400A">
+      <description>30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</description>
+      <docs>http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">AO3400A</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf</field>
+        <field name="Description">30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Connector">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="Regulator_Linear">
+      <uri>${KICAD10_SYMBOL_DIR}/Regulator_Linear.kicad_sym</uri>
+    </library>
+    <library logical="Sensor_Gas">
+      <uri>${KICAD10_SYMBOL_DIR}/Sensor_Gas.kicad_sym</uri>
+    </library>
+    <library logical="Sensor_Humidity">
+      <uri>${KICAD10_SYMBOL_DIR}/Sensor_Humidity.kicad_sym</uri>
+    </library>
+    <library logical="Switch">
+      <uri>${KICAD10_SYMBOL_DIR}/Switch.kicad_sym</uri>
+    </library>
+    <library logical="Transistor_FET">
+      <uri>${KICAD10_SYMBOL_DIR}/Transistor_FET.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3.3V" class="Default">
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="C19" pin="2" pintype="passive"/>
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="C23" pin="2" pintype="passive"/>
+      <node ref="C24" pin="2" pintype="passive"/>
+      <node ref="C25" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="J1" pin="15" pinfunction="VDDIO_15" pintype="power_in"/>
+      <node ref="J1" pin="16" pinfunction="VDD_16" pintype="power_in"/>
+      <node ref="J2" pin="1" pinfunction="VDDL_1" pintype="power_in"/>
+      <node ref="J2" pin="10" pinfunction="VDDD_10" pintype="power_in"/>
+      <node ref="J2" pin="3" pinfunction="VDDA_3" pintype="power_in"/>
+      <node ref="J2" pin="8" pinfunction="VDDIO_8" pintype="power_in"/>
+      <node ref="L1" pin="1" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="TP2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="OUT_1" pintype="power_out"/>
+      <node ref="U1" pin="2" pinfunction="SNS_2" pintype="input"/>
+      <node ref="U2" pin="2" pinfunction="3V3_2" pintype="power_in"/>
+      <node ref="U3" pin="5" pinfunction="VDDH_5" pintype="power_in"/>
+      <node ref="U4" pin="19" pinfunction="VDD_19" pintype="passive"/>
+      <node ref="U4" pin="7" pinfunction="VDD_7" pintype="power_in"/>
+      <node ref="U5" pin="3" pinfunction="VDD_3" pintype="power_in"/>
+    </net>
+    <net code="2" name="+5V" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="D9" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="TP1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="EN_4" pintype="input"/>
+      <node ref="U1" pin="6" pinfunction="IN_6" pintype="power_in"/>
+    </net>
+    <net code="3" name="/BMV_IRQ1" class="Default">
+      <node ref="J2" pin="13" pinfunction="IRQ1_13" pintype="output"/>
+      <node ref="U2" pin="20" pinfunction="GPIO12/TOUCH12/ADC2_CH1/FSPICLK/FSPIIO6/SUBSPICLK_20" pintype="bidirectional"/>
+    </net>
+    <net code="4" name="/BMV_IRQ2" class="Default">
+      <node ref="J2" pin="12" pinfunction="IRQ2_12" pintype="output"/>
+      <node ref="U2" pin="21" pinfunction="GPIO13/TOUCH13/ADC2_CH2/FSPIQ/FSPIIO7/SUBSPIQ_21" pintype="bidirectional"/>
+    </net>
+    <net code="5" name="/BOOT" class="Default">
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="27" pinfunction="GPIO0/BOOT_27" pintype="bidirectional"/>
+    </net>
+    <net code="6" name="/CHIP_EN" class="Default">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="EN_3" pintype="input"/>
+    </net>
+    <net code="7" name="/D+" class="Default">
+      <node ref="C26" pin="1" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="TP6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="14" pinfunction="GPIO20/U1CTS/ADC2_CH9/CLK_OUT1/USB_D+_14" pintype="bidirectional"/>
+    </net>
+    <net code="8" name="/D-" class="Default">
+      <node ref="C27" pin="1" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="TP7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="13" pinfunction="GPIO19/U1RTS/ADC2_CH8/CLK_OUT2/USB_D-_13" pintype="bidirectional"/>
+    </net>
+    <net code="9" name="/D_BUSY_N" class="Default">
+      <node ref="J1" pin="9" pinfunction="BUSY_N_9" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="GPIO4/TOUCH4/ADC1_CH3_4" pintype="bidirectional"/>
+    </net>
+    <net code="10" name="/D_DC" class="Default">
+      <node ref="J1" pin="11" pinfunction="DC_11" pintype="passive"/>
+      <node ref="TP10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="GPIO7/TOUCH7/ADC1_CH6_7" pintype="bidirectional"/>
+    </net>
+    <net code="11" name="/D_RST_N" class="Default">
+      <node ref="J1" pin="10" pinfunction="RST_N_10" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="GPIO5/TOUCH5/ADC1_CH4_5" pintype="bidirectional"/>
+    </net>
+    <net code="12" name="/Display Port/D_GDR" class="Default">
+      <node ref="J1" pin="2" pinfunction="GDR_2" pintype="passive"/>
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="input"/>
+    </net>
+    <net code="13" name="/Display Port/D_RESE" class="Default">
+      <node ref="J1" pin="3" pinfunction="RESE_3" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+    </net>
+    <net code="14" name="/Display Port/D_VCOM" class="Default">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="J1" pin="24" pinfunction="VCOM_24" pintype="passive"/>
+    </net>
+    <net code="15" name="/Display Port/D_VDDD" class="Default">
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="J1" pin="18" pinfunction="VDDD_18" pintype="passive"/>
+    </net>
+    <net code="16" name="/Display Port/D_VDH" class="Default">
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="J1" pin="20" pinfunction="VDH_20" pintype="passive"/>
+    </net>
+    <net code="17" name="/Display Port/D_VDHR" class="Default">
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="J1" pin="5" pinfunction="VDHR_5" pintype="passive"/>
+    </net>
+    <net code="18" name="/Display Port/D_VDL" class="Default">
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="J1" pin="22" pinfunction="VDL_22" pintype="passive"/>
+    </net>
+    <net code="19" name="/Display Port/D_VGH" class="Default">
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="D5" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J1" pin="21" pinfunction="VGH_21" pintype="passive"/>
+    </net>
+    <net code="20" name="/Display Port/D_VGH_BD" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="D5" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="L1" pin="2" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="21" name="/Display Port/D_VGL" class="Default">
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="D4" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J1" pin="23" pinfunction="VGL_23" pintype="passive"/>
+    </net>
+    <net code="22" name="/Display Port/D_VGL_PD" class="Default">
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="K_1" pintype="passive"/>
+    </net>
+    <net code="23" name="/I2C_SCL" class="Default">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="TP5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="17" pinfunction="GPIO9/TOUCH9/ADC1_CH8/FSPIHD/SUBSPIHD_17" pintype="bidirectional"/>
+      <node ref="U3" pin="6" pinfunction="SCL_6" pintype="bidirectional"/>
+      <node ref="U4" pin="9" pinfunction="SCL_9" pintype="input"/>
+      <node ref="U5" pin="2" pinfunction="SCL_2" pintype="input"/>
+    </net>
+    <net code="24" name="/I2C_SDA" class="Default">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="TP4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="12" pinfunction="GPIO8/TOUCH8/ADC1_CH7/SUBSPICS1_12" pintype="bidirectional"/>
+      <node ref="U3" pin="3" pinfunction="SDA_3" pintype="bidirectional"/>
+      <node ref="U4" pin="10" pinfunction="SDA_10" pintype="bidirectional"/>
+      <node ref="U5" pin="1" pinfunction="SDA_1" pintype="bidirectional"/>
+    </net>
+    <net code="25" name="/LED_R" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+    </net>
+    <net code="26" name="/LED_Y" class="Default">
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+    </net>
+    <net code="27" name="/SPI_CS_BMV" class="Default">
+      <node ref="J2" pin="4" pinfunction="CSB_4" pintype="input"/>
+      <node ref="TP8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="19" pinfunction="GPIO11/TOUCH11/ADC2_CH0/FSPID/FSPIIO5/SUBSPID_19" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="/SPI_CS_DISP" class="Default">
+      <node ref="J1" pin="12" pinfunction="CSB_12" pintype="passive"/>
+      <node ref="TP9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="18" pinfunction="GPIO10/TOUCH10/ADC1_CH9/FSPICS0/FSPIIO4/SUBSPICS0_18" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="/SPI_MISO" class="Default">
+      <node ref="J2" pin="11" pinfunction="MISO_11" pintype="output"/>
+      <node ref="TP13" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="38" pinfunction="GPIO2/TOUCH2/ADC1_CH1_38" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="/SPI_MOSI" class="Default">
+      <node ref="J1" pin="14" pinfunction="SDA_14" pintype="passive"/>
+      <node ref="J2" pin="5" pinfunction="MOSI_5" pintype="input"/>
+      <node ref="TP12" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="39" pinfunction="GPIO1/TOUCH1/ADC1_CH0_39" pintype="bidirectional"/>
+    </net>
+    <net code="31" name="/SPI_SCL" class="Default">
+      <node ref="J1" pin="13" pinfunction="SCL_13" pintype="passive"/>
+      <node ref="J2" pin="6" pinfunction="SCK_6" pintype="input"/>
+      <node ref="TP11" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="GPIO6/TOUCH6/ADC1_CH5_6" pintype="bidirectional"/>
+    </net>
+    <net code="32" name="/Sensors/SGP4X_VDD" class="Default">
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="VDD_1" pintype="power_in"/>
+    </net>
+    <net code="33" name="/USB/CC1" class="Default">
+      <node ref="J3" pin="A5" pinfunction="CC1_A5" pintype="unspecified"/>
+      <node ref="J4" pin="A5" pinfunction="CC1_A5" pintype="unspecified"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+    </net>
+    <net code="34" name="/USB/CC2" class="Default">
+      <node ref="J3" pin="B5" pinfunction="CC2_B5" pintype="unspecified"/>
+      <node ref="J4" pin="B5" pinfunction="CC2_B5" pintype="unspecified"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+    </net>
+    <net code="35" name="/USB/USB_D+" class="Default">
+      <node ref="D7" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="J3" pin="A6" pinfunction="DP1_A6" pintype="unspecified"/>
+      <node ref="J3" pin="B6" pinfunction="DP2_B6" pintype="unspecified"/>
+      <node ref="J4" pin="A6" pinfunction="D+_A6" pintype="unspecified"/>
+      <node ref="J4" pin="B6" pinfunction="D+_B6" pintype="unspecified"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+    </net>
+    <net code="36" name="/USB/USB_D-" class="Default">
+      <node ref="D8" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="J3" pin="A7" pinfunction="DN1_A7" pintype="unspecified"/>
+      <node ref="J3" pin="B7" pinfunction="DN2_B7" pintype="unspecified"/>
+      <node ref="J4" pin="A7" pinfunction="D-_A7" pintype="unspecified"/>
+      <node ref="J4" pin="B7" pinfunction="D-_B7" pintype="unspecified"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+    </net>
+    <net code="37" name="GND" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C18" pin="2" pintype="passive"/>
+      <node ref="C19" pin="1" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="C23" pin="1" pintype="passive"/>
+      <node ref="C24" pin="1" pintype="passive"/>
+      <node ref="C25" pin="1" pintype="passive"/>
+      <node ref="C26" pin="2" pintype="passive"/>
+      <node ref="C27" pin="2" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D6" pin="2" pinfunction="A2_2" pintype="passive"/>
+      <node ref="D7" pin="2" pinfunction="A2_2" pintype="passive"/>
+      <node ref="D8" pin="2" pinfunction="A2_2" pintype="passive"/>
+      <node ref="J1" pin="17" pinfunction="GND_17" pintype="power_in"/>
+      <node ref="J1" pin="8" pinfunction="BS_8" pintype="passive"/>
+      <node ref="J1" pin="S" pinfunction="SHIELD_S" pintype="passive"/>
+      <node ref="J2" pin="14" pinfunction="SHELL_14" pintype="passive"/>
+      <node ref="J2" pin="15" pinfunction="SHELL_15" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="VSSA_2" pintype="power_in"/>
+      <node ref="J2" pin="7" pinfunction="PS_7" pintype="input"/>
+      <node ref="J2" pin="9" pinfunction="VSSD_9" pintype="power_in"/>
+      <node ref="J3" pin="1" pinfunction="SHELL_1" pintype="unspecified"/>
+      <node ref="J3" pin="2" pinfunction="SHELL_2" pintype="unspecified"/>
+      <node ref="J3" pin="3" pinfunction="SHELL_3" pintype="unspecified"/>
+      <node ref="J3" pin="4" pinfunction="SHELL_4" pintype="unspecified"/>
+      <node ref="J3" pin="A1B12" pinfunction="GND_A1B12" pintype="unspecified"/>
+      <node ref="J3" pin="B1A12" pinfunction="GND_B1A12" pintype="unspecified"/>
+      <node ref="J4" pin="A1" pinfunction="GND_A1" pintype="unspecified"/>
+      <node ref="J4" pin="A12" pinfunction="GND_A12" pintype="unspecified"/>
+      <node ref="J4" pin="B1" pinfunction="GND_B1" pintype="unspecified"/>
+      <node ref="J4" pin="B12" pinfunction="GND_B12" pintype="unspecified"/>
+      <node ref="J4" pin="S1" pinfunction="SHIELD_S1" pintype="unspecified"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="TP3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="U1" pin="5" pinfunction="GND_5" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="PAD_7" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="U2" pin="40" pinfunction="GND_40" pintype="passive"/>
+      <node ref="U2" pin="41" pinfunction="GND_41" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="VSS_2" pintype="power_in"/>
+      <node ref="U3" pin="4" pinfunction="N/A_4" pintype="passive"/>
+      <node ref="U3" pin="7" pinfunction="EXP_7" pintype="power_in"/>
+      <node ref="U4" pin="20" pinfunction="GND_20" pintype="passive"/>
+      <node ref="U4" pin="21" pinfunction="GND_21" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="GND_6" pintype="power_in"/>
+      <node ref="U5" pin="4" pinfunction="VSS_4" pintype="power_in"/>
+    </net>
+    <net code="38" name="VBUS" class="Default">
+      <node ref="D6" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="D9" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J3" pin="A4B9" pinfunction="VBUS_A4B9" pintype="unspecified"/>
+      <node ref="J3" pin="B4A9" pinfunction="VBUS_B4A9" pintype="unspecified"/>
+      <node ref="J4" pin="A4" pinfunction="VBUS_A4" pintype="unspecified"/>
+      <node ref="J4" pin="A9" pinfunction="VBUS_A9" pintype="unspecified"/>
+      <node ref="J4" pin="B4" pinfunction="VBUS_B4" pintype="unspecified"/>
+      <node ref="J4" pin="B9" pinfunction="VBUS_B9" pintype="unspecified"/>
+    </net>
+    <net code="39" name="unconnected-(J1-NC-Pad1)" class="Default">
+      <node ref="J1" pin="1" pinfunction="NC_1" pintype="no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(J1-NC-Pad4)" class="Default">
+      <node ref="J1" pin="4" pinfunction="NC_4" pintype="no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(J1-NC-Pad6)" class="Default">
+      <node ref="J1" pin="6" pinfunction="NC_6" pintype="no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(J1-NC-Pad7)" class="Default">
+      <node ref="J1" pin="7" pinfunction="NC_7" pintype="no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(J1-NC-Pad19)" class="Default">
+      <node ref="J1" pin="19" pinfunction="NC_19" pintype="no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(J3-SBU1-PadA8)" class="Default">
+      <node ref="J3" pin="A8" pinfunction="SBU1_A8" pintype="unspecified+no_connect"/>
+    </net>
+    <net code="45" name="unconnected-(J3-SBU2-PadB8)" class="Default">
+      <node ref="J3" pin="B8" pinfunction="SBU2_B8" pintype="unspecified+no_connect"/>
+    </net>
+    <net code="46" name="unconnected-(J4-SBU1-PadA8)" class="Default">
+      <node ref="J4" pin="A8" pinfunction="SBU1_A8" pintype="unspecified+no_connect"/>
+    </net>
+    <net code="47" name="unconnected-(J4-SBU2-PadB8)" class="Default">
+      <node ref="J4" pin="B8" pinfunction="SBU2_B8" pintype="unspecified+no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(U2-GPIO3/TOUCH3/ADC1_CH2-Pad15)" class="Default">
+      <node ref="U2" pin="15" pinfunction="GPIO3/TOUCH3/ADC1_CH2_15" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(U2-GPIO14/TOUCH14/ADC2_CH3/FSPIWP/FSPIDQS/SUBSPIWP-Pad22)" class="Default">
+      <node ref="U2" pin="22" pinfunction="GPIO14/TOUCH14/ADC2_CH3/FSPIWP/FSPIDQS/SUBSPIWP_22" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(U2-GPIO15/U0RTS/ADC2_CH4/XTAL_32K_P-Pad8)" class="Default">
+      <node ref="U2" pin="8" pinfunction="GPIO15/U0RTS/ADC2_CH4/XTAL_32K_P_8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="51" name="unconnected-(U2-GPIO16/U0CTS/ADC2_CH5/XTAL_32K_N-Pad9)" class="Default">
+      <node ref="U2" pin="9" pinfunction="GPIO16/U0CTS/ADC2_CH5/XTAL_32K_N_9" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="52" name="unconnected-(U2-GPIO17/U1TXD/ADC2_CH6-Pad10)" class="Default">
+      <node ref="U2" pin="10" pinfunction="GPIO17/U1TXD/ADC2_CH6_10" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="53" name="unconnected-(U2-GPIO18/U1RXD/ADC2_CH7/CLK_OUT3-Pad11)" class="Default">
+      <node ref="U2" pin="11" pinfunction="GPIO18/U1RXD/ADC2_CH7/CLK_OUT3_11" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="54" name="unconnected-(U2-GPIO21-Pad23)" class="Default">
+      <node ref="U2" pin="23" pinfunction="GPIO21_23" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="55" name="unconnected-(U2-GPIO38/FSPIWP/SUBSPIWP-Pad31)" class="Default">
+      <node ref="U2" pin="31" pinfunction="GPIO38/FSPIWP/SUBSPIWP_31" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="56" name="unconnected-(U2-GPIO45-Pad26)" class="Default">
+      <node ref="U2" pin="26" pinfunction="GPIO45_26" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="57" name="unconnected-(U2-GPIO46-Pad16)" class="Default">
+      <node ref="U2" pin="16" pinfunction="GPIO46_16" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="58" name="unconnected-(U2-GPIO47/SPICLK_P/SUBSPICLK_P_DIFF-Pad24)" class="Default">
+      <node ref="U2" pin="24" pinfunction="GPIO47/SPICLK_P/SUBSPICLK_P_DIFF_24" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="59" name="unconnected-(U2-GPIO48/SPICLK_N/SUBSPICLK_N_DIFF-Pad25)" class="Default">
+      <node ref="U2" pin="25" pinfunction="GPIO48/SPICLK_N/SUBSPICLK_N_DIFF_25" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(U2-MTCK/GPIO39/CLK_OUT3/SUBSPICS1-Pad32)" class="Default">
+      <node ref="U2" pin="32" pinfunction="MTCK/GPIO39/CLK_OUT3/SUBSPICS1_32" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(U2-MTDI/GPIO41/CLK_OUT1-Pad34)" class="Default">
+      <node ref="U2" pin="34" pinfunction="MTDI/GPIO41/CLK_OUT1_34" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(U2-MTDO/GPIO40/CLK_OUT2-Pad33)" class="Default">
+      <node ref="U2" pin="33" pinfunction="MTDO/GPIO40/CLK_OUT2_33" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(U2-MTMS/GPIO42-Pad35)" class="Default">
+      <node ref="U2" pin="35" pinfunction="MTMS/GPIO42_35" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="64" name="unconnected-(U2-SPIDQS/GPIO37/FSPIQ/SUBSPIQ-Pad30)" class="Default">
+      <node ref="U2" pin="30" pinfunction="SPIDQS/GPIO37/FSPIQ/SUBSPIQ_30" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(U2-SPIIO6/GPIO35/FSPID/SUBSPID-Pad28)" class="Default">
+      <node ref="U2" pin="28" pinfunction="SPIIO6/GPIO35/FSPID/SUBSPID_28" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(U2-SPIIO7/GPIO36/FSPICLK/SUBSPICLK-Pad29)" class="Default">
+      <node ref="U2" pin="29" pinfunction="SPIIO7/GPIO36/FSPICLK/SUBSPICLK_29" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(U2-U0RXD/GPIO44/CLK_OUT2-Pad36)" class="Default">
+      <node ref="U2" pin="36" pinfunction="U0RXD/GPIO44/CLK_OUT2_36" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(U2-U0TXD/GPIO43/CLK_OUT1-Pad37)" class="Default">
+      <node ref="U2" pin="37" pinfunction="U0TXD/GPIO43/CLK_OUT1_37" pintype="bidirectional+no_connect"/>
+    </net>
+  </nets>
+</export>

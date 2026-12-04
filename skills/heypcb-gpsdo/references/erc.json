@@ -1,0 +1,877 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-29T17:26:03",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/eee7141a-e642-4483-bd82-9e30f19dc9ff",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR05 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 52.07,
+                                "y": 39.37
+                            },
+                            "uuid": "67d68203-c991-416d-8852-feb8d3c1257a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR06 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 66.04,
+                                "y": 33.02
+                            },
+                            "uuid": "d17b53b9-49a7-42be-a1f9-a1073940851b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR02 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 154.94,
+                                "y": 151.13
+                            },
+                            "uuid": "5bc5e1ac-549c-4b7f-bf69-9807a245cd8e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "类型为 Output 和 Power output 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U4 引脚 10 [VLOGIC, Output, Line]",
+                            "pos": {
+                                "x": 187.96,
+                                "y": 68.58
+                            },
+                            "uuid": "9ec0295c-258c-4ddf-bc7e-6ceaf588dd3c"
+                        },
+                        {
+                            "description": "Symbol U7 引脚 2 [VO, Power output, Line]",
+                            "pos": {
+                                "x": 247.65,
+                                "y": 31.75
+                            },
+                            "uuid": "eae6da26-fe64-4e21-b0f7-98bbdf177d34"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "类型为 Output 和 Output 的引脚已连接",
+                    "items": [
+                        {
+                            "description": "Symbol U4 引脚 8 [LDAC, Output, Line]",
+                            "pos": {
+                                "x": 187.96,
+                                "y": 73.66
+                            },
+                            "uuid": "84394d97-bea2-4ce0-b39c-4ed06793a40a"
+                        },
+                        {
+                            "description": "Symbol U4 引脚 9 [DGND, Output, Line]",
+                            "pos": {
+                                "x": 187.96,
+                                "y": 71.12
+                            },
+                            "uuid": "7c025581-a3fb-4743-8548-314d2ba429b7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "符号 'Thermistor_NTC_US' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 TH1 [Thermistor_NTC_US]",
+                            "pos": {
+                                "x": 29.21,
+                                "y": 102.87
+                            },
+                            "uuid": "449d3bfa-8c2f-42d3-840f-0226beaeab2a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C3 [C_Small]",
+                            "pos": {
+                                "x": 48.26,
+                                "y": 33.02
+                            },
+                            "uuid": "5e43c7aa-faf2-4f6d-9dea-5b18d6567906"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C32 [C_Small]",
+                            "pos": {
+                                "x": 52.07,
+                                "y": 104.14
+                            },
+                            "uuid": "cdaa785d-414c-4a35-8d34-c37a2ef89167"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C4 [C_Small]",
+                            "pos": {
+                                "x": 55.88,
+                                "y": 33.02
+                            },
+                            "uuid": "5166f868-2ce6-43b2-996f-ef6743a7e9f8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C5 [C_Small]",
+                            "pos": {
+                                "x": 66.04,
+                                "y": 39.37
+                            },
+                            "uuid": "3a37ff34-07e4-416d-beac-1c859e15da27"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "当前配置中不包含封装库 'OCXO'",
+                    "items": [
+                        {
+                            "description": "符号 OSC5A2B1 [OSC5AB02]",
+                            "pos": {
+                                "x": 81.28,
+                                "y": 30.48
+                            },
+                            "uuid": "75d3d4b1-4676-49a2-b393-e87cf788d61a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "当前配置不包含符号库 'OSC5A2B02'",
+                    "items": [
+                        {
+                            "description": "符号 OSC5A2B1 [OSC5AB02]",
+                            "pos": {
+                                "x": 81.28,
+                                "y": 30.48
+                            },
+                            "uuid": "75d3d4b1-4676-49a2-b393-e87cf788d61a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C6 [C_Small]",
+                            "pos": {
+                                "x": 115.57,
+                                "y": 31.75
+                            },
+                            "uuid": "6f78a1d7-47f2-4cd0-854f-5e073141faab"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C7 [C_Small]",
+                            "pos": {
+                                "x": 115.57,
+                                "y": 72.39
+                            },
+                            "uuid": "44f1e655-29f9-484c-8e05-220cafbb3b80"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C8 [C_Small]",
+                            "pos": {
+                                "x": 123.19,
+                                "y": 31.75
+                            },
+                            "uuid": "360f49f9-624d-490b-9d2b-8bb35f210ac3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C9 [C_Small]",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 72.39
+                            },
+                            "uuid": "f2befc66-abae-4e91-abce-be94af415644"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "当前配置不包含符号库 'nexperia'",
+                    "items": [
+                        {
+                            "description": "符号 U8 [74HC161]",
+                            "pos": {
+                                "x": 134.62,
+                                "y": 135.89
+                            },
+                            "uuid": "c07d5410-4b10-4747-b012-83e03414f202"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C10 [C_Small]",
+                            "pos": {
+                                "x": 140.97,
+                                "y": 80.01
+                            },
+                            "uuid": "01928d71-ea38-4a06-a004-247d8c74aa54"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C11 [C_Small]",
+                            "pos": {
+                                "x": 148.59,
+                                "y": 80.01
+                            },
+                            "uuid": "93138fb8-c560-423e-b1d5-79eaeb0d86ae"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C12 [C_Small]",
+                            "pos": {
+                                "x": 151.13,
+                                "y": 41.91
+                            },
+                            "uuid": "be2204e0-2c61-4501-b8c2-b4ee78101777"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C1 [C_Small]",
+                            "pos": {
+                                "x": 154.94,
+                                "y": 146.05
+                            },
+                            "uuid": "b9143fd0-58f9-4e9e-bd84-f792d77e011a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C13 [C_Small]",
+                            "pos": {
+                                "x": 158.75,
+                                "y": 38.1
+                            },
+                            "uuid": "10eb6d5b-24f2-4572-90c0-1a3683eceedc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C14 [C_Small]",
+                            "pos": {
+                                "x": 166.37,
+                                "y": 38.1
+                            },
+                            "uuid": "79088ba9-4ad0-47bd-8137-8e884299712a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "当前配置不包含符号库 'AD5541A'",
+                    "items": [
+                        {
+                            "description": "符号 U4 [AD5541A]",
+                            "pos": {
+                                "x": 177.8,
+                                "y": 72.39
+                            },
+                            "uuid": "eba7e986-495c-4ab4-83d8-f53ec3afdebd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C38 [C_Small]",
+                            "pos": {
+                                "x": 219.71,
+                                "y": 113.03
+                            },
+                            "uuid": "6d01ea10-5b72-4b71-9e66-526fd5da2349"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C15 [C_Small]",
+                            "pos": {
+                                "x": 231.14,
+                                "y": 72.39
+                            },
+                            "uuid": "9792bb71-74ce-431a-b0c5-aae31cf62c4a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C39 [C_Small]",
+                            "pos": {
+                                "x": 232.41,
+                                "y": 113.03
+                            },
+                            "uuid": "29611dbe-a100-4cc4-b3dc-3d16fe0b86f3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'Crystal_GND23' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 X1 [Crystal_GND23]",
+                            "pos": {
+                                "x": 35.56,
+                                "y": 34.29
+                            },
+                            "uuid": "67f70ab7-b7fb-448b-b19a-09e103a07d28"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C16 [C_Small]",
+                            "pos": {
+                                "x": 35.56,
+                                "y": 43.18
+                            },
+                            "uuid": "0c29f9c8-56e9-4cc7-8bd7-ead15b506ff9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C18 [C_Small]",
+                            "pos": {
+                                "x": 36.83,
+                                "y": 181.61
+                            },
+                            "uuid": "ae852da6-67ea-4969-aa50-fdd01bee906e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C17 [C_Small]",
+                            "pos": {
+                                "x": 53.34,
+                                "y": 39.37
+                            },
+                            "uuid": "58d43041-da7b-47c2-848e-57fa497c2ee8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C19 [C_Small]",
+                            "pos": {
+                                "x": 92.71,
+                                "y": 36.83
+                            },
+                            "uuid": "b60a9639-e1ee-41e5-b7d1-fdbd2a8a8745"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C20 [C_Small]",
+                            "pos": {
+                                "x": 97.79,
+                                "y": 36.83
+                            },
+                            "uuid": "6fab0851-04bf-489d-aab6-d6f10868affd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C21 [C_Small]",
+                            "pos": {
+                                "x": 102.87,
+                                "y": 36.83
+                            },
+                            "uuid": "36fa3e8d-ffff-4ccb-87b7-b17f91a0f631"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C26 [C_Small]",
+                            "pos": {
+                                "x": 105.41,
+                                "y": 64.77
+                            },
+                            "uuid": "0a69f04b-0f54-4822-a13a-1d32ab9f4b9c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C22 [C_Small]",
+                            "pos": {
+                                "x": 107.95,
+                                "y": 36.83
+                            },
+                            "uuid": "b4c53261-0d36-4ca7-8384-51c666f33908"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C23 [C_Small]",
+                            "pos": {
+                                "x": 113.03,
+                                "y": 36.83
+                            },
+                            "uuid": "6c0bd6ee-ccec-4eb3-8058-7f8e99c7d56d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C27 [C_Small]",
+                            "pos": {
+                                "x": 113.03,
+                                "y": 64.77
+                            },
+                            "uuid": "0a2fae6d-1c53-46ae-a773-608dacc53848"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C24 [C_Small]",
+                            "pos": {
+                                "x": 118.11,
+                                "y": 36.83
+                            },
+                            "uuid": "170a9ff0-fb33-483b-a36f-8d6e9f421054"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C25 [C_Small]",
+                            "pos": {
+                                "x": 124.46,
+                                "y": 36.83
+                            },
+                            "uuid": "685d8d3a-12cb-4ecd-8ff6-ed872e37334a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C36 [C_Small]",
+                            "pos": {
+                                "x": 134.62,
+                                "y": 113.03
+                            },
+                            "uuid": "f4b829dd-c74a-4166-9721-2ac2536ba232"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C37 [C_Small]",
+                            "pos": {
+                                "x": 142.24,
+                                "y": 113.03
+                            },
+                            "uuid": "c73b6385-3249-4d6f-9e0f-f7e0afa66ecf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C28 [C_Small]",
+                            "pos": {
+                                "x": 223.52,
+                                "y": 35.56
+                            },
+                            "uuid": "70f3a2c3-bdcc-4dc9-8a76-5c0252913f70"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C2 [C_Small]",
+                            "pos": {
+                                "x": 228.6,
+                                "y": 66.04
+                            },
+                            "uuid": "7e617595-d901-4085-a31b-789a729f9024"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'USB_C_Receptacle_USB2.0_14P' 与来源库 'Connector' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 J3 [USB_C_Receptacle_USB2.0_14P]",
+                            "pos": {
+                                "x": 228.6,
+                                "y": 130.81
+                            },
+                            "uuid": "a57a08c9-84dc-4244-9930-c05ab97c1be4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C40 [C_Small]",
+                            "pos": {
+                                "x": 241.3,
+                                "y": 66.04
+                            },
+                            "uuid": "e8c49ab0-d4d7-424f-91bb-fea6490f0f9a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C29 [C_Small]",
+                            "pos": {
+                                "x": 256.54,
+                                "y": 35.56
+                            },
+                            "uuid": "60ca9ea2-9d22-4516-9886-54b3a72c59f5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C30 [C_Small]",
+                            "pos": {
+                                "x": 261.62,
+                                "y": 35.56
+                            },
+                            "uuid": "33afb137-e3df-4010-b1c5-251364cce1ca"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C31 [C_Small]",
+                            "pos": {
+                                "x": 266.7,
+                                "y": 35.56
+                            },
+                            "uuid": "a5091ec2-673b-4216-a1ee-fbbe2bf99b5d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C34 [C_Small]",
+                            "pos": {
+                                "x": 267.97,
+                                "y": 119.38
+                            },
+                            "uuid": "eac93841-648f-4762-b7bc-6b7adca9e550"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C33 [C_Small]",
+                            "pos": {
+                                "x": 271.78,
+                                "y": 35.56
+                            },
+                            "uuid": "219d94df-fc55-4a44-a724-43e9e8bfb055"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'C_Small' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 C35 [C_Small]",
+                            "pos": {
+                                "x": 275.59,
+                                "y": 119.38
+                            },
+                            "uuid": "c2e35147-1f42-46a1-ba75-e9baeb567365"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        },
+        {
+            "path": "/Microcontroller/",
+            "uuid_path": "/eee7141a-e642-4483-bd82-9e30f19dc9ff/4414afa9-cc8c-45e6-991c-aa153eefa9c2",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U6 引脚 9 [VDDA, Power input, Line]",
+                            "pos": {
+                                "x": 64.77,
+                                "y": 101.6
+                            },
+                            "uuid": "bd4eff22-599f-4e4a-98a4-9762d572543a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "VDD_3V3 和 VCC_3.3V 都连接到同一项上; 将使用 VDD_3V3 作为网表中的网络名称",
+                    "items": [
+                        {
+                            "description": "全局标签 'VDD_3V3'",
+                            "pos": {
+                                "x": 52.07,
+                                "y": 95.25
+                            },
+                            "uuid": "dddd7748-c485-4da1-b96a-c392bcd35ee5"
+                        },
+                        {
+                            "description": "Symbol #PWR072 引脚 1 [Power input, Line]",
+                            "pos": {
+                                "x": 237.49,
+                                "y": 60.96
+                            },
+                            "uuid": "5607cc92-b9e0-4317-8e57-224c464f1c6f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "multiple_net_names"
+                }
+            ]
+        }
+    ],
+    "source": "gpsdo.kicad_sch"
+}

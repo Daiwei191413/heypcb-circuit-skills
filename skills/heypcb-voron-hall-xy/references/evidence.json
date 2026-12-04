@@ -1,0 +1,588 @@
+{
+  "board": "HallEffectXY-Endstop.kicad_pcb",
+  "copper_layers": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "footprints": [
+    {
+      "ref": "G***",
+      "value": "LOGO",
+      "side": "F.Cu",
+      "xy_mm": [
+        145.5,
+        93.0
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "G***",
+      "value": "LOGO",
+      "side": "B.Cu",
+      "xy_mm": [
+        142.5,
+        101.0
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "REF**",
+      "value": "MountingHole_3.2mm_M3",
+      "side": "F.Cu",
+      "xy_mm": [
+        167.0,
+        98.75
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "REF**",
+      "value": "MountingHole_3.2mm_M3",
+      "side": "F.Cu",
+      "xy_mm": [
+        127.75,
+        98.75
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "R5",
+      "value": "1.00K",
+      "side": "B.Cu",
+      "xy_mm": [
+        133.938,
+        104.9915
+      ],
+      "pads": {
+        "2": "Net-(D3-Pad1)",
+        "1": "GND"
+      }
+    },
+    {
+      "ref": "D3",
+      "value": "LED_0805",
+      "side": "B.Cu",
+      "xy_mm": [
+        133.938,
+        107.5315
+      ],
+      "pads": {
+        "2": "+5V",
+        "1": "Net-(D3-Pad1)"
+      }
+    },
+    {
+      "ref": "R1",
+      "value": "1.00K",
+      "side": "F.Cu",
+      "xy_mm": [
+        150.194,
+        104.009
+      ],
+      "pads": {
+        "1": "Net-(C1-Pad1)",
+        "2": "Net-(R1-Pad2)"
+      }
+    },
+    {
+      "ref": "R2",
+      "value": "10.0k",
+      "side": "F.Cu",
+      "xy_mm": [
+        150.956,
+        107.311
+      ],
+      "pads": {
+        "1": "Net-(C1-Pad1)",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C1",
+      "value": "0.1uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        148.797,
+        107.311
+      ],
+      "pads": {
+        "1": "Net-(C1-Pad1)",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "D1",
+      "value": "LED_0805",
+      "side": "F.Cu",
+      "xy_mm": [
+        127.6365,
+        107.085
+      ],
+      "pads": {
+        "1": "Net-(D1-Pad1)",
+        "2": "+3V3"
+      }
+    },
+    {
+      "ref": "R9",
+      "value": "1.00K",
+      "side": "F.Cu",
+      "xy_mm": [
+        130.9385,
+        108.355
+      ],
+      "pads": {
+        "1": "Net-(D1-Pad1)",
+        "2": "X_SIG"
+      }
+    },
+    {
+      "ref": "U1",
+      "value": "SS49E",
+      "side": "F.Cu",
+      "xy_mm": [
+        124.5885,
+        106.831
+      ],
+      "pads": {
+        "1": "+3V3",
+        "2": "Net-(U1-Pad2)",
+        "3": "GND"
+      }
+    },
+    {
+      "ref": "C5",
+      "value": "1uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        130.9385,
+        105.815
+      ],
+      "pads": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "U3",
+      "value": "LM393",
+      "side": "F.Cu",
+      "xy_mm": [
+        142.8,
+        101.2
+      ],
+      "pads": {
+        "1": "X_SIG",
+        "2": "Net-(U1-Pad2)",
+        "3": "Net-(C1-Pad1)",
+        "4": "GND",
+        "5": "Net-(U2-Pad2)",
+        "6": "Net-(C2-Pad1)",
+        "7": "Y_SIG",
+        "8": "+3V3"
+      }
+    },
+    {
+      "ref": "VR1",
+      "value": "10.0K",
+      "side": "B.Cu",
+      "xy_mm": [
+        155.754,
+        106.534
+      ],
+      "pads": {
+        "3": "+3V3",
+        "2": "Net-(R1-Pad2)",
+        "1": "Net-(R1-Pad2)"
+      }
+    },
+    {
+      "ref": "VR2",
+      "value": "10.0K",
+      "side": "B.Cu",
+      "xy_mm": [
+        155.754,
+        98.406
+      ],
+      "pads": {
+        "3": "+3V3",
+        "2": "Net-(R3-Pad2)",
+        "1": "Net-(R3-Pad2)"
+      }
+    },
+    {
+      "ref": "U4",
+      "value": "AP2127K-3.3",
+      "side": "F.Cu",
+      "xy_mm": [
+        135.208,
+        101.088
+      ],
+      "pads": {
+        "5": "+3V3",
+        "3": "+5V",
+        "2": "GND",
+        "1": "+5V"
+      }
+    },
+    {
+      "ref": "U2",
+      "value": "SS49E",
+      "side": "F.Cu",
+      "xy_mm": [
+        174.55,
+        93.612
+      ],
+      "pads": {
+        "3": "GND",
+        "2": "Net-(U2-Pad2)",
+        "1": "+3V3"
+      }
+    },
+    {
+      "ref": "R10",
+      "value": "1.00K",
+      "side": "F.Cu",
+      "xy_mm": [
+        173.3715,
+        99.499
+      ],
+      "pads": {
+        "2": "Y_SIG",
+        "1": "Net-(D2-Pad1)"
+      }
+    },
+    {
+      "ref": "R4",
+      "value": "10.0k",
+      "side": "F.Cu",
+      "xy_mm": [
+        150.956,
+        99.183
+      ],
+      "pads": {
+        "2": "GND",
+        "1": "Net-(C2-Pad1)"
+      }
+    },
+    {
+      "ref": "R3",
+      "value": "1.00K",
+      "side": "F.Cu",
+      "xy_mm": [
+        150.194,
+        95.881
+      ],
+      "pads": {
+        "2": "Net-(R3-Pad2)",
+        "1": "Net-(C2-Pad1)"
+      }
+    },
+    {
+      "ref": "J1",
+      "value": "CONN_01X04",
+      "side": "B.Cu",
+      "xy_mm": [
+        146.356,
+        107.9
+      ],
+      "pads": {
+        "4": "+5V",
+        "3": "Y_SIG",
+        "2": "X_SIG",
+        "1": "GND"
+      }
+    },
+    {
+      "ref": "D2",
+      "value": "LED_0805",
+      "side": "F.Cu",
+      "xy_mm": [
+        174.578,
+        96.578
+      ],
+      "pads": {
+        "2": "+3V3",
+        "1": "Net-(D2-Pad1)"
+      }
+    },
+    {
+      "ref": "C8",
+      "value": "10uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        135.18,
+        104.248
+      ],
+      "pads": {
+        "2": "GND",
+        "1": "+5V"
+      }
+    },
+    {
+      "ref": "C7",
+      "value": "1uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        139.1,
+        98.66
+      ],
+      "pads": {
+        "2": "+3V3",
+        "1": "GND"
+      }
+    },
+    {
+      "ref": "C6",
+      "value": "1uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        175.5305,
+        99.499
+      ],
+      "pads": {
+        "2": "GND",
+        "1": "+3V3"
+      }
+    },
+    {
+      "ref": "C4",
+      "value": "1uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        135.208,
+        97.786
+      ],
+      "pads": {
+        "2": "GND",
+        "1": "+3V3"
+      }
+    },
+    {
+      "ref": "C3",
+      "value": "1uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        135.18,
+        106.6864
+      ],
+      "pads": {
+        "2": "GND",
+        "1": "+5V"
+      }
+    },
+    {
+      "ref": "C2",
+      "value": "0.1uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        148.797,
+        99.183
+      ],
+      "pads": {
+        "2": "GND",
+        "1": "Net-(C2-Pad1)"
+      }
+    }
+  ],
+  "routes": {
+    "GND": {
+      "tracks": 27,
+      "vias": 11,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.508
+      ]
+    },
+    "+3V3": {
+      "tracks": 10,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.508
+      ]
+    },
+    "Net-(D1-Pad1)": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "Net-(C1-Pad1)": {
+      "tracks": 6,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "Net-(C2-Pad1)": {
+      "tracks": 6,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "+5V": {
+      "tracks": 13,
+      "vias": 0,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.508
+      ]
+    },
+    "Y_SIG": {
+      "tracks": 15,
+      "vias": 3,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "X_SIG": {
+      "tracks": 5,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "Net-(D2-Pad1)": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "Net-(R1-Pad2)": {
+      "tracks": 4,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "Net-(R3-Pad2)": {
+      "tracks": 4,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "Net-(U1-Pad2)": {
+      "tracks": 8,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "Net-(U2-Pad2)": {
+      "tracks": 8,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "Net-(D3-Pad1)": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "B.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    }
+  },
+  "zones": [
+    {
+      "net": "GND",
+      "layers": [
+        "B.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "+3V3",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    }
+  ],
+  "edge_control_point_span_mm": [
+    56.0,
+    20.0
+  ],
+  "netlist_compare_2plus": {
+    "sch": 14,
+    "pcb": 14,
+    "shared": 14,
+    "schematic_only": [],
+    "pcb_only": []
+  },
+  "schematic_values": {
+    "J1": "CONN_01X04",
+    "R4": "10.0k",
+    "C2": "0.1uF",
+    "VR2": "10.0K",
+    "U4": "AP2127K-3.3",
+    "U3": "LM393",
+    "C8": "10uF",
+    "U2": "SS39ET",
+    "D2": "LED_0805",
+    "C7": "1uF",
+    "R1": "1.00K",
+    "D1": "LED_0805",
+    "R3": "1.00K",
+    "C6": "1uF",
+    "C5": "1uF",
+    "C3": "1uF",
+    "C4": "1uF",
+    "U1": "SS39ET",
+    "R2": "10.0k",
+    "C1": "0.1uF",
+    "R9": "1.00K",
+    "R10": "1.00K",
+    "VR1": "10.0K",
+    "D3": "LED_0805",
+    "R5": "1.00K"
+  }
+}

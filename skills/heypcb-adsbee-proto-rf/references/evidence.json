@@ -1,0 +1,425 @@
+{
+  "board": "proto_ads_bee_rf_board.kicad_pcb",
+  "copper_layers": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "footprints": [
+    {
+      "ref": "H2",
+      "value": "MountingHole",
+      "side": "F.Cu",
+      "xy_mm": [
+        70.0,
+        18.0
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "D1",
+      "value": "40V 1A",
+      "side": "F.Cu",
+      "xy_mm": [
+        47.81,
+        33.0
+      ],
+      "pads": {
+        "1": "Net-(D1-K)",
+        "2": "+5V"
+      }
+    },
+    {
+      "ref": "C8",
+      "value": "39pF",
+      "side": "F.Cu",
+      "xy_mm": [
+        64.0,
+        25.0
+      ],
+      "pads": {
+        "1": "Net-(X2-OUT)",
+        "2": "/OUT"
+      }
+    },
+    {
+      "ref": "C6",
+      "value": "10uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        58.9,
+        33.95
+      ],
+      "pads": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "U2",
+      "value": "BGA2818",
+      "side": "F.Cu",
+      "xy_mm": [
+        52.5875,
+        24.249999
+      ],
+      "pads": {
+        "1": "+3V3",
+        "2": "GND",
+        "3": "Net-(C5-Pad1)",
+        "4": "GND",
+        "5": "GND",
+        "6": "Net-(C4-Pad2)"
+      }
+    },
+    {
+      "ref": "H3",
+      "value": "MountingHole",
+      "side": "F.Cu",
+      "xy_mm": [
+        34.0,
+        38.0
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "C5",
+      "value": "39pF",
+      "side": "F.Cu",
+      "xy_mm": [
+        55.5875,
+        24.249999
+      ],
+      "pads": {
+        "1": "Net-(C5-Pad1)",
+        "2": "Net-(X2-IN)"
+      }
+    },
+    {
+      "ref": "H4",
+      "value": "MountingHole",
+      "side": "F.Cu",
+      "xy_mm": [
+        70.0,
+        38.0
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "X1",
+      "value": "SF2321D",
+      "side": "F.Cu",
+      "xy_mm": [
+        45.5875,
+        25.0
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "Net-(X1-IN)",
+        "3": "GND",
+        "4": "GND",
+        "5": "Net-(X1-OUT)",
+        "6": "GND"
+      }
+    },
+    {
+      "ref": "C7",
+      "value": "10uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        61.0,
+        33.949999
+      ],
+      "pads": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C4",
+      "value": "39pF",
+      "side": "F.Cu",
+      "xy_mm": [
+        49.5875,
+        25.249999
+      ],
+      "pads": {
+        "1": "Net-(X1-OUT)",
+        "2": "Net-(C4-Pad2)"
+      }
+    },
+    {
+      "ref": "H1",
+      "value": "MountingHole",
+      "side": "F.Cu",
+      "xy_mm": [
+        34.0,
+        18.0
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "J6",
+      "value": "Conn_Coaxial",
+      "side": "F.Cu",
+      "xy_mm": [
+        71.0,
+        28.0
+      ],
+      "pads": {
+        "1": "/OUT",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "J1",
+      "value": "Conn_Coaxial",
+      "side": "F.Cu",
+      "xy_mm": [
+        33.0,
+        28.0
+      ],
+      "pads": {
+        "1": "/IN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C2",
+      "value": "10uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        48.0,
+        36.0
+      ],
+      "pads": {
+        "1": "Net-(D1-K)",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "X2",
+      "value": "SF2321D",
+      "side": "F.Cu",
+      "xy_mm": [
+        59.5875,
+        25.0
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "Net-(X2-IN)",
+        "3": "GND",
+        "4": "GND",
+        "5": "Net-(X2-OUT)",
+        "6": "GND"
+      }
+    },
+    {
+      "ref": "C3",
+      "value": "39pF",
+      "side": "F.Cu",
+      "xy_mm": [
+        41.0,
+        25.0
+      ],
+      "pads": {
+        "1": "/IN",
+        "2": "Net-(X1-IN)"
+      }
+    },
+    {
+      "ref": "U1",
+      "value": "AZ1117-3.3",
+      "side": "F.Cu",
+      "xy_mm": [
+        54.0,
+        36.0
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "+3V3",
+        "3": "Net-(D1-K)"
+      }
+    },
+    {
+      "ref": "GRAPHIC1",
+      "value": "Graphic",
+      "side": "F.Cu",
+      "xy_mm": [
+        62.0,
+        39.0
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "C1",
+      "value": "22nF",
+      "side": "F.Cu",
+      "xy_mm": [
+        52.5875,
+        27.249999
+      ],
+      "pads": {
+        "1": "+3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "J2",
+      "value": "Conn_01x02_Male",
+      "side": "B.Cu",
+      "xy_mm": [
+        40.725,
+        37.625
+      ],
+      "pads": {
+        "1": "+5V",
+        "2": "GND"
+      }
+    }
+  ],
+  "routes": {
+    "+3V3": {
+      "tracks": 8,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.4
+      ]
+    },
+    "Net-(D1-K)": {
+      "tracks": 4,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.4
+      ]
+    },
+    "/IN": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        1.073
+      ]
+    },
+    "Net-(X1-IN)": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.4
+      ]
+    },
+    "Net-(X1-OUT)": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.4
+      ]
+    },
+    "Net-(C4-Pad2)": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.4
+      ]
+    },
+    "Net-(C5-Pad1)": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.4
+      ]
+    },
+    "Net-(X2-IN)": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.4
+      ]
+    },
+    "Net-(X2-OUT)": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.4
+      ]
+    },
+    "+5V": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.4
+      ]
+    },
+    "/OUT": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        1.073
+      ]
+    },
+    "GND": {
+      "tracks": 0,
+      "vias": 14,
+      "layers": [],
+      "width_mm": []
+    }
+  },
+  "zones": [
+    {
+      "net": "GND",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "B.Cu"
+      ],
+      "rule_area": false
+    }
+  ],
+  "edge_control_point_span_mm": [
+    44.0,
+    28.0
+  ],
+  "netlist_compare_2plus": {
+    "sch": 12,
+    "pcb": 12,
+    "shared": 12,
+    "schematic_only": [],
+    "pcb_only": []
+  }
+}

@@ -1,0 +1,1118 @@
+{
+  "board": "jitx-design.kicad_pcb",
+  "copper_layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+  ],
+  "footprints": [
+    {
+      "ref": "J2",
+      "value": "C97095",
+      "side": "F.Cu",
+      "xy_mm": [
+        112.600441,
+        112.450949
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "GND",
+        "3": "EXT_VREF",
+        "4": "EXT_TRIG",
+        "5": "POWER_5v",
+        "6": "POWER_5v",
+        "7": "POWER_3v3",
+        "8": "POWER_3v3",
+        "9": "DIN12",
+        "10": "DIN13",
+        "11": "DIN11",
+        "12": "DIN14",
+        "13": "DIN10",
+        "14": "DIN15",
+        "15": "DIN9",
+        "16": "DIN16",
+        "17": "DIN8",
+        "18": "DIN17",
+        "19": "DIN7",
+        "20": "DIN18",
+        "21": "DIN6",
+        "22": "DIN19",
+        "23": "DIN5",
+        "24": "DIN20",
+        "25": "DIN4",
+        "26": "DIN21",
+        "27": "DIN3",
+        "28": "DIN22",
+        "29": "DIN2",
+        "30": "DIN23",
+        "31": "DIN1",
+        "32": "DIN24"
+      }
+    },
+    {
+      "ref": "U1",
+      "value": "TXU0104PWR",
+      "side": "F.Cu",
+      "xy_mm": [
+        129.408407,
+        94.417618
+      ],
+      "pads": {
+        "1": "VREF",
+        "2": "DIN1",
+        "3": "DIN2",
+        "4": "DIN3",
+        "5": "DIN4",
+        "7": "GND",
+        "8": "POWER_3v3",
+        "10": "DOUT4",
+        "11": "DOUT3",
+        "12": "DOUT2",
+        "13": "DOUT1",
+        "14": "POWER_3v3"
+      }
+    },
+    {
+      "ref": "R2",
+      "value": "8K2",
+      "side": "F.Cu",
+      "xy_mm": [
+        139.36309,
+        82.928795
+      ],
+      "pads": {
+        "1": "EXT_CHAIN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C9",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        130.647747,
+        120.320808
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "POWER_3v3"
+      }
+    },
+    {
+      "ref": "REF**",
+      "value": "MountingHole_2.7mm_M2.5_DIN965_Pad",
+      "side": "F.Cu",
+      "xy_mm": [
+        116.5,
+        136.5
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "U5",
+      "value": "TXU0104PWR",
+      "side": "F.Cu",
+      "xy_mm": [
+        129.408407,
+        116.505971
+      ],
+      "pads": {
+        "1": "VREF",
+        "2": "DIN20",
+        "3": "DIN19",
+        "4": "DIN18",
+        "5": "DIN17",
+        "7": "GND",
+        "8": "POWER_3v3",
+        "10": "DOUT17",
+        "11": "DOUT18",
+        "12": "DOUT19",
+        "13": "DOUT20",
+        "14": "POWER_3v3"
+      }
+    },
+    {
+      "ref": "U4",
+      "value": "TXU0104PWR",
+      "side": "F.Cu",
+      "xy_mm": [
+        129.408407,
+        101.780402
+      ],
+      "pads": {
+        "1": "VREF",
+        "2": "DIN24",
+        "3": "DIN23",
+        "4": "DIN22",
+        "5": "DIN21",
+        "7": "GND",
+        "8": "POWER_3v3",
+        "10": "DOUT21",
+        "11": "DOUT22",
+        "12": "DOUT23",
+        "13": "DOUT24",
+        "14": "POWER_3v3"
+      }
+    },
+    {
+      "ref": "U6",
+      "value": "TXU0104PWR",
+      "side": "F.Cu",
+      "xy_mm": [
+        129.408407,
+        109.143187
+      ],
+      "pads": {
+        "1": "VREF",
+        "2": "DIN5",
+        "3": "DIN6",
+        "4": "DIN7",
+        "5": "DIN8",
+        "7": "GND",
+        "8": "POWER_3v3",
+        "10": "DOUT8",
+        "11": "DOUT7",
+        "12": "DOUT6",
+        "13": "DOUT5",
+        "14": "POWER_3v3"
+      }
+    },
+    {
+      "ref": "U7",
+      "value": "PICO",
+      "side": "F.Cu",
+      "xy_mm": [
+        154.030966,
+        102.61541
+      ],
+      "pads": {
+        "1": "EXT_CHAIN",
+        "2": "EXT_CHAIN",
+        "3": "GND",
+        "4": "DOUT1",
+        "5": "DOUT2",
+        "6": "DOUT3",
+        "7": "DOUT4",
+        "8": "GND",
+        "9": "DOUT5",
+        "10": "DOUT6",
+        "11": "DOUT7",
+        "12": "DOUT8",
+        "13": "GND",
+        "14": "DOUT9",
+        "15": "DOUT10",
+        "16": "DOUT11",
+        "17": "DOUT12",
+        "18": "GND",
+        "19": "DOUT13",
+        "20": "DOUT14",
+        "21": "DOUT15",
+        "22": "DOUT16",
+        "23": "GND",
+        "24": "DOUT17",
+        "25": "DOUT18",
+        "26": "DOUT19",
+        "27": "DOUT20",
+        "29": "DOUT21",
+        "31": "DOUT22",
+        "32": "DOUT23",
+        "33": "GND",
+        "34": "DOUT24",
+        "36": "POWER_3v3",
+        "38": "GND",
+        "40": "POWER_5v"
+      }
+    },
+    {
+      "ref": "C2",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        128.284379,
+        127.710388
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "VREF"
+      }
+    },
+    {
+      "ref": "U3",
+      "value": "TXU0104PWR",
+      "side": "F.Cu",
+      "xy_mm": [
+        129.408407,
+        123.868755
+      ],
+      "pads": {
+        "1": "VREF",
+        "2": "DIN9",
+        "3": "DIN10",
+        "4": "DIN11",
+        "5": "DIN12",
+        "7": "GND",
+        "8": "POWER_3v3",
+        "10": "DOUT12",
+        "11": "DOUT11",
+        "12": "DOUT10",
+        "13": "DOUT9",
+        "14": "POWER_3v3"
+      }
+    },
+    {
+      "ref": "C10",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        130.647747,
+        98.15207
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "POWER_3v3"
+      }
+    },
+    {
+      "ref": "REF**",
+      "value": "MountingHole_2.7mm_M2.5_DIN965_Pad",
+      "side": "F.Cu",
+      "xy_mm": [
+        163.5,
+        136.5
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "C1",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        128.184379,
+        90.76614
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "VREF"
+      }
+    },
+    {
+      "ref": "C7",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        130.647747,
+        90.762491
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "POWER_3v3"
+      }
+    },
+    {
+      "ref": "J1",
+      "value": "PM254-1-03-W-8.5",
+      "side": "F.Cu",
+      "xy_mm": [
+        129.508688,
+        80.551297
+      ],
+      "pads": {
+        "1": "EXT_CHAIN",
+        "3": "GND"
+      }
+    },
+    {
+      "ref": "C3",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        128.184379,
+        120.321538
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "VREF"
+      }
+    },
+    {
+      "ref": "D1",
+      "value": "LL4148",
+      "side": "F.Cu",
+      "xy_mm": [
+        136.915062,
+        80.798588
+      ],
+      "pads": {
+        "1": "EXT_TRIG",
+        "2": "EXT_CHAIN"
+      }
+    },
+    {
+      "ref": "J3",
+      "value": "DZ254W-11-03-65",
+      "side": "F.Cu",
+      "xy_mm": [
+        129.508688,
+        141.017927
+      ],
+      "pads": {
+        "1": "EXT_CHAIN",
+        "3": "GND"
+      }
+    },
+    {
+      "ref": "REF**",
+      "value": "MountingHole_2.7mm_M2.5_DIN965_Pad",
+      "side": "F.Cu",
+      "xy_mm": [
+        121.0,
+        80.0
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "R1",
+      "value": "100K",
+      "side": "F.Cu",
+      "xy_mm": [
+        136.915062,
+        84.452309
+      ],
+      "pads": {
+        "1": "EXT_TRIG",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C6",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        128.184379,
+        105.543839
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "VREF"
+      }
+    },
+    {
+      "ref": "U2",
+      "value": "TXU0104PWR",
+      "side": "F.Cu",
+      "xy_mm": [
+        129.508407,
+        131.231539
+      ],
+      "pads": {
+        "1": "VREF",
+        "2": "DIN16",
+        "3": "DIN15",
+        "4": "DIN14",
+        "5": "DIN13",
+        "7": "GND",
+        "8": "POWER_3v3",
+        "10": "DOUT13",
+        "11": "DOUT14",
+        "12": "DOUT15",
+        "13": "DOUT16",
+        "14": "POWER_3v3"
+      }
+    },
+    {
+      "ref": "S1",
+      "value": "SK-13D01-G030",
+      "side": "F.Cu",
+      "xy_mm": [
+        113.128033,
+        83.279627
+      ],
+      "pads": {
+        "1": "EXT_VREF",
+        "2": "VREF",
+        "3": "POWER_3v3",
+        "4": "POWER_5v"
+      }
+    },
+    {
+      "ref": "C4",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        128.184379,
+        98.154989
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "VREF"
+      }
+    },
+    {
+      "ref": "C5",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        128.184379,
+        112.932689
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "VREF"
+      }
+    },
+    {
+      "ref": "C11",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        130.647747,
+        112.931229
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "POWER_3v3"
+      }
+    },
+    {
+      "ref": "C12",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        130.647747,
+        105.54165
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "POWER_3v3"
+      }
+    },
+    {
+      "ref": "C8",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        130.747747,
+        127.710388
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "POWER_3v3"
+      }
+    },
+    {
+      "ref": "G***",
+      "value": "LOGO",
+      "side": "B.Cu",
+      "xy_mm": [
+        141.5,
+        110.5
+      ],
+      "pads": {}
+    }
+  ],
+  "routes": {
+    "DOUT20": {
+      "tracks": 4,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN24": {
+      "tracks": 7,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT6": {
+      "tracks": 63,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN14": {
+      "tracks": 12,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN17": {
+      "tracks": 10,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT12": {
+      "tracks": 73,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "POWER_3v3": {
+      "tracks": 17,
+      "vias": 5,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13,
+        0.5
+      ]
+    },
+    "DOUT1": {
+      "tracks": 51,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT19": {
+      "tracks": 4,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "EXT_CHAIN": {
+      "tracks": 43,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN6": {
+      "tracks": 39,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT22": {
+      "tracks": 4,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN18": {
+      "tracks": 7,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN12": {
+      "tracks": 73,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "EXT_VREF": {
+      "tracks": 55,
+      "vias": 0,
+      "layers": [
+        "B.Cu"
+      ],
+      "width_mm": [
+        0.5
+      ]
+    },
+    "DIN1": {
+      "tracks": 43,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT18": {
+      "tracks": 4,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT11": {
+      "tracks": 81,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT5": {
+      "tracks": 56,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN19": {
+      "tracks": 9,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN11": {
+      "tracks": 39,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN5": {
+      "tracks": 31,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT17": {
+      "tracks": 4,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT10": {
+      "tracks": 81,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "VREF": {
+      "tracks": 16,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.5
+      ]
+    },
+    "DIN20": {
+      "tracks": 9,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "GND": {
+      "tracks": 7,
+      "vias": 12,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT4": {
+      "tracks": 72,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT16": {
+      "tracks": 2,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN10": {
+      "tracks": 66,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN4": {
+      "tracks": 35,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN21": {
+      "tracks": 8,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT9": {
+      "tracks": 56,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT3": {
+      "tracks": 69,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT15": {
+      "tracks": 4,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "POWER_5v": {
+      "tracks": 31,
+      "vias": 1,
+      "layers": [
+        "B.Cu"
+      ],
+      "width_mm": [
+        0.5
+      ]
+    },
+    "DOUT24": {
+      "tracks": 4,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN22": {
+      "tracks": 7,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN9": {
+      "tracks": 17,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN3": {
+      "tracks": 36,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT14": {
+      "tracks": 53,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT8": {
+      "tracks": 63,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN13": {
+      "tracks": 12,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN15": {
+      "tracks": 14,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN23": {
+      "tracks": 9,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN8": {
+      "tracks": 42,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT2": {
+      "tracks": 57,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT21": {
+      "tracks": 4,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "EXT_TRIG": {
+      "tracks": 49,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT7": {
+      "tracks": 69,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT23": {
+      "tracks": 4,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN16": {
+      "tracks": 12,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DOUT13": {
+      "tracks": 69,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN7": {
+      "tracks": 39,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    },
+    "DIN2": {
+      "tracks": 33,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.13
+      ]
+    }
+  },
+  "zones": [
+    {
+      "net": "GND",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "B.Cu"
+      ],
+      "rule_area": false
+    }
+  ],
+  "edge_control_point_span_mm": [
+    55.5,
+    65.0
+  ],
+  "netlist_compare_2plus": {
+    "sch": 55,
+    "pcb": 55,
+    "shared": 55,
+    "schematic_only": [],
+    "pcb_only": []
+  }
+}

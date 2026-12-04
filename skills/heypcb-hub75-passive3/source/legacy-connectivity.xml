@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='utf-8'?>
+<export generator="legacy-connectivity from source wires, symbol transforms and cache pins">
+  <nets>
+    <net name="wire-0">
+      <node ref="P1" pin="1" />
+    </net>
+    <net name="wire-1">
+      <node ref="P1" pin="9" />
+    </net>
+    <net name="wire-2">
+      <node ref="P1" pin="17" />
+    </net>
+    <net name="wire-3">
+      <node ref="P1" pin="27" />
+    </net>
+    <net name="wire-4">
+      <node ref="P1" pin="10" />
+    </net>
+    <net name="wire-5">
+      <node ref="P1" pin="28" />
+    </net>
+    <net name="wire-6">
+      <node ref="P1" pin="30" />
+    </net>
+    <net name="VCC">
+      <node ref="P1" pin="2" />
+      <node ref="P1" pin="4" />
+    </net>
+    <net name="p0_r1">
+      <node ref="P1" pin="23" />
+      <node ref="Panel-1" pin="1" />
+    </net>
+    <net name="p0_b1">
+      <node ref="P1" pin="26" />
+      <node ref="Panel-1" pin="3" />
+    </net>
+    <net name="p0_r2">
+      <node ref="P1" pin="24" />
+      <node ref="Panel-1" pin="5" />
+    </net>
+    <net name="p0_b2">
+      <node ref="P1" pin="19" />
+      <node ref="Panel-1" pin="7" />
+    </net>
+    <net name="p1_r1">
+      <node ref="P1" pin="32" />
+      <node ref="Panel-2" pin="1" />
+    </net>
+    <net name="p1_b1">
+      <node ref="P1" pin="31" />
+      <node ref="Panel-2" pin="3" />
+    </net>
+    <net name="p1_r2">
+      <node ref="P1" pin="35" />
+      <node ref="Panel-2" pin="5" />
+    </net>
+    <net name="p1_b2">
+      <node ref="P1" pin="38" />
+      <node ref="Panel-2" pin="7" />
+    </net>
+    <net name="p2_r1">
+      <node ref="P1" pin="8" />
+      <node ref="Panel-3" pin="1" />
+    </net>
+    <net name="p2_b1">
+      <node ref="P1" pin="5" />
+      <node ref="Panel-3" pin="3" />
+    </net>
+    <net name="p2_r2">
+      <node ref="P1" pin="37" />
+      <node ref="Panel-3" pin="5" />
+    </net>
+    <net name="p2_b2">
+      <node ref="P1" pin="40" />
+      <node ref="Panel-3" pin="7" />
+    </net>
+    <net name="row_A">
+      <node ref="P1" pin="15" />
+      <node ref="Panel-1" pin="9" />
+      <node ref="Panel-2" pin="9" />
+      <node ref="Panel-3" pin="9" />
+    </net>
+    <net name="row_C">
+      <node ref="P1" pin="18" />
+      <node ref="Panel-1" pin="11" />
+      <node ref="Panel-2" pin="11" />
+      <node ref="Panel-3" pin="11" />
+    </net>
+    <net name="clock">
+      <node ref="P1" pin="11" />
+      <node ref="Panel-1" pin="13" />
+      <node ref="Panel-2" pin="13" />
+      <node ref="Panel-3" pin="13" />
+    </net>
+    <net name="OE">
+      <node ref="P1" pin="12" />
+      <node ref="Panel-1" pin="15" />
+      <node ref="Panel-2" pin="15" />
+      <node ref="Panel-3" pin="15" />
+    </net>
+    <net name="p0_g1">
+      <node ref="P1" pin="13" />
+      <node ref="Panel-1" pin="2" />
+    </net>
+    <net name="p0_g2">
+      <node ref="P1" pin="21" />
+      <node ref="Panel-1" pin="6" />
+    </net>
+    <net name="p1_g1">
+      <node ref="P1" pin="29" />
+      <node ref="Panel-2" pin="2" />
+    </net>
+    <net name="p1_g2">
+      <node ref="P1" pin="33" />
+      <node ref="Panel-2" pin="6" />
+    </net>
+    <net name="p2_g1">
+      <node ref="P1" pin="3" />
+      <node ref="Panel-3" pin="2" />
+    </net>
+    <net name="p2_g2">
+      <node ref="P1" pin="36" />
+      <node ref="Panel-3" pin="6" />
+    </net>
+    <net name="row_B">
+      <node ref="P1" pin="16" />
+      <node ref="Panel-1" pin="10" />
+      <node ref="Panel-2" pin="10" />
+      <node ref="Panel-3" pin="10" />
+    </net>
+    <net name="row_D">
+      <node ref="P1" pin="22" />
+      <node ref="Panel-1" pin="12" />
+      <node ref="Panel-2" pin="12" />
+      <node ref="Panel-3" pin="12" />
+    </net>
+    <net name="strobe">
+      <node ref="P1" pin="7" />
+      <node ref="Panel-1" pin="14" />
+      <node ref="Panel-2" pin="14" />
+      <node ref="Panel-3" pin="14" />
+    </net>
+    <net name="GND">
+      <node ref="P1" pin="14" />
+      <node ref="P1" pin="20" />
+      <node ref="P1" pin="25" />
+      <node ref="P1" pin="34" />
+      <node ref="P1" pin="39" />
+      <node ref="P1" pin="6" />
+      <node ref="Panel-1" pin="16" />
+      <node ref="Panel-1" pin="4" />
+      <node ref="Panel-1" pin="8" />
+      <node ref="Panel-2" pin="16" />
+      <node ref="Panel-2" pin="4" />
+      <node ref="Panel-2" pin="8" />
+      <node ref="Panel-3" pin="16" />
+      <node ref="Panel-3" pin="4" />
+      <node ref="Panel-3" pin="8" />
+    </net>
+  </nets>
+</export>

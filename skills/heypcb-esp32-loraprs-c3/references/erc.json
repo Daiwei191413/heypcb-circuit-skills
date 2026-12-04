@@ -1,0 +1,232 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-29T16:31:56",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/6bd18a56-f13d-4766-b313-f3869572540d",
+            "violations": [
+                {
+                    "description": "符号 U3 在未放置的单元 [ B, C, D, . ] 中存在输入电源引脚",
+                    "items": [
+                        {
+                            "description": "符号 U3 [IP5306]",
+                            "pos": {
+                                "x": 69.85,
+                                "y": 90.17
+                            },
+                            "uuid": "d2be6027-b23c-460f-91ed-8bedaa0e0ac7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "missing_power_pin"
+                },
+                {
+                    "description": "符号 'LED' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 D1 [LED]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 130.81
+                            },
+                            "uuid": "c5c321ef-5246-4657-8629-12718710100d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'LED' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 D2 [LED]",
+                            "pos": {
+                                "x": 58.42,
+                                "y": 130.81
+                            },
+                            "uuid": "f69fa35f-d0d3-4de6-9538-cd5d2b3646c9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "在符号库中 'USB_C_Receptacle_USB2.0' 找不到符号 'Connector'",
+                    "items": [
+                        {
+                            "description": "符号 J2 [USB_C_Receptacle_USB2.0]",
+                            "pos": {
+                                "x": 64.77,
+                                "y": 163.83
+                            },
+                            "uuid": "dbfc1fcf-2a4a-4d49-bfa1-744c893a97de"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "符号 'LED' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 D3 [LED]",
+                            "pos": {
+                                "x": 68.58,
+                                "y": 132.08
+                            },
+                            "uuid": "b72b6509-dd5b-4a8e-aa16-68896cf57b03"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'SolderJumper_3_Open' 与来源库 'Jumper' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 JP1 [SolderJumper_3_Open]",
+                            "pos": {
+                                "x": 69.85,
+                                "y": 81.28
+                            },
+                            "uuid": "1d425b89-084a-44db-9d04-ceb056cf2e51"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 U3 在未放置的单元 [ B, C, D, . ] 中存在双向引脚",
+                    "items": [
+                        {
+                            "description": "符号 U3 [IP5306]",
+                            "pos": {
+                                "x": 69.85,
+                                "y": 90.17
+                            },
+                            "uuid": "d2be6027-b23c-460f-91ed-8bedaa0e0ac7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_bidi_pin"
+                },
+                {
+                    "description": "符号 U3 在未放置的单元 [ B, C, D, . ] 中存在输入引脚",
+                    "items": [
+                        {
+                            "description": "符号 U3 [IP5306]",
+                            "pos": {
+                                "x": 69.85,
+                                "y": 90.17
+                            },
+                            "uuid": "d2be6027-b23c-460f-91ed-8bedaa0e0ac7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_input_pin"
+                },
+                {
+                    "description": "符号 U3 有未放置的单元 [ B, C, D, . ]",
+                    "items": [
+                        {
+                            "description": "符号 U3 [IP5306]",
+                            "pos": {
+                                "x": 69.85,
+                                "y": 90.17
+                            },
+                            "uuid": "d2be6027-b23c-460f-91ed-8bedaa0e0ac7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_unit"
+                },
+                {
+                    "description": "符号 'LED' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 D4 [LED]",
+                            "pos": {
+                                "x": 77.47,
+                                "y": 132.08
+                            },
+                            "uuid": "5201eb88-7447-4f3c-9099-df58193c162d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "在库 'Connector_Coaxial' 中找不到封装 'SMA_Samtec_SMA-J-P-X-ST-EM1_EdgeMount'",
+                    "items": [
+                        {
+                            "description": "符号 J1 [Conn_Coaxial]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 85.09
+                            },
+                            "uuid": "ad32810b-79b1-4f37-a9b6-ed7494917664"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "符号 'Conn_Coaxial' 与来源库 'Connector' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 J1 [Conn_Coaxial]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 85.09
+                            },
+                            "uuid": "ad32810b-79b1-4f37-a9b6-ed7494917664"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "符号 'Battery_Cell' 与来源库 'Device' 中的符号存在差异",
+                    "items": [
+                        {
+                            "description": "符号 BT1 [Battery_Cell]",
+                            "pos": {
+                                "x": 199.39,
+                                "y": 134.62
+                            },
+                            "uuid": "31ff2654-0904-49f5-b002-a636fd6a9db8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        }
+    ],
+    "source": "esp32_loraprs_c3.kicad_sch"
+}

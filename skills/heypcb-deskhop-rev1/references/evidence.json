@@ -1,0 +1,1090 @@
+{
+  "board": "DeskHop_Rev1.kicad_pcb",
+  "copper_layers": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "footprints": [
+    {
+      "ref": "U1",
+      "value": "Pico Primary",
+      "side": "F.Cu",
+      "xy_mm": [
+        85.344,
+        68.834
+      ],
+      "pads": {
+        "1": "unconnected-(U1-GPIO0-Pad1)",
+        "2": "unconnected-(U1-GPIO1-Pad2)",
+        "3": "GND2",
+        "4": "GND2",
+        "5": "unconnected-(U1-GPIO3-Pad5)",
+        "6": "unconnected-(U1-GPIO4-Pad6)",
+        "7": "unconnected-(U1-GPIO5-Pad7)",
+        "8": "GND2",
+        "9": "unconnected-(U1-GPIO6-Pad9)",
+        "10": "unconnected-(U1-GPIO7-Pad10)",
+        "11": "unconnected-(U1-GPIO8-Pad11)",
+        "12": "unconnected-(U1-GPIO9-Pad12)",
+        "13": "GND2",
+        "14": "unconnected-(U1-GPIO10-Pad14)",
+        "15": "unconnected-(U1-GPIO11-Pad15)",
+        "16": "UART A TX",
+        "17": "UART A RX",
+        "18": "GND2",
+        "19": "/AD+",
+        "20": "/AD-",
+        "21": "unconnected-(U1-GPIO16-Pad21)",
+        "22": "unconnected-(U1-GPIO17-Pad22)",
+        "23": "GND2",
+        "24": "unconnected-(U1-GPIO18-Pad24)",
+        "25": "unconnected-(U1-GPIO19-Pad25)",
+        "26": "unconnected-(U1-GPIO20-Pad26)",
+        "27": "unconnected-(U1-GPIO21-Pad27)",
+        "28": "GND2",
+        "29": "unconnected-(U1-GPIO22-Pad29)",
+        "30": "unconnected-(U1-RUN-Pad30)",
+        "31": "unconnected-(U1-GPIO26_ADC0-Pad31)",
+        "32": "unconnected-(U1-GPIO27_ADC1-Pad32)",
+        "33": "unconnected-(U1-AGND-Pad33)",
+        "34": "unconnected-(U1-GPIO28_ADC2-Pad34)",
+        "35": "unconnected-(U1-ADC_VREF-Pad35)",
+        "36": "Net-(U1-3V3)",
+        "37": "unconnected-(U1-3V3_EN-Pad37)",
+        "38": "GND2",
+        "39": "unconnected-(U1-VSYS-Pad39)",
+        "40": "VBUS1",
+        "41": "Net-(J3-Pin_3)",
+        "42": "GND2",
+        "43": "Net-(J3-Pin_1)"
+      }
+    },
+    {
+      "ref": "U2",
+      "value": "Pico Secondary",
+      "side": "F.Cu",
+      "xy_mm": [
+        48.885523,
+        68.818249
+      ],
+      "pads": {
+        "1": "unconnected-(U2-GPIO0-Pad1)",
+        "2": "unconnected-(U2-GPIO1-Pad2)",
+        "3": "GND",
+        "4": "unconnected-(U2-GPIO2-Pad4)",
+        "5": "unconnected-(U2-GPIO3-Pad5)",
+        "6": "unconnected-(U2-GPIO4-Pad6)",
+        "7": "unconnected-(U2-GPIO5-Pad7)",
+        "8": "GND",
+        "9": "unconnected-(U2-GPIO6-Pad9)",
+        "10": "unconnected-(U2-GPIO7-Pad10)",
+        "11": "unconnected-(U2-GPIO8-Pad11)",
+        "12": "unconnected-(U2-GPIO9-Pad12)",
+        "13": "GND",
+        "14": "unconnected-(U2-GPIO10-Pad14)",
+        "15": "unconnected-(U2-GPIO11-Pad15)",
+        "16": "unconnected-(U2-GPIO12-Pad16)",
+        "17": "unconnected-(U2-GPIO13-Pad17)",
+        "18": "GND",
+        "19": "Net-(U2-GPIO14)",
+        "20": "Net-(U2-GPIO15)",
+        "21": "UART B TX",
+        "22": "UART B RX",
+        "23": "GND",
+        "24": "unconnected-(U2-GPIO18-Pad24)",
+        "25": "unconnected-(U2-GPIO19-Pad25)",
+        "26": "unconnected-(U2-GPIO20-Pad26)",
+        "27": "unconnected-(U2-GPIO21-Pad27)",
+        "28": "GND",
+        "29": "unconnected-(U2-GPIO22-Pad29)",
+        "30": "unconnected-(U2-RUN-Pad30)",
+        "31": "unconnected-(U2-GPIO26_ADC0-Pad31)",
+        "32": "unconnected-(U2-GPIO27_ADC1-Pad32)",
+        "33": "unconnected-(U2-AGND-Pad33)",
+        "34": "unconnected-(U2-GPIO28_ADC2-Pad34)",
+        "35": "unconnected-(U2-ADC_VREF-Pad35)",
+        "36": "3V3_BUS2",
+        "37": "unconnected-(U2-3V3_EN-Pad37)",
+        "38": "GND",
+        "39": "unconnected-(U2-VSYS-Pad39)",
+        "40": "VBUS2",
+        "41": "Net-(J2-Pin_3)",
+        "42": "GND",
+        "43": "Net-(J2-Pin_1)"
+      }
+    },
+    {
+      "ref": "C2",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        71.374,
+        74.93
+      ],
+      "pads": {
+        "1": "Net-(U1-3V3)",
+        "2": "GND2"
+      }
+    },
+    {
+      "ref": "J4",
+      "value": "Mouse In",
+      "side": "F.Cu",
+      "xy_mm": [
+        45.776,
+        101.574
+      ],
+      "pads": {
+        "1": "VBUS2",
+        "2": "OB-",
+        "3": "OB+",
+        "4": "GND",
+        "5": "GND"
+      }
+    },
+    {
+      "ref": "J3",
+      "value": "Debug1",
+      "side": "F.Cu",
+      "xy_mm": [
+        95.667537,
+        99.795757
+      ],
+      "pads": {
+        "1": "Net-(J3-Pin_1)",
+        "2": "GND2",
+        "3": "Net-(J3-Pin_3)"
+      }
+    },
+    {
+      "ref": "C4",
+      "value": "4.7uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        74.168,
+        102.87
+      ],
+      "pads": {
+        "1": "VBUS1",
+        "2": "GND2"
+      }
+    },
+    {
+      "ref": "U3",
+      "value": "TPD4E1U06DBVR",
+      "side": "F.Cu",
+      "xy_mm": [
+        79.806536,
+        96.76
+      ],
+      "pads": {
+        "1": "OA+",
+        "2": "GND2",
+        "3": "OA+",
+        "4": "OA-",
+        "5": "unconnected-(U3-NC-Pad5)",
+        "6": "OA-"
+      }
+    },
+    {
+      "ref": "H2",
+      "value": "MountingHole_Pad",
+      "side": "F.Cu",
+      "xy_mm": [
+        96.774,
+        111.506
+      ],
+      "pads": {
+        "1": "GND2"
+      }
+    },
+    {
+      "ref": "R3",
+      "value": "27",
+      "side": "F.Cu",
+      "xy_mm": [
+        37.846,
+        97.028
+      ],
+      "pads": {
+        "1": "Net-(U2-GPIO15)",
+        "2": "OB-"
+      }
+    },
+    {
+      "ref": "R2",
+      "value": "27",
+      "side": "F.Cu",
+      "xy_mm": [
+        76.4032,
+        96.774
+      ],
+      "pads": {
+        "1": "/AD+",
+        "2": "OA+"
+      }
+    },
+    {
+      "ref": "J1",
+      "value": "Keyboard In",
+      "side": "F.Cu",
+      "xy_mm": [
+        81.082,
+        101.574
+      ],
+      "pads": {
+        "1": "VBUS1",
+        "2": "OA-",
+        "3": "OA+",
+        "4": "GND2",
+        "5": "GND2"
+      }
+    },
+    {
+      "ref": "U5",
+      "value": "TPD4E1U06DBVR",
+      "side": "F.Cu",
+      "xy_mm": [
+        43.47,
+        96.77
+      ],
+      "pads": {
+        "1": "OB+",
+        "2": "GND",
+        "3": "OB+",
+        "4": "OB-",
+        "5": "unconnected-(U5-NC-Pad5)",
+        "6": "OB-"
+      }
+    },
+    {
+      "ref": "R1",
+      "value": "27",
+      "side": "F.Cu",
+      "xy_mm": [
+        74.0156,
+        96.774
+      ],
+      "pads": {
+        "1": "/AD-",
+        "2": "OA-"
+      }
+    },
+    {
+      "ref": "H1",
+      "value": "MountingHole_Pad",
+      "side": "F.Cu",
+      "xy_mm": [
+        37.846,
+        111.506
+      ],
+      "pads": {
+        "1": "GND"
+      }
+    },
+    {
+      "ref": "U4",
+      "value": "ADuM1201BR",
+      "side": "F.Cu",
+      "xy_mm": [
+        67.31,
+        84.47611
+      ],
+      "pads": {
+        "1": "3V3_BUS2",
+        "2": "UART B RX",
+        "3": "UART B TX",
+        "4": "GND",
+        "5": "GND2",
+        "6": "UART A RX",
+        "7": "UART A TX",
+        "8": "Net-(U1-3V3)"
+      }
+    },
+    {
+      "ref": "R4",
+      "value": "27",
+      "side": "F.Cu",
+      "xy_mm": [
+        40.005,
+        97.028
+      ],
+      "pads": {
+        "1": "Net-(U2-GPIO14)",
+        "2": "OB+"
+      }
+    },
+    {
+      "ref": "C3",
+      "value": "4.7uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        38.1,
+        103.251
+      ],
+      "pads": {
+        "1": "VBUS2",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "J2",
+      "value": "Debug2",
+      "side": "F.Cu",
+      "xy_mm": [
+        60.731042,
+        99.717876
+      ],
+      "pads": {
+        "1": "Net-(J2-Pin_1)",
+        "2": "GND",
+        "3": "Net-(J2-Pin_3)"
+      }
+    },
+    {
+      "ref": "C1",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        63.119,
+        74.93
+      ],
+      "pads": {
+        "1": "3V3_BUS2",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "H3",
+      "value": "MountingHole_Pad",
+      "side": "F.Cu",
+      "xy_mm": [
+        67.31552,
+        45.17899
+      ],
+      "pads": {
+        "1": "GND2"
+      }
+    }
+  ],
+  "routes": {
+    "GND": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.5,
+        0.55
+      ]
+    },
+    "Net-(J2-Pin_1)": {
+      "tracks": 5,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.5
+      ]
+    },
+    "Net-(J2-Pin_3)": {
+      "tracks": 8,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.5
+      ]
+    },
+    "Net-(J3-Pin_1)": {
+      "tracks": 6,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.5
+      ]
+    },
+    "Net-(J3-Pin_3)": {
+      "tracks": 9,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.5
+      ]
+    },
+    "Net-(U1-3V3)": {
+      "tracks": 15,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.5
+      ]
+    },
+    "3V3_BUS2": {
+      "tracks": 8,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.5
+      ]
+    },
+    "VBUS2": {
+      "tracks": 15,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.5
+      ]
+    },
+    "VBUS1": {
+      "tracks": 11,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.5
+      ]
+    },
+    "/AD+": {
+      "tracks": 10,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3
+      ]
+    },
+    "GND2": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.5,
+        0.55
+      ]
+    },
+    "Net-(U2-GPIO15)": {
+      "tracks": 10,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3
+      ]
+    },
+    "Net-(U2-GPIO14)": {
+      "tracks": 10,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3
+      ]
+    },
+    "UART A TX": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.5
+      ]
+    },
+    "UART A RX": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.5
+      ]
+    },
+    "UART B TX": {
+      "tracks": 5,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.5
+      ]
+    },
+    "UART B RX": {
+      "tracks": 6,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.5
+      ]
+    },
+    "/AD-": {
+      "tracks": 11,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3
+      ]
+    },
+    "OA-": {
+      "tracks": 21,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3
+      ]
+    },
+    "OA+": {
+      "tracks": 20,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3
+      ]
+    },
+    "OB-": {
+      "tracks": 24,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3
+      ]
+    },
+    "OB+": {
+      "tracks": 19,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.3
+      ]
+    }
+  },
+  "zones": [
+    {
+      "net": "Net-(J3-Pin_1)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "OA+",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "UART A RX",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "Net-(U2-GPIO15)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "VBUS2",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "GND2",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "OA-",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "3V3_BUS2",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "Net-(U2-GPIO15)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "OA-",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "Net-(J3-Pin_3)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "OA+",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "VBUS2",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "UART B RX",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "Net-(J2-Pin_1)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "OB-",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "/AD-",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "VBUS1",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "Net-(U2-GPIO15)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "Net-(J3-Pin_1)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "Net-(J2-Pin_3)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "UART B TX",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "UART A TX",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "/AD+",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "Net-(J2-Pin_1)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "VBUS2",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "Net-(U2-GPIO14)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "VBUS1",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "UART A TX",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "Net-(J2-Pin_1)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "Net-(J3-Pin_1)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "UART B RX",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "Net-(U1-3V3)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "UART B TX",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "VBUS1",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "OB+",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "OB+",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "UART A TX",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "UART A RX",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "UART B TX",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "UART B RX",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "OA-",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "OB-",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "OA-",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "Net-(U1-3V3)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "VBUS2",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "Net-(J2-Pin_3)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "Net-(U2-GPIO14)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "OB+",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "/AD+",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "3V3_BUS2",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "Net-(U2-GPIO14)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "3V3_BUS2",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "OB+",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "OA+",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "OB-",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "Net-(J3-Pin_3)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "UART A RX",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "OA+",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "VBUS1",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "Net-(U1-3V3)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "VBUS2",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "VBUS1",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "Net-(J2-Pin_3)",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "/AD-",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "B.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "GND2",
+      "layers": [
+        "B.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "",
+      "layers": [
+        "B.Cu"
+      ],
+      "rule_area": true
+    }
+  ],
+  "edge_control_point_span_mm": [
+    66.916,
+    74.481
+  ],
+  "netlist_compare_2plus": {
+    "sch": 22,
+    "pcb": 22,
+    "shared": 22,
+    "schematic_only": [],
+    "pcb_only": []
+  }
+}

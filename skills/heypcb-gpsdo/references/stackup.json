@@ -1,0 +1,83 @@
+{
+  "stackup": [
+    {
+      "name": "F.SilkS",
+      "type": "Top Silk Screen",
+      "thickness_mm": "",
+      "material": ""
+    },
+    {
+      "name": "F.Paste",
+      "type": "Top Solder Paste",
+      "thickness_mm": "",
+      "material": ""
+    },
+    {
+      "name": "F.Mask",
+      "type": "Top Solder Mask",
+      "thickness_mm": "0.01",
+      "material": ""
+    },
+    {
+      "name": "F.Cu",
+      "type": "copper",
+      "thickness_mm": "0.035",
+      "material": ""
+    },
+    {
+      "name": "dielectric 1",
+      "type": "prepreg",
+      "thickness_mm": "0.1",
+      "material": "FR4"
+    },
+    {
+      "name": "In1.Cu",
+      "type": "copper",
+      "thickness_mm": "0.035",
+      "material": ""
+    },
+    {
+      "name": "dielectric 2",
+      "type": "core",
+      "thickness_mm": "1.24",
+      "material": "FR4"
+    },
+    {
+      "name": "In2.Cu",
+      "type": "copper",
+      "thickness_mm": "0.035",
+      "material": ""
+    },
+    {
+      "name": "dielectric 3",
+      "type": "prepreg",
+      "thickness_mm": "0.1",
+      "material": "FR4"
+    },
+    {
+      "name": "B.Cu",
+      "type": "copper",
+      "thickness_mm": "0.035",
+      "material": ""
+    },
+    {
+      "name": "B.Mask",
+      "type": "Bottom Solder Mask",
+      "thickness_mm": "0.01",
+      "material": ""
+    },
+    {
+      "name": "B.Paste",
+      "type": "Bottom Solder Paste",
+      "thickness_mm": "",
+      "material": ""
+    },
+    {
+      "name": "B.SilkS",
+      "type": "Bottom Silk Screen",
+      "thickness_mm": "",
+      "material": ""
+    }
+  ],
+  "keepouts": []
+}

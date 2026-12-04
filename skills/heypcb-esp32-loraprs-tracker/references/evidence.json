@@ -1,0 +1,864 @@
+{
+  "board": "lora_tracker.kicad_pcb",
+  "copper_layers": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "footprints": [
+    {
+      "ref": "U1",
+      "value": "ESP32",
+      "side": "F.Cu",
+      "xy_mm": [
+        97.79,
+        85.725
+      ],
+      "pads": {
+        "1": "Net-(JP7-Pad2)",
+        "2": "EN",
+        "3": "GPIO36",
+        "4": "GPIO39",
+        "5": "GPIO34",
+        "6": "GPIO35",
+        "7": "RXEN",
+        "8": "TXEN",
+        "9": "GPIO25",
+        "10": "GPIO26",
+        "11": "NRST",
+        "12": "BUSY",
+        "13": "DIO1",
+        "14": "Net-(JP4-Pad2)",
+        "15": "GPIO13",
+        "16": "GPIO9",
+        "17": "GPIO10",
+        "18": "Net-(JP5-Pad2)",
+        "19": "VCC",
+        "20": "Net-(JP8-Pad1)",
+        "21": "GPIO7",
+        "22": "GPIO8",
+        "23": "GPIO15",
+        "24": "GPIO2",
+        "25": "GPIO0",
+        "26": "GPIO4",
+        "27": "GPIO16",
+        "28": "GPIO17",
+        "29": "Net-(JP3-Pad1)",
+        "30": "Net-(JP2-Pad1)",
+        "31": "Net-(JP1-Pad1)",
+        "32": "Net-(JP1-Pad3)",
+        "33": "GPIO21",
+        "34": "GPIO3",
+        "35": "GPIO1",
+        "36": "GPIO22",
+        "37": "MOSI",
+        "38": "GND"
+      }
+    },
+    {
+      "ref": "JP1",
+      "value": "SolderJumper_3_Open",
+      "side": "F.Cu",
+      "xy_mm": [
+        100.584,
+        101.092
+      ],
+      "pads": {
+        "1": "Net-(JP1-Pad1)",
+        "2": "MISO",
+        "3": "Net-(JP1-Pad3)"
+      }
+    },
+    {
+      "ref": "JP2",
+      "value": "SolderJumper_3_Open",
+      "side": "F.Cu",
+      "xy_mm": [
+        100.584,
+        105.664
+      ],
+      "pads": {
+        "1": "Net-(JP2-Pad1)",
+        "2": "SCK",
+        "3": "Net-(JP1-Pad1)"
+      }
+    },
+    {
+      "ref": "JP3",
+      "value": "SolderJumper_3_Open",
+      "side": "F.Cu",
+      "xy_mm": [
+        100.584,
+        110.236
+      ],
+      "pads": {
+        "1": "Net-(JP3-Pad1)",
+        "2": "NSS",
+        "3": "Net-(JP2-Pad1)"
+      }
+    },
+    {
+      "ref": "JP5",
+      "value": "SolderJumper_2_Open",
+      "side": "F.Cu",
+      "xy_mm": [
+        85.994,
+        131.064
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "Net-(JP5-Pad2)"
+      }
+    },
+    {
+      "ref": "JP6",
+      "value": "SolderJumper_2_Open",
+      "side": "F.Cu",
+      "xy_mm": [
+        100.584,
+        97.028
+      ],
+      "pads": {
+        "1": "Net-(JP1-Pad3)",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "J1",
+      "value": "Conn_Coaxial",
+      "side": "F.Cu",
+      "xy_mm": [
+        82.296,
+        45.72
+      ],
+      "pads": {
+        "1": "Net-(J1-Pad1)",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C2",
+      "value": "100uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        103.632,
+        81.788
+      ],
+      "pads": {
+        "1": "VCC",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C1",
+      "value": "100nF",
+      "side": "F.Cu",
+      "xy_mm": [
+        107.696,
+        79.248
+      ],
+      "pads": {
+        "1": "VCC",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "JP7",
+      "value": "SolderJumper_2_Open",
+      "side": "F.Cu",
+      "xy_mm": [
+        85.852,
+        87.376
+      ],
+      "pads": {
+        "1": "3v3",
+        "2": "Net-(JP7-Pad2)"
+      }
+    },
+    {
+      "ref": "JP8",
+      "value": "SolderJumper_2_Open",
+      "side": "F.Cu",
+      "xy_mm": [
+        102.108,
+        134.112
+      ],
+      "pads": {
+        "1": "Net-(JP8-Pad1)",
+        "2": "3v3"
+      }
+    },
+    {
+      "ref": "U3",
+      "value": "Ai-Thinker-Ra-01",
+      "side": "F.Cu",
+      "xy_mm": [
+        90.424,
+        62.484
+      ],
+      "pads": {
+        "1": "Net-(J1-Pad1)",
+        "2": "GND",
+        "3": "3v3",
+        "4": "NRST",
+        "5": "BUSY",
+        "6": "DIO1",
+        "9": "GND",
+        "12": "SCK",
+        "13": "MISO",
+        "14": "MOSI",
+        "15": "NSS",
+        "16": "GND"
+      }
+    },
+    {
+      "ref": "JP4",
+      "value": "SolderJumper_2_Open",
+      "side": "F.Cu",
+      "xy_mm": [
+        85.852,
+        120.904
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "Net-(JP4-Pad2)"
+      }
+    },
+    {
+      "ref": "C3",
+      "value": "100nF",
+      "side": "F.Cu",
+      "xy_mm": [
+        78.74,
+        56.896
+      ],
+      "pads": {
+        "1": "3v3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "J2",
+      "value": "Conn_01x10_Female",
+      "side": "F.Cu",
+      "xy_mm": [
+        79.248,
+        117.348
+      ],
+      "pads": {
+        "1": "GPIO10",
+        "2": "GPIO9",
+        "3": "GPIO13",
+        "4": "GPIO26",
+        "5": "GPIO25",
+        "6": "GPIO35",
+        "7": "GPIO34",
+        "8": "GPIO39",
+        "9": "GPIO36",
+        "10": "EN"
+      }
+    },
+    {
+      "ref": "J3",
+      "value": "Conn_01x12_Female",
+      "side": "F.Cu",
+      "xy_mm": [
+        110.236,
+        125.984
+      ],
+      "pads": {
+        "1": "GPIO7",
+        "2": "GPIO8",
+        "3": "GPIO15",
+        "4": "GPIO2",
+        "5": "GPIO0",
+        "6": "GPIO4",
+        "7": "GPIO16",
+        "8": "GPIO17",
+        "9": "GPIO21",
+        "10": "GPIO3",
+        "11": "GPIO1",
+        "12": "GPIO22"
+      }
+    },
+    {
+      "ref": "J4",
+      "value": "Conn_01x03_Female",
+      "side": "F.Cu",
+      "xy_mm": [
+        79.248,
+        128.524
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "3v3",
+        "3": "VCC"
+      }
+    },
+    {
+      "ref": "U2",
+      "value": "E22-400M30S",
+      "side": "F.Cu",
+      "xy_mm": [
+        93.658501,
+        62.7
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "GND",
+        "3": "GND",
+        "4": "GND",
+        "5": "GND",
+        "6": "RXEN",
+        "7": "TXEN",
+        "9": "VCC",
+        "10": "VCC",
+        "11": "GND",
+        "12": "GND",
+        "13": "DIO1",
+        "14": "BUSY",
+        "15": "NRST",
+        "16": "MISO",
+        "17": "MOSI",
+        "18": "SCK",
+        "19": "NSS",
+        "20": "GND",
+        "21": "Net-(J1-Pad1)",
+        "22": "GND"
+      }
+    }
+  ],
+  "routes": {
+    "VCC": {
+      "tracks": 16,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25,
+        0.5
+      ]
+    },
+    "RXEN": {
+      "tracks": 8,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "TXEN": {
+      "tracks": 8,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "NRST": {
+      "tracks": 16,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "BUSY": {
+      "tracks": 16,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "DIO1": {
+      "tracks": 11,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "NSS": {
+      "tracks": 10,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "SCK": {
+      "tracks": 13,
+      "vias": 3,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "MISO": {
+      "tracks": 14,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "MOSI": {
+      "tracks": 22,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "Net-(J1-Pad1)": {
+      "tracks": 5,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25,
+        1.0
+      ]
+    },
+    "Net-(JP1-Pad3)": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "Net-(JP1-Pad1)": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "Net-(JP2-Pad1)": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "Net-(JP3-Pad1)": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "Net-(JP4-Pad2)": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25,
+        0.5
+      ]
+    },
+    "Net-(JP5-Pad2)": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25,
+        0.5
+      ]
+    },
+    "3v3": {
+      "tracks": 19,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25,
+        0.5
+      ]
+    },
+    "Net-(JP7-Pad2)": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "Net-(JP8-Pad1)": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO10": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO9": {
+      "tracks": 5,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO13": {
+      "tracks": 5,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO26": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO25": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO35": {
+      "tracks": 4,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO34": {
+      "tracks": 4,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO39": {
+      "tracks": 4,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO36": {
+      "tracks": 4,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "EN": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO7": {
+      "tracks": 4,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO8": {
+      "tracks": 4,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO15": {
+      "tracks": 8,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO2": {
+      "tracks": 5,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO0": {
+      "tracks": 4,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO4": {
+      "tracks": 6,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO16": {
+      "tracks": 4,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO17": {
+      "tracks": 6,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO21": {
+      "tracks": 4,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO3": {
+      "tracks": 4,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO1": {
+      "tracks": 4,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO22": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GND": {
+      "tracks": 0,
+      "vias": 183,
+      "layers": [],
+      "width_mm": []
+    }
+  },
+  "zones": [
+    {
+      "net": "GND",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "B.Cu"
+      ],
+      "rule_area": false
+    }
+  ],
+  "edge_control_point_span_mm": [
+    40.005,
+    95.25
+  ],
+  "netlist_compare_2plus": {
+    "sch": 43,
+    "pcb": 43,
+    "shared": 43,
+    "schematic_only": [],
+    "pcb_only": []
+  },
+  "source_commit": "0207ddf845ea19355d3735635c50c0b72757e969",
+  "source_directory": "extras/schematics/esp32dev",
+  "named_pcb_nets": 43,
+  "antenna_segments": [
+    {
+      "start_mm": [
+        82.296,
+        45.52
+      ],
+      "end_mm": [
+        82.296,
+        50.587499
+      ],
+      "length_mm": 5.067498999999998,
+      "width_mm": 1.0
+    },
+    {
+      "start_mm": [
+        82.424,
+        55.484
+      ],
+      "end_mm": [
+        82.424,
+        50.715499
+      ],
+      "length_mm": 4.7685010000000005,
+      "width_mm": 1.0
+    },
+    {
+      "start_mm": [
+        82.424,
+        50.715499
+      ],
+      "end_mm": [
+        82.408501,
+        50.7
+      ],
+      "length_mm": 0.021918896003223328,
+      "width_mm": 0.25
+    },
+    {
+      "start_mm": [
+        82.555001,
+        50.8465
+      ],
+      "end_mm": [
+        82.408501,
+        50.7
+      ],
+      "length_mm": 0.2071822868876579,
+      "width_mm": 0.25
+    },
+    {
+      "start_mm": [
+        82.296,
+        50.587499
+      ],
+      "end_mm": [
+        82.408501,
+        50.7
+      ],
+      "length_mm": 0.159100439980533,
+      "width_mm": 0.25
+    }
+  ],
+  "antenna_total_copper_centerline_mm": 10.2242
+}

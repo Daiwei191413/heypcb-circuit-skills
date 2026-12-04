@@ -1,0 +1,2659 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-29T17:26:01",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.7",
+    "schematic_parity": [
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "封装 REF**",
+                    "pos": {
+                        "x": 172.75,
+                        "y": 129.75
+                    },
+                    "uuid": "6d801c42-2633-478b-980a-3dfedb8a29e3"
+                },
+                {
+                    "description": "封装 REF**",
+                    "pos": {
+                        "x": 112.75,
+                        "y": 69.75
+                    },
+                    "uuid": "06cde4ee-044e-4792-9043-8ad35c1277b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "封装 REF**",
+                    "pos": {
+                        "x": 172.75,
+                        "y": 69.25
+                    },
+                    "uuid": "80e24a8f-2e9c-4a6c-ad6a-fcccf82051fb"
+                },
+                {
+                    "description": "封装 REF**",
+                    "pos": {
+                        "x": 112.75,
+                        "y": 69.75
+                    },
+                    "uuid": "06cde4ee-044e-4792-9043-8ad35c1277b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "封装 REF**",
+                    "pos": {
+                        "x": 112.75,
+                        "y": 129.75
+                    },
+                    "uuid": "b0d52245-686a-454b-83bb-9b977b3c657b"
+                },
+                {
+                    "description": "封装 REF**",
+                    "pos": {
+                        "x": 112.75,
+                        "y": 69.75
+                    },
+                    "uuid": "06cde4ee-044e-4792-9043-8ad35c1277b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C1",
+                    "pos": {
+                        "x": 151.0,
+                        "y": 90.75
+                    },
+                    "uuid": "8d8a35d4-6e71-440b-9db7-7a0e2a26348f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C3",
+                    "pos": {
+                        "x": 141.0075,
+                        "y": 119.0
+                    },
+                    "uuid": "4f04c25b-a2d5-4744-847d-4b7641603f1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C4",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 122.25
+                    },
+                    "uuid": "19028c02-2c22-4004-b147-c9d18ec99d01"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C5",
+                    "pos": {
+                        "x": 169.0,
+                        "y": 103.0
+                    },
+                    "uuid": "24c7f84e-c1ec-45f5-8277-559c9c3aa526"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C6",
+                    "pos": {
+                        "x": 128.5,
+                        "y": 127.385
+                    },
+                    "uuid": "8fdf51f2-6d3c-445b-a738-cbf7289563c2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C7",
+                    "pos": {
+                        "x": 132.5,
+                        "y": 115.75
+                    },
+                    "uuid": "6566b92d-468e-4fa8-a0b3-5cd67e849711"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C8",
+                    "pos": {
+                        "x": 126.9325,
+                        "y": 127.385
+                    },
+                    "uuid": "767c5881-ba27-4a89-9411-b6f19e9a6184"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C9",
+                    "pos": {
+                        "x": 130.5,
+                        "y": 115.75
+                    },
+                    "uuid": "a3259b1b-6f2c-4c1b-88ed-916f75bef706"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C10",
+                    "pos": {
+                        "x": 127.0,
+                        "y": 116.5
+                    },
+                    "uuid": "b3c8f546-f69a-4feb-8d6c-6697934f425c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C11",
+                    "pos": {
+                        "x": 127.025,
+                        "y": 114.75
+                    },
+                    "uuid": "4ed88595-63c5-4659-989a-3b3b5bd9f321"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C12",
+                    "pos": {
+                        "x": 119.2075,
+                        "y": 123.25
+                    },
+                    "uuid": "37f75725-e602-4979-a16d-2d12a34ed1ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C13",
+                    "pos": {
+                        "x": 115.5,
+                        "y": 121.2925
+                    },
+                    "uuid": "cb53a779-41b3-453a-b70e-c0e7f72b4cc5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C14",
+                    "pos": {
+                        "x": 115.5,
+                        "y": 123.25
+                    },
+                    "uuid": "f8d5a807-fefe-4fcf-a7e1-fb3a22ef96d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C15",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 114.25
+                    },
+                    "uuid": "3ed6a6bf-324f-45e3-bd8c-26e74317e8a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C32",
+                    "pos": {
+                        "x": 134.75,
+                        "y": 105.25
+                    },
+                    "uuid": "23353aa0-0eee-4eb8-9166-b2dc335ba694"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C38",
+                    "pos": {
+                        "x": 148.5,
+                        "y": 81.75
+                    },
+                    "uuid": "3a470a5e-5afc-4586-8a53-067e04f399f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C39",
+                    "pos": {
+                        "x": 145.0,
+                        "y": 81.75
+                    },
+                    "uuid": "2893a8b6-0c8b-4c84-969c-fbb681dcb4b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 L1",
+                    "pos": {
+                        "x": 131.5,
+                        "y": 113.25
+                    },
+                    "uuid": "8f763e30-2ec3-4a4b-a309-4de9de9122c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 NT1",
+                    "pos": {
+                        "x": 129.5,
+                        "y": 104.75
+                    },
+                    "uuid": "c2789bbc-e532-4d5f-a51b-18fb2de6ebcf"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 NT3",
+                    "pos": {
+                        "x": 170.89,
+                        "y": 79.85
+                    },
+                    "uuid": "e143a5b9-00e2-4483-83da-7813eb0767bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 R1",
+                    "pos": {
+                        "x": 131.5,
+                        "y": 111.5
+                    },
+                    "uuid": "087791ec-60a1-47a0-95e4-86d5d75a838b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 R4",
+                    "pos": {
+                        "x": 115.5,
+                        "y": 119.5
+                    },
+                    "uuid": "bb875b3d-382d-4d79-a99d-de31afeef050"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 R5",
+                    "pos": {
+                        "x": 121.25,
+                        "y": 112.0
+                    },
+                    "uuid": "e8ca8b5e-62fe-4341-9d77-cc57fe526cc6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 R6",
+                    "pos": {
+                        "x": 121.25,
+                        "y": 110.5
+                    },
+                    "uuid": "85fa11e3-63f0-4c5d-80e9-65485d7859ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 R7",
+                    "pos": {
+                        "x": 126.25,
+                        "y": 109.0
+                    },
+                    "uuid": "e3501365-4ab6-4e97-963a-3c279897da94"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 R8",
+                    "pos": {
+                        "x": 127.75,
+                        "y": 119.175
+                    },
+                    "uuid": "496a513e-5143-4dd2-8c8a-cb8c1d162e42"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 R17",
+                    "pos": {
+                        "x": 136.75,
+                        "y": 111.5
+                    },
+                    "uuid": "64e15300-0359-4269-8da5-e93a9f84ce37"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 TH1",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 111.5
+                    },
+                    "uuid": "ad805ec3-5faf-40a6-88f7-faacf353ae76"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 TP1",
+                    "pos": {
+                        "x": 132.25,
+                        "y": 109.0
+                    },
+                    "uuid": "a244e7b9-fa04-44c6-b3b3-ead05eb3a603"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 TP3",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 120.0
+                    },
+                    "uuid": "32606c1b-7fd6-4119-b223-707b54271fe0"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C2",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 102.0
+                    },
+                    "uuid": "44f45f9f-010a-46d9-a08f-e82ff22a7c35"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C16",
+                    "pos": {
+                        "x": 122.35,
+                        "y": 89.9
+                    },
+                    "uuid": "f883aa82-1de1-458b-be04-a1d59ae86cec"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C17",
+                    "pos": {
+                        "x": 122.35,
+                        "y": 95.9
+                    },
+                    "uuid": "6783f458-8a03-4c96-8c4f-4235c1ad2c66"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C18",
+                    "pos": {
+                        "x": 138.5,
+                        "y": 90.75
+                    },
+                    "uuid": "08d4d808-9a79-455e-91d9-ae2b00756cf7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C19",
+                    "pos": {
+                        "x": 123.3175,
+                        "y": 85.0
+                    },
+                    "uuid": "b71ed505-d812-472b-a6e0-aa3b2648fe67"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C20",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 80.25
+                    },
+                    "uuid": "40a98c88-9a1d-4373-8ce2-9f20ed9b7b0c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C21",
+                    "pos": {
+                        "x": 137.75,
+                        "y": 87.6825
+                    },
+                    "uuid": "2ffb9bb6-8fd9-427f-ae31-30108b86357d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C22",
+                    "pos": {
+                        "x": 123.3175,
+                        "y": 86.5
+                    },
+                    "uuid": "d14b794e-1127-4c1f-bc06-dfae7bac75b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C23",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 78.75
+                    },
+                    "uuid": "bb18d264-d932-45f7-80d9-cab0ab9a02d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C24",
+                    "pos": {
+                        "x": 139.25,
+                        "y": 87.6825
+                    },
+                    "uuid": "df17fa50-23e5-4a84-bf2a-f5ae5faeffa4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C25",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 77.25
+                    },
+                    "uuid": "bec7de6f-f827-4a7f-88bd-c665850d6d90"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C26",
+                    "pos": {
+                        "x": 127.75,
+                        "y": 95.25
+                    },
+                    "uuid": "e4989add-725d-448d-87db-be096f04a1b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C27",
+                    "pos": {
+                        "x": 126.25,
+                        "y": 95.25
+                    },
+                    "uuid": "5aca3561-4b0e-4f41-9a3a-fc081ac66e44"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C28",
+                    "pos": {
+                        "x": 153.75,
+                        "y": 77.75
+                    },
+                    "uuid": "a28d9091-91c3-4c1f-91b2-b91df178d7e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C29",
+                    "pos": {
+                        "x": 163.9075,
+                        "y": 70.75
+                    },
+                    "uuid": "8ee371df-dfc8-4417-9347-79460f883556"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C30",
+                    "pos": {
+                        "x": 163.9075,
+                        "y": 72.25
+                    },
+                    "uuid": "f6a8a6c0-ba41-4859-b10b-b20b26bb7533"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C31",
+                    "pos": {
+                        "x": 163.9075,
+                        "y": 74.0
+                    },
+                    "uuid": "35069bc5-e368-4d4d-8a1b-31a8b6d714d9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C33",
+                    "pos": {
+                        "x": 163.9075,
+                        "y": 75.5
+                    },
+                    "uuid": "b06f2c43-1f9b-4c6e-b1aa-00a3a52cd491"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C34",
+                    "pos": {
+                        "x": 148.75,
+                        "y": 77.5
+                    },
+                    "uuid": "bf0ef350-11d4-419d-84e0-5b2ec5606ed7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C35",
+                    "pos": {
+                        "x": 150.5,
+                        "y": 77.5
+                    },
+                    "uuid": "fdcaa88d-1924-4a0c-803e-7a6faf6534e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C36",
+                    "pos": {
+                        "x": 167.0,
+                        "y": 81.25
+                    },
+                    "uuid": "cc632286-a1fe-477a-8071-722d355c11d0"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C37",
+                    "pos": {
+                        "x": 167.0,
+                        "y": 82.75
+                    },
+                    "uuid": "8cad9d6d-ff59-47dd-b0dd-fdcaedff0eed"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 C40",
+                    "pos": {
+                        "x": 120.8,
+                        "y": 102.0
+                    },
+                    "uuid": "459a10d9-b171-4e4d-bb29-f7d06661ef0b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 D1",
+                    "pos": {
+                        "x": 111.4,
+                        "y": 83.65
+                    },
+                    "uuid": "62ee753f-412e-4f16-8fd3-ccd5c531fed4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 D2",
+                    "pos": {
+                        "x": 111.4,
+                        "y": 80.9
+                    },
+                    "uuid": "bb48b999-ae40-4045-a9d0-5729643870c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 D3",
+                    "pos": {
+                        "x": 111.4,
+                        "y": 78.15
+                    },
+                    "uuid": "0367ded6-f47e-40fa-8f84-e183fdea9c79"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 J1",
+                    "pos": {
+                        "x": 111.25,
+                        "y": 98.475
+                    },
+                    "uuid": "1ff202ba-5a91-4765-aba8-770927ab1f19"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 J2",
+                    "pos": {
+                        "x": 111.25,
+                        "y": 89.2775
+                    },
+                    "uuid": "d7a742e8-8587-4201-b2ab-4234030f80dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 J5",
+                    "pos": {
+                        "x": 174.8375,
+                        "y": 85.75
+                    },
+                    "uuid": "36d43d0d-38bc-4220-bfc8-f451dddb8326"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 J7",
+                    "pos": {
+                        "x": 119.75,
+                        "y": 68.25
+                    },
+                    "uuid": "22f42022-92eb-4886-82ab-077df81d50e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 NT2",
+                    "pos": {
+                        "x": 129.25,
+                        "y": 95.25
+                    },
+                    "uuid": "ccb0fe86-dfff-4825-9d12-01a33ffce367"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 R9",
+                    "pos": {
+                        "x": 123.3175,
+                        "y": 83.5
+                    },
+                    "uuid": "777f31ba-338c-48a6-ba88-39ed5c225aac"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 R12",
+                    "pos": {
+                        "x": 116.15,
+                        "y": 83.65
+                    },
+                    "uuid": "6837eb5d-586c-4e7f-ac59-ff4dfea3b65e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 R13",
+                    "pos": {
+                        "x": 116.15,
+                        "y": 80.9
+                    },
+                    "uuid": "313fcbd6-a5fc-41ff-aea8-001532308492"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 R14",
+                    "pos": {
+                        "x": 116.15,
+                        "y": 78.15
+                    },
+                    "uuid": "9fa909e6-3d3c-4640-b843-c00753a9a5a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 R15",
+                    "pos": {
+                        "x": 149.25,
+                        "y": 70.0
+                    },
+                    "uuid": "d9028c6b-2c8e-4d94-92fc-dba43ca2d92c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 R16",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 70.0
+                    },
+                    "uuid": "2f88697e-e055-4fdf-8e0c-8660cf4a23c7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 R18",
+                    "pos": {
+                        "x": 170.25,
+                        "y": 85.75
+                    },
+                    "uuid": "1557cd1b-3f5d-43ae-bfd7-162a8f0df170"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '~', 原理图: '')",
+            "items": [
+                {
+                    "description": "封装 TP2",
+                    "pos": {
+                        "x": 170.6,
+                        "y": 87.6
+                    },
+                    "uuid": "eeaaff73-1129-4117-9d14-d16684ef1ca1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "封装 REF**",
+                    "pos": {
+                        "x": 112.75,
+                        "y": 69.75
+                    },
+                    "uuid": "06cde4ee-044e-4792-9043-8ad35c1277b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "封装 REF**",
+                    "pos": {
+                        "x": 172.75,
+                        "y": 129.75
+                    },
+                    "uuid": "6d801c42-2633-478b-980a-3dfedb8a29e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "封装 REF**",
+                    "pos": {
+                        "x": 172.75,
+                        "y": 69.25
+                    },
+                    "uuid": "80e24a8f-2e9c-4a6c-ad6a-fcccf82051fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "封装 REF**",
+                    "pos": {
+                        "x": 112.75,
+                        "y": 129.75
+                    },
+                    "uuid": "b0d52245-686a-454b-83bb-9b977b3c657b"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        }
+    ],
+    "source": "gpsdo.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走线 [GNDA] (F.Cu), 长度: 1.4750 mm",
+                    "pos": {
+                        "x": 169.0,
+                        "y": 103.775
+                    },
+                    "uuid": "37780012-0735-4ef1-885d-1a0afd683830"
+                },
+                {
+                    "description": "过孔 [GNDA] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 174.6,
+                        "y": 90.2
+                    },
+                    "uuid": "8d3d91e5-c2ec-4691-8fd0-e419fd5172c4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2000 mm; 实际 0.1751 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J3 的焊盘 A12 [GND]",
+                    "pos": {
+                        "x": 139.55,
+                        "y": 72.6
+                    },
+                    "uuid": "83975c5f-49fc-4924-a013-568ed7f18ffb"
+                },
+                {
+                    "description": "J3 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 139.86,
+                        "y": 71.48
+                    },
+                    "uuid": "24fbfee7-f7ec-4452-8e20-e2dfcb5c51a2"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2000 mm; 实际 0.1751 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J3 的焊盘 A1 [GND]",
+                    "pos": {
+                        "x": 145.95,
+                        "y": 72.6
+                    },
+                    "uuid": "55c6c67f-d3f9-4cf0-a4d5-aa82dd7fd3af"
+                },
+                {
+                    "description": "J3 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 145.64,
+                        "y": 71.48
+                    },
+                    "uuid": "f555b1ae-d3be-4591-ba0d-5349d2f87661"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "间距违规 ( 间距 0.2000 mm; 实际 0.1500 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 U4 的焊盘 1 [Net-(U4-VDD)]",
+                    "pos": {
+                        "x": 128.295,
+                        "y": 113.0
+                    },
+                    "uuid": "3defdfc5-92b4-4e08-b985-89b5530c4ff6"
+                },
+                {
+                    "description": "F.Cu 上 U4 的焊盘 2 [OCXO_Vref]",
+                    "pos": {
+                        "x": 128.295,
+                        "y": 112.5
+                    },
+                    "uuid": "f422d450-01be-4f78-a02a-06f5c638b67c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "间距违规 ( 间距 0.2000 mm; 实际 0.1500 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 U4 的焊盘 3 [GNDA]",
+                    "pos": {
+                        "x": 128.295,
+                        "y": 112.0
+                    },
+                    "uuid": "e329fd9b-5373-4997-9048-b66872b7709d"
+                },
+                {
+                    "description": "F.Cu 上 U4 的焊盘 2 [OCXO_Vref]",
+                    "pos": {
+                        "x": 128.295,
+                        "y": 112.5
+                    },
+                    "uuid": "f422d450-01be-4f78-a02a-06f5c638b67c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "间距违规 ( 间距 0.2000 mm; 实际 0.1500 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 U4 的焊盘 4 [DAC_Vref]",
+                    "pos": {
+                        "x": 128.295,
+                        "y": 111.5
+                    },
+                    "uuid": "8dd18cf4-3d1a-4c10-b42e-70c787391f88"
+                },
+                {
+                    "description": "F.Cu 上 U4 的焊盘 3 [GNDA]",
+                    "pos": {
+                        "x": 128.295,
+                        "y": 112.0
+                    },
+                    "uuid": "e329fd9b-5373-4997-9048-b66872b7709d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "间距违规 ( 间距 0.2000 mm; 实际 0.1500 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 U4 的焊盘 5 [AD5541A_CS]",
+                    "pos": {
+                        "x": 128.295,
+                        "y": 111.0
+                    },
+                    "uuid": "64701c25-8e27-46ea-a0de-e773df3e8b74"
+                },
+                {
+                    "description": "F.Cu 上 U4 的焊盘 4 [DAC_Vref]",
+                    "pos": {
+                        "x": 128.295,
+                        "y": 111.5
+                    },
+                    "uuid": "8dd18cf4-3d1a-4c10-b42e-70c787391f88"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2000 mm; 实际 0.1751 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J3 的焊盘 B1 [GND]",
+                    "pos": {
+                        "x": 139.55,
+                        "y": 72.6
+                    },
+                    "uuid": "0630b828-a33c-4bc9-bddb-8717dcaf2919"
+                },
+                {
+                    "description": "J3 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 139.86,
+                        "y": 71.48
+                    },
+                    "uuid": "24fbfee7-f7ec-4452-8e20-e2dfcb5c51a2"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "间距违规 ( 间距 0.2000 mm; 实际 0.1500 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 U4 的焊盘 6 [Net-(U4-SCLK)]",
+                    "pos": {
+                        "x": 124.07,
+                        "y": 111.0
+                    },
+                    "uuid": "2ac1a16d-0a17-409b-a23c-3667d9bfa15f"
+                },
+                {
+                    "description": "F.Cu 上 U4 的焊盘 7 [Net-(U4-DIN)]",
+                    "pos": {
+                        "x": 124.07,
+                        "y": 111.5
+                    },
+                    "uuid": "fbcfa76f-65be-48cf-a69c-0398c7fa5564"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2000 mm; 实际 0.1751 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J3 的焊盘 B12 [GND]",
+                    "pos": {
+                        "x": 145.95,
+                        "y": 72.6
+                    },
+                    "uuid": "8acc0d5b-b4ac-4f0d-b2aa-2ffe49ec074d"
+                },
+                {
+                    "description": "J3 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 145.64,
+                        "y": 71.48
+                    },
+                    "uuid": "f555b1ae-d3be-4591-ba0d-5349d2f87661"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "间距违规 ( 间距 0.2000 mm; 实际 0.1500 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 U4 的焊盘 8 [GND]",
+                    "pos": {
+                        "x": 124.07,
+                        "y": 112.0
+                    },
+                    "uuid": "6bd56f88-c467-4eac-8e35-eb3673915b33"
+                },
+                {
+                    "description": "F.Cu 上 U4 的焊盘 7 [Net-(U4-DIN)]",
+                    "pos": {
+                        "x": 124.07,
+                        "y": 111.5
+                    },
+                    "uuid": "fbcfa76f-65be-48cf-a69c-0398c7fa5564"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "间距违规 ( 间距 0.2000 mm; 实际 0.1500 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 U4 的焊盘 9 [GND]",
+                    "pos": {
+                        "x": 124.07,
+                        "y": 112.5
+                    },
+                    "uuid": "0d430dd8-4a85-4322-91be-d55f76a5678a"
+                },
+                {
+                    "description": "F.Cu 上 U4 的焊盘 10 [VDD_3V3]",
+                    "pos": {
+                        "x": 124.07,
+                        "y": 113.0
+                    },
+                    "uuid": "e561dccd-2329-4e08-965b-ab24a79636a5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "封装 'LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder' 与库 'LED_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 D3",
+                    "pos": {
+                        "x": 111.4,
+                        "y": 78.15
+                    },
+                    "uuid": "0367ded6-f47e-40fa-8f84-e183fdea9c79"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'SOIC-8_3.9x4.9mm_P1.27mm' 与库 'Package_SO' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 U5",
+                    "pos": {
+                        "x": 121.2075,
+                        "y": 118.7675
+                    },
+                    "uuid": "03e6f96e-06cd-4c83-a282-7d0821fe12b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R1",
+                    "pos": {
+                        "x": 131.5,
+                        "y": 111.5
+                    },
+                    "uuid": "087791ec-60a1-47a0-95e4-86d5d75a838b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C18",
+                    "pos": {
+                        "x": 138.5,
+                        "y": 90.75
+                    },
+                    "uuid": "08d4d808-9a79-455e-91d9-ae2b00756cf7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R18",
+                    "pos": {
+                        "x": 170.25,
+                        "y": 85.75
+                    },
+                    "uuid": "1557cd1b-3f5d-43ae-bfd7-162a8f0df170"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C4",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 122.25
+                    },
+                    "uuid": "19028c02-2c22-4004-b147-c9d18ec99d01"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'PinHeader_1x02_P2.54mm_Vertical' 与库 'Connector_PinHeader_2.54mm' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 J1",
+                    "pos": {
+                        "x": 111.25,
+                        "y": 98.475
+                    },
+                    "uuid": "1ff202ba-5a91-4765-aba8-770927ab1f19"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'PinHeader_1x05_P2.54mm_Vertical' 与库 'Connector_PinHeader_2.54mm' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 J7",
+                    "pos": {
+                        "x": 119.75,
+                        "y": 68.25
+                    },
+                    "uuid": "22f42022-92eb-4886-82ab-077df81d50e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C32",
+                    "pos": {
+                        "x": 134.75,
+                        "y": 105.25
+                    },
+                    "uuid": "23353aa0-0eee-4eb8-9166-b2dc335ba694"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C5",
+                    "pos": {
+                        "x": 169.0,
+                        "y": 103.0
+                    },
+                    "uuid": "24c7f84e-c1ec-45f5-8277-559c9c3aa526"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C39",
+                    "pos": {
+                        "x": 145.0,
+                        "y": 81.75
+                    },
+                    "uuid": "2893a8b6-0c8b-4c84-969c-fbb681dcb4b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R16",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 70.0
+                    },
+                    "uuid": "2f88697e-e055-4fdf-8e0c-8660cf4a23c7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C21",
+                    "pos": {
+                        "x": 137.75,
+                        "y": 87.6825
+                    },
+                    "uuid": "2ffb9bb6-8fd9-427f-ae31-30108b86357d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R13",
+                    "pos": {
+                        "x": 116.15,
+                        "y": 80.9
+                    },
+                    "uuid": "313fcbd6-a5fc-41ff-aea8-001532308492"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C31",
+                    "pos": {
+                        "x": 163.9075,
+                        "y": 74.0
+                    },
+                    "uuid": "35069bc5-e368-4d4d-8a1b-31a8b6d714d9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C12",
+                    "pos": {
+                        "x": 119.2075,
+                        "y": 123.25
+                    },
+                    "uuid": "37f75725-e602-4979-a16d-2d12a34ed1ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C38",
+                    "pos": {
+                        "x": 148.5,
+                        "y": 81.75
+                    },
+                    "uuid": "3a470a5e-5afc-4586-8a53-067e04f399f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm' 与库 'Package_DFN_QFN' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 U6",
+                    "pos": {
+                        "x": 130.6875,
+                        "y": 87.115
+                    },
+                    "uuid": "3a64a454-602f-4b25-8422-a8403de246b6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C15",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 114.25
+                    },
+                    "uuid": "3ed6a6bf-324f-45e3-bd8c-26e74317e8a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C20",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 80.25
+                    },
+                    "uuid": "40a98c88-9a1d-4373-8ce2-9f20ed9b7b0c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C2",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 102.0
+                    },
+                    "uuid": "44f45f9f-010a-46d9-a08f-e82ff22a7c35"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C40",
+                    "pos": {
+                        "x": 120.8,
+                        "y": 102.0
+                    },
+                    "uuid": "459a10d9-b171-4e4d-bb29-f7d06661ef0b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R8",
+                    "pos": {
+                        "x": 127.75,
+                        "y": 119.175
+                    },
+                    "uuid": "496a513e-5143-4dd2-8c8a-cb8c1d162e42"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C11",
+                    "pos": {
+                        "x": 127.025,
+                        "y": 114.75
+                    },
+                    "uuid": "4ed88595-63c5-4659-989a-3b3b5bd9f321"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C3",
+                    "pos": {
+                        "x": 141.0075,
+                        "y": 119.0
+                    },
+                    "uuid": "4f04c25b-a2d5-4744-847d-4b7641603f1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C27",
+                    "pos": {
+                        "x": 126.25,
+                        "y": 95.25
+                    },
+                    "uuid": "5aca3561-4b0e-4f41-9a3a-fc081ac66e44"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder' 与库 'LED_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 D1",
+                    "pos": {
+                        "x": 111.4,
+                        "y": 83.65
+                    },
+                    "uuid": "62ee753f-412e-4f16-8fd3-ccd5c531fed4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R17",
+                    "pos": {
+                        "x": 136.75,
+                        "y": 111.5
+                    },
+                    "uuid": "64e15300-0359-4269-8da5-e93a9f84ce37"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C7",
+                    "pos": {
+                        "x": 132.5,
+                        "y": 115.75
+                    },
+                    "uuid": "6566b92d-468e-4fa8-a0b3-5cd67e849711"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C17",
+                    "pos": {
+                        "x": 122.35,
+                        "y": 95.9
+                    },
+                    "uuid": "6783f458-8a03-4c96-8c4f-4235c1ad2c66"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R12",
+                    "pos": {
+                        "x": 116.15,
+                        "y": 83.65
+                    },
+                    "uuid": "6837eb5d-586c-4e7f-ac59-ff4dfea3b65e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'SOT-23-5' 与库 'Package_TO_SOT_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 U9",
+                    "pos": {
+                        "x": 166.5,
+                        "y": 85.75
+                    },
+                    "uuid": "6cb1c6a9-e0cc-43ae-95b0-a009bbec1db9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'SOT-363_SC-70-6' 与库 'Package_TO_SOT_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 U2",
+                    "pos": {
+                        "x": 118.4,
+                        "y": 101.65
+                    },
+                    "uuid": "70f3dac6-ac8a-46cc-b4c0-54581c61b27b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C8",
+                    "pos": {
+                        "x": 126.9325,
+                        "y": 127.385
+                    },
+                    "uuid": "767c5881-ba27-4a89-9411-b6f19e9a6184"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R9",
+                    "pos": {
+                        "x": 123.3175,
+                        "y": 83.5
+                    },
+                    "uuid": "777f31ba-338c-48a6-ba88-39ed5c225aac"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'USB_C_Receptacle_G-Switch_GT-USB-7010ASV' 与库 'Connector_USB' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 J3",
+                    "pos": {
+                        "x": 142.75,
+                        "y": 68.875
+                    },
+                    "uuid": "78f02875-4cff-442e-a4aa-8d1d169d5c30"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R6",
+                    "pos": {
+                        "x": 121.25,
+                        "y": 110.5
+                    },
+                    "uuid": "85fa11e3-63f0-4c5d-80e9-65485d7859ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C37",
+                    "pos": {
+                        "x": 167.0,
+                        "y": 82.75
+                    },
+                    "uuid": "8cad9d6d-ff59-47dd-b0dd-fdcaedff0eed"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C1",
+                    "pos": {
+                        "x": 151.0,
+                        "y": 90.75
+                    },
+                    "uuid": "8d8a35d4-6e71-440b-9db7-7a0e2a26348f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'MSOP-10_3x3mm_P0.5mm' 与库 'Package_SO' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 U4",
+                    "pos": {
+                        "x": 126.1825,
+                        "y": 112.0
+                    },
+                    "uuid": "8e2e45cb-439a-4d41-a9fc-e1de73ef7a8e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C29",
+                    "pos": {
+                        "x": 163.9075,
+                        "y": 70.75
+                    },
+                    "uuid": "8ee371df-dfc8-4417-9347-79460f883556"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'L_0603_1608Metric' 与库 'Inductor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 L1",
+                    "pos": {
+                        "x": 131.5,
+                        "y": 113.25
+                    },
+                    "uuid": "8f763e30-2ec3-4a4b-a309-4de9de9122c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C6",
+                    "pos": {
+                        "x": 128.5,
+                        "y": 127.385
+                    },
+                    "uuid": "8fdf51f2-6d3c-445b-a738-cbf7289563c2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R14",
+                    "pos": {
+                        "x": 116.15,
+                        "y": 78.15
+                    },
+                    "uuid": "9fa909e6-3d3c-4640-b843-c00753a9a5a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C28",
+                    "pos": {
+                        "x": 153.75,
+                        "y": 77.75
+                    },
+                    "uuid": "a28d9091-91c3-4c1f-91b2-b91df178d7e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C9",
+                    "pos": {
+                        "x": 130.5,
+                        "y": 115.75
+                    },
+                    "uuid": "a3259b1b-6f2c-4c1b-88ed-916f75bef706"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 TH1",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 111.5
+                    },
+                    "uuid": "ad805ec3-5faf-40a6-88f7-faacf353ae76"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C33",
+                    "pos": {
+                        "x": 163.9075,
+                        "y": 75.5
+                    },
+                    "uuid": "b06f2c43-1f9b-4c6e-b1aa-00a3a52cd491"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C10",
+                    "pos": {
+                        "x": 127.0,
+                        "y": 116.5
+                    },
+                    "uuid": "b3c8f546-f69a-4feb-8d6c-6697934f425c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'SOT-363_SC-70-6' 与库 'Package_TO_SOT_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 U1",
+                    "pos": {
+                        "x": 146.7925,
+                        "y": 84.25
+                    },
+                    "uuid": "b6bbab86-b388-4281-89ea-c049bb94b060"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C19",
+                    "pos": {
+                        "x": 123.3175,
+                        "y": 85.0
+                    },
+                    "uuid": "b71ed505-d812-472b-a6e0-aa3b2648fe67"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C23",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 78.75
+                    },
+                    "uuid": "bb18d264-d932-45f7-80d9-cab0ab9a02d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder' 与库 'LED_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 D2",
+                    "pos": {
+                        "x": 111.4,
+                        "y": 80.9
+                    },
+                    "uuid": "bb48b999-ae40-4045-a9d0-5729643870c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R4",
+                    "pos": {
+                        "x": 115.5,
+                        "y": 119.5
+                    },
+                    "uuid": "bb875b3d-382d-4d79-a99d-de31afeef050"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C25",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 77.25
+                    },
+                    "uuid": "bec7de6f-f827-4a7f-88bd-c665850d6d90"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C34",
+                    "pos": {
+                        "x": 148.75,
+                        "y": 77.5
+                    },
+                    "uuid": "bf0ef350-11d4-419d-84e0-5b2ec5606ed7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'SOIC-8_3.9x4.9mm_P1.27mm' 与库 'Package_SO' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 U3",
+                    "pos": {
+                        "x": 121.2075,
+                        "y": 127.2925
+                    },
+                    "uuid": "c24fa78a-4e90-4508-8ac6-df67e94358ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C13",
+                    "pos": {
+                        "x": 115.5,
+                        "y": 121.2925
+                    },
+                    "uuid": "cb53a779-41b3-453a-b70e-c0e7f72b4cc5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C36",
+                    "pos": {
+                        "x": 167.0,
+                        "y": 81.25
+                    },
+                    "uuid": "cc632286-a1fe-477a-8071-722d355c11d0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C22",
+                    "pos": {
+                        "x": 123.3175,
+                        "y": 86.5
+                    },
+                    "uuid": "d14b794e-1127-4c1f-bc06-dfae7bac75b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'SO-16_3.9x9.9mm_P1.27mm' 与库 'Package_SO' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 U8",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 86.75
+                    },
+                    "uuid": "d2e619e5-6a4d-4796-8d4e-f8554575a79d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'PinHeader_2x03_P2.54mm_Vertical' 与库 'Connector_PinHeader_2.54mm' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 J2",
+                    "pos": {
+                        "x": 111.25,
+                        "y": 89.2775
+                    },
+                    "uuid": "d7a742e8-8587-4201-b2ab-4234030f80dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R15",
+                    "pos": {
+                        "x": 149.25,
+                        "y": 70.0
+                    },
+                    "uuid": "d9028c6b-2c8e-4d94-92fc-dba43ca2d92c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C24",
+                    "pos": {
+                        "x": 139.25,
+                        "y": 87.6825
+                    },
+                    "uuid": "df17fa50-23e5-4a84-bf2a-f5ae5faeffa4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R7",
+                    "pos": {
+                        "x": 126.25,
+                        "y": 109.0
+                    },
+                    "uuid": "e3501365-4ab6-4e97-963a-3c279897da94"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C26",
+                    "pos": {
+                        "x": 127.75,
+                        "y": 95.25
+                    },
+                    "uuid": "e4989add-725d-448d-87db-be096f04a1b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R5",
+                    "pos": {
+                        "x": 121.25,
+                        "y": 112.0
+                    },
+                    "uuid": "e8ca8b5e-62fe-4341-9d77-cc57fe526cc6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "当前配置中不包含封装库 'OCXO'",
+            "items": [
+                {
+                    "description": "封装 OSC5A2B1",
+                    "pos": {
+                        "x": 154.975,
+                        "y": 111.75
+                    },
+                    "uuid": "f24f6a5b-39f7-48f2-b576-b8262ec336f4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C30",
+                    "pos": {
+                        "x": 163.9075,
+                        "y": 72.25
+                    },
+                    "uuid": "f6a8a6c0-ba41-4859-b10b-b20b26bb7533"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C16",
+                    "pos": {
+                        "x": 122.35,
+                        "y": 89.9
+                    },
+                    "uuid": "f883aa82-1de1-458b-be04-a1d59ae86cec"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C14",
+                    "pos": {
+                        "x": 115.5,
+                        "y": 123.25
+                    },
+                    "uuid": "f8d5a807-fefe-4fcf-a7e1-fb3a22ef96d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C35",
+                    "pos": {
+                        "x": 150.5,
+                        "y": 77.5
+                    },
+                    "uuid": "fdcaa88d-1924-4a0c-803e-7a6faf6534e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "J7 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 119.75,
+                        "y": 69.63
+                    },
+                    "uuid": "28283fcb-0549-4c67-944b-a1b4a398497e"
+                },
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 '5MHz'",
+                    "pos": {
+                        "x": 120.5,
+                        "y": 75.25
+                    },
+                    "uuid": "aefbebc3-2d6a-4010-be7e-68094df652e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 'VOSC'",
+                    "pos": {
+                        "x": 129.75,
+                        "y": 108.25
+                    },
+                    "uuid": "4b338ccb-f767-4b78-9bab-b38d48f6491a"
+                },
+                {
+                    "description": "TP1 的 圆形, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 132.25,
+                        "y": 109.0
+                    },
+                    "uuid": "651f3563-9729-4f77-92cc-305d62511933"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "F.Silkscreen 上的 PCB 文本 '10MHz'",
+                    "pos": {
+                        "x": 177.0,
+                        "y": 96.75
+                    },
+                    "uuid": "c733fac3-0e33-42f1-8917-bec9b3a685a9"
+                },
+                {
+                    "description": "F.Cu 上 J5 的焊盘 2 [GNDA]",
+                    "pos": {
+                        "x": 174.5875,
+                        "y": 88.575
+                    },
+                    "uuid": "359f1f06-ce8b-4b09-9e6f-00d2cc04f1c0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "B.Silkscreen 上的 矩形",
+                    "pos": {
+                        "x": 115.25,
+                        "y": 87.5
+                    },
+                    "uuid": "1d66fea4-a554-4ed1-98f2-30a6e08cd199"
+                },
+                {
+                    "description": "B.Silkscreen 上的 PCB 文本 'NRST  3V3   \nSWCLK SWO   \nGND   SWDIO '",
+                    "pos": {
+                        "x": 129.75,
+                        "y": 95.0
+                    },
+                    "uuid": "93c10d98-5bca-4d8b-a77d-3fab1b6ebbbd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

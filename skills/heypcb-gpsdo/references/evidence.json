@@ -1,0 +1,1791 @@
+{
+  "board": "gpsdo.kicad_pcb",
+  "copper_layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+  ],
+  "footprints": [
+    {
+      "ref": "D3",
+      "value": "LED",
+      "side": "F.Cu",
+      "xy_mm": [
+        111.4,
+        78.15
+      ],
+      "pads": {
+        "1": "Net-(D3-K)",
+        "2": "VDD_3V3"
+      }
+    },
+    {
+      "ref": "U5",
+      "value": "OPA197xD",
+      "side": "F.Cu",
+      "xy_mm": [
+        121.2075,
+        118.7675
+      ],
+      "pads": {
+        "1": "unconnected-(U5-NC-Pad1)",
+        "2": "V_OCXO_Buffer",
+        "3": "Net-(U5-+)",
+        "4": "GNDA",
+        "5": "unconnected-(U5-NC-Pad5)",
+        "6": "V_OCXO_Buffer",
+        "7": "VCC_5V",
+        "8": "unconnected-(U5-NC-Pad8)"
+      }
+    },
+    {
+      "ref": "REF**",
+      "value": "MountingHole_3.2mm_M3_DIN965_Pad_TopBottom",
+      "side": "F.Cu",
+      "xy_mm": [
+        112.75,
+        69.75
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "R1",
+      "value": "100",
+      "side": "F.Cu",
+      "xy_mm": [
+        131.5,
+        111.5
+      ],
+      "pads": {
+        "1": "OCXO_Vref",
+        "2": "Net-(OSC5A2B1-Vref)"
+      }
+    },
+    {
+      "ref": "C18",
+      "value": "4.7u",
+      "side": "F.Cu",
+      "xy_mm": [
+        138.5,
+        90.75
+      ],
+      "pads": {
+        "1": "Net-(U6-VCAP1)",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R18",
+      "value": "33",
+      "side": "F.Cu",
+      "xy_mm": [
+        170.25,
+        85.75
+      ],
+      "pads": {
+        "1": "Net-(J5-In)",
+        "2": "Net-(R18-Pad2)"
+      }
+    },
+    {
+      "ref": "G***",
+      "value": "LOGO",
+      "side": "F.Cu",
+      "xy_mm": [
+        166.0,
+        132.5
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "C4",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        141.0,
+        122.25
+      ],
+      "pads": {
+        "1": "Net-(OSC5A2B1-Vref)",
+        "2": "GNDA"
+      }
+    },
+    {
+      "ref": "J1",
+      "value": "Conn_01x02",
+      "side": "F.Cu",
+      "xy_mm": [
+        111.25,
+        98.475
+      ],
+      "pads": {
+        "1": "PPS_5V",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "J7",
+      "value": "Conn_01x05",
+      "side": "F.Cu",
+      "xy_mm": [
+        119.75,
+        68.25
+      ],
+      "pads": {
+        "1": "OCXO_5MHZ",
+        "2": "OCXO_2.5MHZ",
+        "3": "OCXO_1.25MHZ",
+        "4": "OCXO_625KHZ",
+        "5": "GND"
+      }
+    },
+    {
+      "ref": "C32",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        134.75,
+        105.25
+      ],
+      "pads": {
+        "1": "OCXO_Temperature",
+        "2": "GNDA"
+      }
+    },
+    {
+      "ref": "C5",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        169.0,
+        103.0
+      ],
+      "pads": {
+        "1": "VCC_5V",
+        "2": "GNDA"
+      }
+    },
+    {
+      "ref": "C39",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        145.0,
+        81.75
+      ],
+      "pads": {
+        "1": "VDD_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R16",
+      "value": "22k",
+      "side": "F.Cu",
+      "xy_mm": [
+        136.0,
+        70.0
+      ],
+      "pads": {
+        "1": "VCC_5V",
+        "2": "Net-(J3-CC2)"
+      }
+    },
+    {
+      "ref": "C21",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        137.75,
+        87.6825
+      ],
+      "pads": {
+        "1": "VDD_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R13",
+      "value": "1.1k",
+      "side": "F.Cu",
+      "xy_mm": [
+        116.15,
+        80.9
+      ],
+      "pads": {
+        "1": "LED2",
+        "2": "Net-(D2-K)"
+      }
+    },
+    {
+      "ref": "TP3",
+      "value": "TestPoint",
+      "side": "F.Cu",
+      "xy_mm": [
+        131.25,
+        120.0
+      ],
+      "pads": {
+        "1": "DAC_Vref"
+      }
+    },
+    {
+      "ref": "C31",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        163.9075,
+        74.0
+      ],
+      "pads": {
+        "1": "VDD_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "X1",
+      "value": "X322516MLB4SI",
+      "side": "F.Cu",
+      "xy_mm": [
+        122.35,
+        92.9
+      ],
+      "pads": {
+        "1": "OSC_IN",
+        "2": "GND",
+        "3": "OSC_OUT",
+        "4": "GND"
+      }
+    },
+    {
+      "ref": "J5",
+      "value": "Conn_Coaxial",
+      "side": "F.Cu",
+      "xy_mm": [
+        174.8375,
+        85.75
+      ],
+      "pads": {
+        "1": "Net-(J5-In)",
+        "2": "GNDA"
+      }
+    },
+    {
+      "ref": "C12",
+      "value": "1u",
+      "side": "F.Cu",
+      "xy_mm": [
+        119.2075,
+        123.25
+      ],
+      "pads": {
+        "1": "Net-(U3-Trim/NR)",
+        "2": "GNDA"
+      }
+    },
+    {
+      "ref": "C38",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        148.5,
+        81.75
+      ],
+      "pads": {
+        "1": "VCC_5V",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "U6",
+      "value": "STM32F411CEUx",
+      "side": "F.Cu",
+      "xy_mm": [
+        130.6875,
+        87.115
+      ],
+      "pads": {
+        "1": "VDD_3V3",
+        "2": "LED2",
+        "3": "LED1",
+        "4": "unconnected-(U6-PC15-Pad4)",
+        "5": "OSC_IN",
+        "6": "OSC_OUT",
+        "7": "NRST",
+        "8": "GND",
+        "9": "VDDA_3V3",
+        "10": "PPS_3V3",
+        "11": "OCXO_Vref",
+        "12": "unconnected-(U6-PA2-Pad12)",
+        "13": "OCXO_Temperature",
+        "14": "unconnected-(U6-PA4-Pad14)",
+        "15": "AD5541A_SCLK",
+        "16": "unconnected-(U6-PA6-Pad16)",
+        "17": "AD5541A_DIN",
+        "18": "unconnected-(U6-PB0-Pad18)",
+        "19": "unconnected-(U6-PB1-Pad19)",
+        "20": "unconnected-(U6-PB2-Pad20)",
+        "21": "unconnected-(U6-PB10-Pad21)",
+        "22": "Net-(U6-VCAP1)",
+        "23": "GND",
+        "24": "VDD_3V3",
+        "25": "unconnected-(U6-PB12-Pad25)",
+        "26": "unconnected-(U6-PB13-Pad26)",
+        "27": "unconnected-(U6-PB14-Pad27)",
+        "28": "unconnected-(U6-PB15-Pad28)",
+        "29": "OCXO_625KHZ_3V3",
+        "30": "unconnected-(U6-PA9-Pad30)",
+        "31": "unconnected-(U6-PA10-Pad31)",
+        "32": "USB_N",
+        "33": "USB_P",
+        "34": "SWDIO",
+        "35": "GND",
+        "36": "VDD_3V3",
+        "37": "SWCLK",
+        "38": "AD5541A_CS",
+        "39": "SWO",
+        "40": "unconnected-(U6-PB4-Pad40)",
+        "41": "unconnected-(U6-PB5-Pad41)",
+        "42": "unconnected-(U6-PB6-Pad42)",
+        "43": "unconnected-(U6-PB7-Pad43)",
+        "44": "Net-(U6-BOOT0)",
+        "45": "unconnected-(U6-PB8-Pad45)",
+        "46": "unconnected-(U6-PB9-Pad46)",
+        "47": "GND",
+        "48": "VDD_3V3",
+        "49": "GND"
+      }
+    },
+    {
+      "ref": "C15",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        122.0,
+        114.25
+      ],
+      "pads": {
+        "1": "VDD_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C20",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        131.25,
+        80.25
+      ],
+      "pads": {
+        "1": "VDD_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C2",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        116.0,
+        102.0
+      ],
+      "pads": {
+        "1": "VCC_5V",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C40",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        120.8,
+        102.0
+      ],
+      "pads": {
+        "1": "VDD_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R8",
+      "value": "33",
+      "side": "F.Cu",
+      "xy_mm": [
+        127.75,
+        119.175
+      ],
+      "pads": {
+        "1": "V_OCXO_Buffer",
+        "2": "DAC_Vref"
+      }
+    },
+    {
+      "ref": "C11",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        127.025,
+        114.75
+      ],
+      "pads": {
+        "1": "DAC_Vref",
+        "2": "GNDA"
+      }
+    },
+    {
+      "ref": "C3",
+      "value": "10u",
+      "side": "F.Cu",
+      "xy_mm": [
+        141.0075,
+        119.0
+      ],
+      "pads": {
+        "1": "Net-(OSC5A2B1-Vref)",
+        "2": "GNDA"
+      }
+    },
+    {
+      "ref": "C27",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        126.25,
+        95.25
+      ],
+      "pads": {
+        "1": "VDDA_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "U7",
+      "value": "AMS1117-3.3",
+      "side": "F.Cu",
+      "xy_mm": [
+        156.6,
+        73.25
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "VDD_3V3",
+        "3": "VCC_5V"
+      }
+    },
+    {
+      "ref": "G***",
+      "value": "LOGO",
+      "side": "F.Cu",
+      "xy_mm": [
+        154.5,
+        132.5
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "D1",
+      "value": "LED",
+      "side": "F.Cu",
+      "xy_mm": [
+        111.4,
+        83.65
+      ],
+      "pads": {
+        "1": "Net-(D1-K)",
+        "2": "VDD_3V3"
+      }
+    },
+    {
+      "ref": "R17",
+      "value": "10k",
+      "side": "F.Cu",
+      "xy_mm": [
+        136.75,
+        111.5
+      ],
+      "pads": {
+        "1": "OCXO_Temperature",
+        "2": "VDD_3V3"
+      }
+    },
+    {
+      "ref": "C7",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        132.5,
+        115.75
+      ],
+      "pads": {
+        "1": "VCC_5V",
+        "2": "GNDA"
+      }
+    },
+    {
+      "ref": "C17",
+      "value": "12p",
+      "side": "F.Cu",
+      "xy_mm": [
+        122.35,
+        95.9
+      ],
+      "pads": {
+        "1": "OSC_OUT",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R12",
+      "value": "1.1k",
+      "side": "F.Cu",
+      "xy_mm": [
+        116.15,
+        83.65
+      ],
+      "pads": {
+        "1": "LED1",
+        "2": "Net-(D1-K)"
+      }
+    },
+    {
+      "ref": "U9",
+      "value": "SN74LVC1G125DBV",
+      "side": "F.Cu",
+      "xy_mm": [
+        166.5,
+        85.75
+      ],
+      "pads": {
+        "1": "OCXO_Out",
+        "2": "OCXO_Out",
+        "3": "GNDA",
+        "4": "Net-(R18-Pad2)",
+        "5": "VCC_5V"
+      }
+    },
+    {
+      "ref": "REF**",
+      "value": "MountingHole_3.2mm_M3_DIN965_Pad_TopBottom",
+      "side": "F.Cu",
+      "xy_mm": [
+        172.75,
+        129.75
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "U2",
+      "value": "SN74LVC1T45DCK",
+      "side": "F.Cu",
+      "xy_mm": [
+        118.4,
+        101.65
+      ],
+      "pads": {
+        "1": "VDD_3V3",
+        "2": "GND",
+        "3": "PPS_3V3",
+        "4": "PPS_5V",
+        "5": "GND",
+        "6": "VCC_5V"
+      }
+    },
+    {
+      "ref": "C8",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        126.9325,
+        127.385
+      ],
+      "pads": {
+        "1": "VCC_5V",
+        "2": "GNDA"
+      }
+    },
+    {
+      "ref": "R9",
+      "value": "10k",
+      "side": "F.Cu",
+      "xy_mm": [
+        123.3175,
+        83.5
+      ],
+      "pads": {
+        "1": "Net-(U6-BOOT0)",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "J3",
+      "value": "USB_C_Receptacle_USB2.0_14P",
+      "side": "F.Cu",
+      "xy_mm": [
+        142.75,
+        68.875
+      ],
+      "pads": {
+        "A1": "GND",
+        "A4": "VCC_5V",
+        "A5": "Net-(J3-CC1)",
+        "A6": "USB_P",
+        "A7": "USB_N",
+        "A9": "VCC_5V",
+        "A12": "GND",
+        "B1": "GND",
+        "B4": "VCC_5V",
+        "B5": "Net-(J3-CC2)",
+        "B6": "USB_P",
+        "B7": "USB_N",
+        "B9": "VCC_5V",
+        "B12": "GND",
+        "S1": "GND"
+      }
+    },
+    {
+      "ref": "G***",
+      "value": "LOGO",
+      "side": "F.Cu",
+      "xy_mm": [
+        111.0,
+        109.75
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "REF**",
+      "value": "MountingHole_3.2mm_M3_DIN965_Pad_TopBottom",
+      "side": "F.Cu",
+      "xy_mm": [
+        172.75,
+        69.25
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "R6",
+      "value": "100",
+      "side": "F.Cu",
+      "xy_mm": [
+        121.25,
+        110.5
+      ],
+      "pads": {
+        "1": "Net-(U4-SCLK)",
+        "2": "AD5541A_SCLK"
+      }
+    },
+    {
+      "ref": "C37",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        167.0,
+        82.75
+      ],
+      "pads": {
+        "1": "VCC_5V",
+        "2": "GNDA"
+      }
+    },
+    {
+      "ref": "C1",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        151.0,
+        90.75
+      ],
+      "pads": {
+        "1": "VCC_5V",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "U4",
+      "value": "AD5541A",
+      "side": "F.Cu",
+      "xy_mm": [
+        126.1825,
+        112.0
+      ],
+      "pads": {
+        "1": "Net-(U4-VDD)",
+        "2": "OCXO_Vref",
+        "3": "GNDA",
+        "4": "DAC_Vref",
+        "5": "AD5541A_CS",
+        "6": "Net-(U4-SCLK)",
+        "7": "Net-(U4-DIN)",
+        "8": "GND",
+        "9": "GND",
+        "10": "VDD_3V3"
+      }
+    },
+    {
+      "ref": "C29",
+      "value": "10u",
+      "side": "F.Cu",
+      "xy_mm": [
+        163.9075,
+        70.75
+      ],
+      "pads": {
+        "1": "VDD_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "L1",
+      "value": "10uH",
+      "side": "F.Cu",
+      "xy_mm": [
+        131.5,
+        113.25
+      ],
+      "pads": {
+        "1": "VCC_5V",
+        "2": "Net-(U4-VDD)"
+      }
+    },
+    {
+      "ref": "C6",
+      "value": "1u",
+      "side": "F.Cu",
+      "xy_mm": [
+        128.5,
+        127.385
+      ],
+      "pads": {
+        "1": "VCC_5V",
+        "2": "GNDA"
+      }
+    },
+    {
+      "ref": "R14",
+      "value": "1.1k",
+      "side": "F.Cu",
+      "xy_mm": [
+        116.15,
+        78.15
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "Net-(D3-K)"
+      }
+    },
+    {
+      "ref": "TP1",
+      "value": "TestPoint",
+      "side": "F.Cu",
+      "xy_mm": [
+        132.25,
+        109.0
+      ],
+      "pads": {
+        "1": "Net-(OSC5A2B1-Vref)"
+      }
+    },
+    {
+      "ref": "C28",
+      "value": "10u",
+      "side": "F.Cu",
+      "xy_mm": [
+        153.75,
+        77.75
+      ],
+      "pads": {
+        "1": "VCC_5V",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C9",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        130.5,
+        115.75
+      ],
+      "pads": {
+        "1": "Net-(U4-VDD)",
+        "2": "GNDA"
+      }
+    },
+    {
+      "ref": "TH1",
+      "value": "NTCG103JF103FT1",
+      "side": "F.Cu",
+      "xy_mm": [
+        140.0,
+        111.5
+      ],
+      "pads": {
+        "1": "OCXO_Temperature",
+        "2": "GNDA"
+      }
+    },
+    {
+      "ref": "C33",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        163.9075,
+        75.5
+      ],
+      "pads": {
+        "1": "VDD_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "REF**",
+      "value": "MountingHole_3.2mm_M3_DIN965_Pad_TopBottom",
+      "side": "F.Cu",
+      "xy_mm": [
+        112.75,
+        129.75
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "C10",
+      "value": "10u",
+      "side": "F.Cu",
+      "xy_mm": [
+        127.0,
+        116.5
+      ],
+      "pads": {
+        "1": "DAC_Vref",
+        "2": "GNDA"
+      }
+    },
+    {
+      "ref": "U1",
+      "value": "SN74LVC1T45DCK",
+      "side": "F.Cu",
+      "xy_mm": [
+        146.7925,
+        84.25
+      ],
+      "pads": {
+        "1": "VDD_3V3",
+        "2": "GND",
+        "3": "OCXO_625KHZ_3V3",
+        "4": "OCXO_625KHZ",
+        "5": "GND",
+        "6": "VCC_5V"
+      }
+    },
+    {
+      "ref": "C19",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        123.3175,
+        85.0
+      ],
+      "pads": {
+        "1": "VDD_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C23",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        131.25,
+        78.75
+      ],
+      "pads": {
+        "1": "VDD_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "D2",
+      "value": "LED",
+      "side": "F.Cu",
+      "xy_mm": [
+        111.4,
+        80.9
+      ],
+      "pads": {
+        "1": "Net-(D2-K)",
+        "2": "VDD_3V3"
+      }
+    },
+    {
+      "ref": "R4",
+      "value": "33",
+      "side": "F.Cu",
+      "xy_mm": [
+        115.5,
+        119.5
+      ],
+      "pads": {
+        "1": "Net-(U3-Vout)",
+        "2": "Net-(U5-+)"
+      }
+    },
+    {
+      "ref": "C25",
+      "value": "4.7u",
+      "side": "F.Cu",
+      "xy_mm": [
+        131.25,
+        77.25
+      ],
+      "pads": {
+        "1": "VDD_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C34",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        148.75,
+        77.5
+      ],
+      "pads": {
+        "1": "VCC_5V",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "U3",
+      "value": "REF5040AD",
+      "side": "F.Cu",
+      "xy_mm": [
+        121.2075,
+        127.2925
+      ],
+      "pads": {
+        "1": "unconnected-(U3-DNC-Pad1)",
+        "2": "VCC_5V",
+        "3": "unconnected-(U3-Temp-Pad3)",
+        "4": "GNDA",
+        "5": "Net-(U3-Trim/NR)",
+        "6": "Net-(U3-Vout)",
+        "7": "unconnected-(U3-NC-Pad7)",
+        "8": "unconnected-(U3-DNC-Pad8)"
+      }
+    },
+    {
+      "ref": "NT1",
+      "value": "NetTie_2",
+      "side": "F.Cu",
+      "xy_mm": [
+        129.5,
+        104.75
+      ],
+      "pads": {
+        "1": "GNDA",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C13",
+      "value": "10u",
+      "side": "F.Cu",
+      "xy_mm": [
+        115.5,
+        121.2925
+      ],
+      "pads": {
+        "1": "Net-(U3-Vout)",
+        "2": "GNDA"
+      }
+    },
+    {
+      "ref": "C36",
+      "value": "1u",
+      "side": "F.Cu",
+      "xy_mm": [
+        167.0,
+        81.25
+      ],
+      "pads": {
+        "1": "VCC_5V",
+        "2": "GNDA"
+      }
+    },
+    {
+      "ref": "NT2",
+      "value": "NetTie_2",
+      "side": "F.Cu",
+      "xy_mm": [
+        129.25,
+        95.25
+      ],
+      "pads": {
+        "1": "VDDA_3V3",
+        "2": "VDD_3V3"
+      }
+    },
+    {
+      "ref": "C22",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        123.3175,
+        86.5
+      ],
+      "pads": {
+        "1": "VDD_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "U8",
+      "value": "74HC161",
+      "side": "F.Cu",
+      "xy_mm": [
+        156.0,
+        86.75
+      ],
+      "pads": {
+        "1": "VCC_5V",
+        "2": "OCXO_Out",
+        "3": "GND",
+        "4": "GND",
+        "5": "GND",
+        "6": "GND",
+        "7": "VCC_5V",
+        "8": "GND",
+        "9": "VCC_5V",
+        "10": "VCC_5V",
+        "11": "OCXO_625KHZ",
+        "12": "OCXO_1.25MHZ",
+        "13": "OCXO_2.5MHZ",
+        "14": "OCXO_5MHZ",
+        "15": "unconnected-(U8-TC-Pad15)",
+        "16": "VCC_5V"
+      }
+    },
+    {
+      "ref": "J2",
+      "value": "Conn_02x03_Top_Bottom",
+      "side": "F.Cu",
+      "xy_mm": [
+        111.25,
+        89.2775
+      ],
+      "pads": {
+        "1": "VDD_3V3",
+        "2": "NRST",
+        "3": "SWO",
+        "4": "SWCLK",
+        "5": "SWDIO",
+        "6": "GND"
+      }
+    },
+    {
+      "ref": "R15",
+      "value": "22k",
+      "side": "F.Cu",
+      "xy_mm": [
+        149.25,
+        70.0
+      ],
+      "pads": {
+        "1": "VCC_5V",
+        "2": "Net-(J3-CC1)"
+      }
+    },
+    {
+      "ref": "C24",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        139.25,
+        87.6825
+      ],
+      "pads": {
+        "1": "VDD_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "NT3",
+      "value": "NetTie_2",
+      "side": "F.Cu",
+      "xy_mm": [
+        170.89,
+        79.85
+      ],
+      "pads": {
+        "1": "GNDA",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R7",
+      "value": "10k",
+      "side": "F.Cu",
+      "xy_mm": [
+        126.25,
+        109.0
+      ],
+      "pads": {
+        "1": "AD5541A_CS",
+        "2": "VDD_3V3"
+      }
+    },
+    {
+      "ref": "C26",
+      "value": "1u",
+      "side": "F.Cu",
+      "xy_mm": [
+        127.75,
+        95.25
+      ],
+      "pads": {
+        "1": "VDDA_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R5",
+      "value": "100",
+      "side": "F.Cu",
+      "xy_mm": [
+        121.25,
+        112.0
+      ],
+      "pads": {
+        "1": "Net-(U4-DIN)",
+        "2": "AD5541A_DIN"
+      }
+    },
+    {
+      "ref": "TP2",
+      "value": "TestPoint",
+      "side": "F.Cu",
+      "xy_mm": [
+        170.6,
+        87.6
+      ],
+      "pads": {
+        "1": "Net-(J5-In)"
+      }
+    },
+    {
+      "ref": "OSC5A2B1",
+      "value": "~",
+      "side": "F.Cu",
+      "xy_mm": [
+        154.975,
+        111.75
+      ],
+      "pads": {
+        "1": "OCXO_Out",
+        "2": "GNDA",
+        "3": "Net-(OSC5A2B1-Vref)",
+        "4": "unconnected-(OSC5A2B1-NC-Pad4)",
+        "5": "VCC_5V"
+      }
+    },
+    {
+      "ref": "C30",
+      "value": "10u",
+      "side": "F.Cu",
+      "xy_mm": [
+        163.9075,
+        72.25
+      ],
+      "pads": {
+        "1": "VDD_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C16",
+      "value": "12p",
+      "side": "F.Cu",
+      "xy_mm": [
+        122.35,
+        89.9
+      ],
+      "pads": {
+        "1": "OSC_IN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C14",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        115.5,
+        123.25
+      ],
+      "pads": {
+        "1": "Net-(U3-Vout)",
+        "2": "GNDA"
+      }
+    },
+    {
+      "ref": "C35",
+      "value": "100n",
+      "side": "F.Cu",
+      "xy_mm": [
+        150.5,
+        77.5
+      ],
+      "pads": {
+        "1": "VCC_5V",
+        "2": "GND"
+      }
+    }
+  ],
+  "routes": {
+    "VCC_5V": {
+      "tracks": 63,
+      "vias": 7,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2,
+        0.6,
+        1.0
+      ]
+    },
+    "OCXO_Vref": {
+      "tracks": 6,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "GND": {
+      "tracks": 70,
+      "vias": 35,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "OCXO_Out": {
+      "tracks": 11,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "OCXO_5MHZ": {
+      "tracks": 6,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "OCXO_2.5MHZ": {
+      "tracks": 6,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "OCXO_1.25MHZ": {
+      "tracks": 6,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "OCXO_625KHZ_3V3": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "DAC_Vref": {
+      "tracks": 9,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "Net-(OSC5A2B1-Vref)": {
+      "tracks": 12,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "AD5541A_CS": {
+      "tracks": 13,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "AD5541A_DIN": {
+      "tracks": 8,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "AD5541A_SCLK": {
+      "tracks": 24,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "V_OCXO_Buffer": {
+      "tracks": 5,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "Net-(U4-VDD)": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "Net-(U3-Trim/NR)": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "Net-(U3-Vout)": {
+      "tracks": 5,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "VDDA_3V3": {
+      "tracks": 10,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "OSC_IN": {
+      "tracks": 4,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "OSC_OUT": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "Net-(U6-VCAP1)": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "Net-(D1-K)": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "Net-(D2-K)": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "Net-(D3-K)": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "PPS_5V": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "SWCLK": {
+      "tracks": 6,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "SWO": {
+      "tracks": 8,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "SWDIO": {
+      "tracks": 10,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "NRST": {
+      "tracks": 8,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "Net-(J3-CC2)": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "Net-(J3-CC1)": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "Net-(U5-+)": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "Net-(U4-DIN)": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "Net-(U4-SCLK)": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "Net-(U6-BOOT0)": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "PPS_3V3": {
+      "tracks": 8,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "LED1": {
+      "tracks": 6,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "LED2": {
+      "tracks": 6,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "OCXO_625KHZ": {
+      "tracks": 7,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "USB_P": {
+      "tracks": 18,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "USB_N": {
+      "tracks": 14,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "GNDA": {
+      "tracks": 37,
+      "vias": 16,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2,
+        0.6
+      ]
+    },
+    "VDD_3V3": {
+      "tracks": 39,
+      "vias": 29,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2,
+        1.0
+      ]
+    },
+    "Net-(J5-In)": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "Net-(R18-Pad2)": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "OCXO_Temperature": {
+      "tracks": 8,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    }
+  },
+  "zones": [
+    {
+      "net": "VDD_3V3",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "VCC_5V",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "In1.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "GNDA",
+      "layers": [
+        "In1.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "GNDA",
+      "layers": [
+        "In1.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "VDD_3V3",
+      "layers": [
+        "In2.Cu"
+      ],
+      "rule_area": false
+    }
+  ],
+  "edge_control_point_span_mm": [
+    70.0,
+    70.0
+  ],
+  "netlist_compare_2plus": {
+    "sch": 46,
+    "pcb": 46,
+    "shared": 46,
+    "schematic_only": [],
+    "pcb_only": []
+  }
+}

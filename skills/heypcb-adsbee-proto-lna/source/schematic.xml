@@ -1,0 +1,572 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>D:\Codex\Projects\HeyPCB-Circuit-World\references\heypcb-adsbee-proto-lna\proto_lna_board.kicad_sch</source>
+    <date>2026-11-29T15:19:00</date>
+    <tool>Eeschema 10.0.7</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>proto_lna_board.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>0.1uF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Standard Cost">0.01</field>
+        <field name="Note"/>
+        <field name="OEM PN">CC0402KRX7R7BB104</field>
+        <field name="MPN">C60474</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Standard Cost" value="0.01"/>
+      <property name="Note" value=""/>
+      <property name="OEM PN" value="CC0402KRX7R7BB104"/>
+      <property name="MPN" value="C60474"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-lna/proto_lna_board.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>663d5108-a217-4a9d-93b3-a9d4f82aed92</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>12pF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">C326662</field>
+        <field name="OEM PN">CC0402FRNPO9BN120</field>
+        <field name="Standard Cost">0.01</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C326662"/>
+      <property name="OEM PN" value="CC0402FRNPO9BN120"/>
+      <property name="Standard Cost" value="0.01"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-lna/proto_lna_board.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c14d37b1-611c-4774-92fd-7b8c8bdbed3b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100pF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">C106200</field>
+        <field name="OEM PN">CC0402JRNPO9BN101</field>
+        <field name="Standard Cost">0.01</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C106200"/>
+      <property name="OEM PN" value="CC0402JRNPO9BN101"/>
+      <property name="Standard Cost" value="0.01"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-lna/proto_lna_board.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0a58346f-3868-4b6a-8c7f-c90fcf0c4e20</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100pF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">C106200</field>
+        <field name="OEM PN">CC0402JRNPO9BN101</field>
+        <field name="Standard Cost">0.01</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C106200"/>
+      <property name="OEM PN" value="CC0402JRNPO9BN101"/>
+      <property name="Standard Cost" value="0.01"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-lna/proto_lna_board.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1790fc06-f627-475d-b68e-94e5df69c804</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>12pF</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">C326662</field>
+        <field name="OEM PN">CC0402FRNPO9BN120</field>
+        <field name="Standard Cost">0.01</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="C326662"/>
+      <property name="OEM PN" value="CC0402FRNPO9BN120"/>
+      <property name="Standard Cost" value="0.01"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-lna/proto_lna_board.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c7fa5c5a-3367-404a-af2f-9ac7fd21e88b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>SMA Female Edge Mount</value>
+      <footprint>Custom_Connector_Coaxial:SMA_Amphenol_132289_EdgeMount</footprint>
+      <description>coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)</description>
+      <fields>
+        <field name="Footprint">Custom_Connector_Coaxial:SMA_Amphenol_132289_EdgeMount</field>
+        <field name="Datasheet"/>
+        <field name="Description">coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_Coaxial" description="coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-lna/proto_lna_board.kicad_sch"/>
+      <property name="ki_keywords" value="BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF"/>
+      <property name="ki_fp_filters" value="*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f773adde-ce45-4a60-b1f6-1f5a3fcb6fa9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>SMA Female Edge Mount</value>
+      <footprint>Custom_Connector_Coaxial:SMA_Amphenol_132289_EdgeMount</footprint>
+      <description>coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)</description>
+      <fields>
+        <field name="Footprint">Custom_Connector_Coaxial:SMA_Amphenol_132289_EdgeMount</field>
+        <field name="Datasheet"/>
+        <field name="Description">coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_Coaxial" description="coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-lna/proto_lna_board.kicad_sch"/>
+      <property name="ki_keywords" value="BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF"/>
+      <property name="ki_fp_filters" value="*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>124ac723-4990-47f8-8c7a-cadff0f10a43</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L1">
+      <value>27nH RF</value>
+      <footprint>Inductor_SMD:L_0402_1005Metric</footprint>
+      <description>Inductor</description>
+      <fields>
+        <field name="MPN">C408697</field>
+        <field name="Note">Wire wound RF part, can't hve self resonance below ~2GHz.</field>
+        <field name="OEM PN">SDWL1005C27NJSTFM01</field>
+        <field name="Standard Cost">0.03</field>
+        <field name="Footprint">Inductor_SMD:L_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <libsource lib="Device" part="L" description="Inductor"/>
+      <property name="MPN" value="C408697"/>
+      <property name="Note" value="Wire wound RF part, can't hve self resonance below ~2GHz."/>
+      <property name="OEM PN" value="SDWL1005C27NJSTFM01"/>
+      <property name="Standard Cost" value="0.03"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-lna/proto_lna_board.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>35795cd2-f4c6-4d14-b8e9-e1a40cb3d8ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L2">
+      <value>82nH RF</value>
+      <footprint>Inductor_SMD:L_0402_1005Metric</footprint>
+      <description>Inductor</description>
+      <fields>
+        <field name="Note">Wire wound RF part, can't hve self resonance below ~2GHz.</field>
+        <field name="OEM PN">SDWL1005C82NJSTF</field>
+        <field name="MPN">C54972</field>
+        <field name="Standard Cost">0.03</field>
+        <field name="Footprint">Inductor_SMD:L_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <libsource lib="Device" part="L" description="Inductor"/>
+      <property name="Note" value="Wire wound RF part, can't hve self resonance below ~2GHz."/>
+      <property name="OEM PN" value="SDWL1005C82NJSTF"/>
+      <property name="MPN" value="C54972"/>
+      <property name="Standard Cost" value="0.03"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-lna/proto_lna_board.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c745ba7b-7588-4153-9cfd-95ccd0d82afc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>6.8k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <description>Resistor, US symbol</description>
+      <fields>
+        <field name="MPN">C93940</field>
+        <field name="OEM PN">RC0402FR-076K8L</field>
+        <field name="Standard Cost">0.01</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor, US symbol</field>
+      </fields>
+      <libsource lib="Device" part="R_US" description="Resistor, US symbol"/>
+      <property name="MPN" value="C93940"/>
+      <property name="OEM PN" value="RC0402FR-076K8L"/>
+      <property name="Standard Cost" value="0.01"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-lna/proto_lna_board.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e20d9729-978b-42b1-a5ba-ffbbcc4f5eed</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>0R</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <description>Resistor, US symbol</description>
+      <fields>
+        <field name="MPN">C60485</field>
+        <field name="OEM PN">RC0402JR-070RL</field>
+        <field name="Standard Cost">0.01</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor, US symbol</field>
+      </fields>
+      <libsource lib="Device" part="R_US" description="Resistor, US symbol"/>
+      <property name="MPN" value="C60485"/>
+      <property name="OEM PN" value="RC0402JR-070RL"/>
+      <property name="Standard Cost" value="0.01"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-lna/proto_lna_board.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>150dd804-e186-4008-a11f-4ea36c6984fd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>BLB01</value>
+      <footprint>Package_DFN_QFN:DFN-8-1EP_2x2mm_P0.5mm_EP0.9x1.5mm</footprint>
+      <datasheet>${KICAD_LIBS_DIR}/datasheets/BLB01-V6.6.pdf</datasheet>
+      <description>Berex BLB01 500-1500MHz High Linearity LNA. Gain=22.5dB NF=0.43dB</description>
+      <fields>
+        <field name="Note">Only available at Digikey.</field>
+        <field name="OEM PN">BLB01</field>
+        <field name="Standard Cost">1.11</field>
+        <field name="MPN"/>
+        <field name="Footprint">Package_DFN_QFN:DFN-8-1EP_2x2mm_P0.5mm_EP0.9x1.5mm</field>
+        <field name="Datasheet">${KICAD_LIBS_DIR}/datasheets/BLB01-V6.6.pdf</field>
+        <field name="Description">Berex BLB01 500-1500MHz High Linearity LNA. Gain=22.5dB NF=0.43dB</field>
+      </fields>
+      <libsource lib="Custom_RF_Amplifier" part="BLB01" description="Berex BLB01 500-1500MHz High Linearity LNA. Gain=22.5dB NF=0.43dB"/>
+      <property name="Note" value="Only available at Digikey."/>
+      <property name="OEM PN" value="BLB01"/>
+      <property name="Standard Cost" value="1.11"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="references/heypcb-adsbee-proto-lna/proto_lna_board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c5a12d53-f552-4b9f-89d0-d63c47874bc1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="9"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Connector" part="Conn_Coaxial">
+      <description>coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)</description>
+      <footprints>
+        <fp>*BNC*</fp>
+        <fp>*SMA*</fp>
+        <fp>*SMB*</fp>
+        <fp>*SMC*</fp>
+        <fp>*Cinch*</fp>
+        <fp>*LEMO*</fp>
+        <fp>*UMRF*</fp>
+        <fp>*MCX*</fp>
+        <fp>*U.FL*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_Coaxial</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="In" type="passive"/>
+        <pin num="2" name="Ext" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Custom_RF_Amplifier" part="BLB01">
+      <description>Berex BLB01 500-1500MHz High Linearity LNA. Gain=22.5dB NF=0.43dB</description>
+      <docs>${KICAD_LIBS_DIR}/datasheets/BLB01-V6.6.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BLB01</field>
+        <field name="Footprint">Package_DFN_QFN:DFN-8-1EP_2x2mm_P0.5mm_EP0.9x1.5mm</field>
+        <field name="Datasheet">${KICAD_LIBS_DIR}/datasheets/BLB01-V6.6.pdf</field>
+        <field name="Description">Berex BLB01 500-1500MHz High Linearity LNA. Gain=22.5dB NF=0.43dB</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Vcc" type="power_in"/>
+        <pin num="2" name="" type="input"/>
+        <pin num="3" name="" type="no_connect"/>
+        <pin num="4" name="" type="no_connect"/>
+        <pin num="5" name="" type="no_connect"/>
+        <pin num="6" name="" type="no_connect"/>
+        <pin num="7" name="" type="output"/>
+        <pin num="8" name="" type="no_connect"/>
+        <pin num="9" name="G" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="L">
+      <description>Inductor</description>
+      <footprints>
+        <fp>Choke_*</fp>
+        <fp>*Coil*</fp>
+        <fp>Inductor_*</fp>
+        <fp>L_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R_US">
+      <description>Resistor, US symbol</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R_US</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor, US symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Connector">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3V3" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="2" name="/RF_IN" class="SE_50_CP,Default">
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="In_1" pintype="passive"/>
+    </net>
+    <net code="3" name="/RF_IN'" class="SE_50_CP,Default">
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="L1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="2" pintype="input"/>
+    </net>
+    <net code="4" name="/RF_OUT" class="SE_50_CP,Default">
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="In_1" pintype="passive"/>
+    </net>
+    <net code="5" name="/RF_OUT'" class="SE_50_CP,Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="L2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="7" pintype="output"/>
+    </net>
+    <net code="6" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="Ext_2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="Ext_2" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="G_9" pintype="power_in"/>
+    </net>
+    <net code="7" name="Net-(C3-Pad1)" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="L2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+    </net>
+    <net code="8" name="Net-(U1-Vcc)" class="Default">
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="L1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="Vcc_1" pintype="power_in"/>
+    </net>
+    <net code="9" name="unconnected-(U1-Pad3)" class="Default">
+      <node ref="U1" pin="3" pintype="no_connect"/>
+    </net>
+    <net code="10" name="unconnected-(U1-Pad4)" class="Default">
+      <node ref="U1" pin="4" pintype="no_connect"/>
+    </net>
+    <net code="11" name="unconnected-(U1-Pad5)" class="Default">
+      <node ref="U1" pin="5" pintype="no_connect"/>
+    </net>
+    <net code="12" name="unconnected-(U1-Pad6)" class="Default">
+      <node ref="U1" pin="6" pintype="no_connect"/>
+    </net>
+    <net code="13" name="unconnected-(U1-Pad8)" class="Default">
+      <node ref="U1" pin="8" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

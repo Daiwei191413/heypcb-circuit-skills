@@ -1,0 +1,2355 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-29T17:25:59",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.7",
+    "schematic_parity": [],
+    "source": "canary.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "不允许的项目 (keepout 域)",
+            "items": [
+                {
+                    "description": "封装 J3",
+                    "pos": {
+                        "x": 124.105,
+                        "y": 78.3
+                    },
+                    "uuid": "e6d32c3d-bdae-43f6-8602-243f7bee4d99"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.1701 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J3 的焊盘 A1B12 [GND]",
+                    "pos": {
+                        "x": 121.745,
+                        "y": 81.5
+                    },
+                    "uuid": "525b3e0a-60b2-4861-8316-47757e5c4299"
+                },
+                {
+                    "description": "J3 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 122.815,
+                        "y": 81.19
+                    },
+                    "uuid": "2106b503-7eb3-41fb-a68d-a97b195db410"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.2052 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J3 的焊盘 A4B9 [VBUS]",
+                    "pos": {
+                        "x": 121.745,
+                        "y": 80.7
+                    },
+                    "uuid": "fab6fb5d-9a6f-47cd-9798-be5469e82a8c"
+                },
+                {
+                    "description": "J3 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 122.815,
+                        "y": 81.19
+                    },
+                    "uuid": "2106b503-7eb3-41fb-a68d-a97b195db410"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.2052 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J3 的焊盘 B4A9 [VBUS]",
+                    "pos": {
+                        "x": 121.745,
+                        "y": 75.9
+                    },
+                    "uuid": "d01381c9-77b9-4d49-b249-a92b1deb6515"
+                },
+                {
+                    "description": "J3 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 122.815,
+                        "y": 75.41
+                    },
+                    "uuid": "b8b39a8e-5c67-45dc-a421-e85fdbee2d4c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.1701 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J3 的焊盘 B1A12 [GND]",
+                    "pos": {
+                        "x": 121.745,
+                        "y": 75.1
+                    },
+                    "uuid": "4ea78f76-e054-473d-a35a-f87847b9950c"
+                },
+                {
+                    "description": "J3 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 122.815,
+                        "y": 75.41
+                    },
+                    "uuid": "b8b39a8e-5c67-45dc-a421-e85fdbee2d4c"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                },
+                {
+                    "description": "封装 J4",
+                    "pos": {
+                        "x": 89.0,
+                        "y": 74.0
+                    },
+                    "uuid": "967dd938-86e9-4535-866b-ff4d6d534fd3"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 A1 [GND]",
+                    "pos": {
+                        "x": 85.75,
+                        "y": 73.3
+                    },
+                    "uuid": "1d9bb35a-efc4-4099-a2ac-76c2211c593b"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 A4 [VBUS]",
+                    "pos": {
+                        "x": 86.7,
+                        "y": 73.3
+                    },
+                    "uuid": "83c2df0e-f0c6-4c7d-a073-02f4d38eaae7"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 A5 [/USB/CC1]",
+                    "pos": {
+                        "x": 87.65,
+                        "y": 73.3
+                    },
+                    "uuid": "d62b6b73-9d81-4915-9228-b4620582c21a"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 A6 [/USB/USB_D+]",
+                    "pos": {
+                        "x": 88.55,
+                        "y": 73.3
+                    },
+                    "uuid": "ffbfb86a-181c-422a-95ed-bc05df5b2bda"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 A7 [/USB/USB_D-]",
+                    "pos": {
+                        "x": 89.45,
+                        "y": 73.3
+                    },
+                    "uuid": "cb0e32fe-6cf3-4148-8f72-3066d892f90d"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 A8 [unconnected-(J4-SBU1-PadA8)]",
+                    "pos": {
+                        "x": 90.35,
+                        "y": 73.3
+                    },
+                    "uuid": "3c940688-90ff-470e-8a7e-2619b6b9e383"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 A9 [VBUS]",
+                    "pos": {
+                        "x": 91.3,
+                        "y": 73.3
+                    },
+                    "uuid": "fc4c048f-f1a6-4e21-b22c-b06aeb8851d8"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 A12 [GND]",
+                    "pos": {
+                        "x": 92.25,
+                        "y": 73.3
+                    },
+                    "uuid": "85aa9e3b-dc8b-4ef3-a930-82947a10aee7"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 B1 [GND]",
+                    "pos": {
+                        "x": 92.25,
+                        "y": 74.7
+                    },
+                    "uuid": "99a55a54-3c0e-4128-a934-f2e53a59573d"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 B4 [VBUS]",
+                    "pos": {
+                        "x": 91.3,
+                        "y": 74.7
+                    },
+                    "uuid": "32afc1e5-f246-492d-ab04-583fa031fb98"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 B5 [/USB/CC2]",
+                    "pos": {
+                        "x": 90.35,
+                        "y": 74.7
+                    },
+                    "uuid": "bb379a32-0c57-47e7-94ed-8ca5e513f1e5"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 B6 [/USB/USB_D+]",
+                    "pos": {
+                        "x": 89.45,
+                        "y": 74.7
+                    },
+                    "uuid": "d2302ff7-27bf-44cf-a4ac-993246aa83b6"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 B7 [/USB/USB_D-]",
+                    "pos": {
+                        "x": 88.55,
+                        "y": 74.7
+                    },
+                    "uuid": "65f8166e-1732-4e67-8472-13f98872195b"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 B8 [unconnected-(J4-SBU2-PadB8)]",
+                    "pos": {
+                        "x": 87.65,
+                        "y": 74.7
+                    },
+                    "uuid": "222bc3f6-2681-42ae-9c17-010574396100"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 B9 [VBUS]",
+                    "pos": {
+                        "x": 86.7,
+                        "y": 74.7
+                    },
+                    "uuid": "cc91e7cb-abe0-4c74-9bc4-7a4f750d0223"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 B12 [GND]",
+                    "pos": {
+                        "x": 85.75,
+                        "y": 74.7
+                    },
+                    "uuid": "899433ad-16b7-4cf8-9c8c-fbc07de4437a"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 S1 [GND]",
+                    "pos": {
+                        "x": 87.0,
+                        "y": 72.07
+                    },
+                    "uuid": "256104c7-8e24-438e-addb-1456e66860a2"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 S1 [GND]",
+                    "pos": {
+                        "x": 87.0,
+                        "y": 75.93
+                    },
+                    "uuid": "0aa2622c-e7dc-4605-a723-62d777093176"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 S1 [GND]",
+                    "pos": {
+                        "x": 91.0,
+                        "y": 72.07
+                    },
+                    "uuid": "b2136346-b4b5-4c5e-833c-9979c7d08b42"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J4 的PTH 焊盘 S1 [GND]",
+                    "pos": {
+                        "x": 91.0,
+                        "y": 75.93
+                    },
+                    "uuid": "00f1b0e2-d318-4753-973f-e25d9607a28d"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J3 的PTH 焊盘 1 [GND]",
+                    "pos": {
+                        "x": 122.315,
+                        "y": 82.62
+                    },
+                    "uuid": "546328d2-37b8-40f7-84cf-35df02e445f1"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "items": [
+                {
+                    "description": "J3 的PTH 焊盘 2 [GND]",
+                    "pos": {
+                        "x": 122.315,
+                        "y": 73.98
+                    },
+                    "uuid": "8a1cb2a2-1158-40af-b573-3a0cec0f8e96"
+                },
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "error",
+            "type": "pth_inside_courtyard"
+        },
+        {
+            "description": "电路板边缘间距违规 (<电路板配置> 中的 \"板边\" 约束 间距 0.5000 mm; 实际 0.4750 mm)",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 弧线",
+                    "pos": {
+                        "x": 68.5,
+                        "y": 96.0
+                    },
+                    "uuid": "f61093ee-7d43-4c57-bff3-d393a4d76a75"
+                },
+                {
+                    "description": "走线 [GND] (B.Cu), 长度: 1.5178 mm",
+                    "pos": {
+                        "x": 67.741117,
+                        "y": 97.125
+                    },
+                    "uuid": "40528f12-ce43-48ac-9a3a-e44e1e59ddce"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "电路板边缘间距违规 (<电路板配置> 中的 \"板边\" 约束 间距 0.5000 mm; 实际 0.4750 mm)",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 弧线",
+                    "pos": {
+                        "x": 68.5,
+                        "y": 96.0
+                    },
+                    "uuid": "f61093ee-7d43-4c57-bff3-d393a4d76a75"
+                },
+                {
+                    "description": "走线 [+3.3V] (F.Cu), 长度: 2.1339 mm",
+                    "pos": {
+                        "x": 67.741117,
+                        "y": 97.125
+                    },
+                    "uuid": "7f3716fb-6bfc-45d2-9b07-b73c3181d799"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "电路板边缘间距违规 (<电路板配置> 中的 \"板边\" 约束 间距 0.5000 mm; 实际 0.4005 mm)",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 线段",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 94.0
+                    },
+                    "uuid": "19013b7c-1f15-4d6e-bc3e-1cc924855496"
+                },
+                {
+                    "description": "填充区[<no net>]在 F.Cu, B.Cu 和 2 个更多上, 优先级 2",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 98.0
+                    },
+                    "uuid": "51866e11-103e-4bd4-8f48-b1ca5cf75bda"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "电路板边缘间距违规 (<电路板配置> 中的 \"板边\" 约束 间距 0.5000 mm; 实际 0.4005 mm)",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 线段",
+                    "pos": {
+                        "x": 63.0,
+                        "y": 93.5
+                    },
+                    "uuid": "235da74c-b069-4f31-b7ad-b69c4f3b16a5"
+                },
+                {
+                    "description": "填充区[<no net>]在 F.Cu, B.Cu 和 2 个更多上, 优先级 2",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 98.0
+                    },
+                    "uuid": "51866e11-103e-4bd4-8f48-b1ca5cf75bda"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "电路板边缘间距违规 (<电路板配置> 中的 \"板边\" 约束 间距 0.5000 mm; 实际 0.4024 mm)",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 弧线",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 96.0
+                    },
+                    "uuid": "015ca374-fbc5-444e-99a8-4355b92da105"
+                },
+                {
+                    "description": "填充区[<no net>]在 F.Cu, B.Cu 和 2 个更多上, 优先级 2",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 98.0
+                    },
+                    "uuid": "e6d9a3b3-96ae-4f87-8eba-6cb9e38aaea2"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "电路板边缘间距违规 (<电路板配置> 中的 \"板边\" 约束 间距 0.5000 mm; 实际 0.4005 mm)",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 线段",
+                    "pos": {
+                        "x": 117.5,
+                        "y": 85.0
+                    },
+                    "uuid": "82755f2e-4b40-4195-aeac-31c55d08ce68"
+                },
+                {
+                    "description": "填充区[<no net>]在 F.Cu, B.Cu 和 2 个更多上, 优先级 2",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 98.0
+                    },
+                    "uuid": "e6d9a3b3-96ae-4f87-8eba-6cb9e38aaea2"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "电路板边缘间距违规 (<电路板配置> 中的 \"板边\" 约束 间距 0.5000 mm; 实际 0.4016 mm)",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 弧线",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 96.0
+                    },
+                    "uuid": "015ca374-fbc5-444e-99a8-4355b92da105"
+                },
+                {
+                    "description": "填充区[<no net>]在 F.Cu, B.Cu 和 2 个更多上, 优先级 2",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 98.0
+                    },
+                    "uuid": "e6d9a3b3-96ae-4f87-8eba-6cb9e38aaea2"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "电路板边缘间距违规 (<电路板配置> 中的 \"板边\" 约束 间距 0.5000 mm; 实际 0.4005 mm)",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 线段",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 96.0
+                    },
+                    "uuid": "697149fb-e6f2-4ceb-89a5-ac142c3e64a9"
+                },
+                {
+                    "description": "填充区 'Copper Pour' [GND]在 F.Cu 和 B.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 50.0
+                    },
+                    "uuid": "b2153acb-e646-458f-947e-0d497a2a8a3d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "电路板边缘间距违规 (<电路板配置> 中的 \"板边\" 约束 间距 0.5000 mm; 实际 0.4029 mm)",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 弧线",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 96.0
+                    },
+                    "uuid": "015ca374-fbc5-444e-99a8-4355b92da105"
+                },
+                {
+                    "description": "填充区 'Copper Pour' [GND]在 F.Cu 和 B.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 50.0
+                    },
+                    "uuid": "b2153acb-e646-458f-947e-0d497a2a8a3d"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "电路板边缘间距违规 (<电路板配置> 中的 \"板边\" 约束 间距 0.5000 mm; 实际 0.4005 mm)",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 线段",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 96.0
+                    },
+                    "uuid": "697149fb-e6f2-4ceb-89a5-ac142c3e64a9"
+                },
+                {
+                    "description": "填充区 'GND' [GND]在 In1.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 98.0
+                    },
+                    "uuid": "ede587f5-2ef5-42b2-a41a-8d508d13c030"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "电路板边缘间距违规 (<电路板配置> 中的 \"板边\" 约束 间距 0.5000 mm; 实际 0.4005 mm)",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 线段",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 96.0
+                    },
+                    "uuid": "697149fb-e6f2-4ceb-89a5-ac142c3e64a9"
+                },
+                {
+                    "description": "填充区[+3.3V]在 In2.Cu 上, 优先级 1",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 50.0
+                    },
+                    "uuid": "68a02d71-21f4-4a46-8eb8-9f1315a2b7c4"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "缓释热焊盘 (花焊盘) 与填充区的连接不完整 (层 F.Cu; 填充区 最小引线数量 2; 实际 1)",
+            "items": [
+                {
+                    "description": "填充区 'Copper Pour' [GND]在 F.Cu 和 B.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 50.0
+                    },
+                    "uuid": "b2153acb-e646-458f-947e-0d497a2a8a3d"
+                },
+                {
+                    "description": "F.Cu 上 D6 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 68.0
+                    },
+                    "uuid": "1bf78971-ad25-4f67-aed0-f6940440c417"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "缓释热焊盘 (花焊盘) 与填充区的连接不完整 (层 F.Cu; 填充区 最小引线数量 2; 实际 1)",
+            "items": [
+                {
+                    "description": "填充区 'Copper Pour' [GND]在 F.Cu 和 B.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 50.0
+                    },
+                    "uuid": "b2153acb-e646-458f-947e-0d497a2a8a3d"
+                },
+                {
+                    "description": "J4 的PTH 焊盘 B12 [GND]",
+                    "pos": {
+                        "x": 85.75,
+                        "y": 74.7
+                    },
+                    "uuid": "899433ad-16b7-4cf8-9c8c-fbc07de4437a"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "缓释热焊盘 (花焊盘) 与填充区的连接不完整 (层 F.Cu; 填充区 最小引线数量 2; 实际 1)",
+            "items": [
+                {
+                    "description": "填充区 'Copper Pour' [GND]在 F.Cu 和 B.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 50.0
+                    },
+                    "uuid": "b2153acb-e646-458f-947e-0d497a2a8a3d"
+                },
+                {
+                    "description": "J4 的PTH 焊盘 S1 [GND]",
+                    "pos": {
+                        "x": 87.0,
+                        "y": 72.07
+                    },
+                    "uuid": "256104c7-8e24-438e-addb-1456e66860a2"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "缓释热焊盘 (花焊盘) 与填充区的连接不完整 (层 F.Cu; 填充区 最小引线数量 2; 实际 1)",
+            "items": [
+                {
+                    "description": "填充区 'Copper Pour' [GND]在 F.Cu 和 B.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 50.0
+                    },
+                    "uuid": "b2153acb-e646-458f-947e-0d497a2a8a3d"
+                },
+                {
+                    "description": "J4 的PTH 焊盘 S1 [GND]",
+                    "pos": {
+                        "x": 91.0,
+                        "y": 72.07
+                    },
+                    "uuid": "b2136346-b4b5-4c5e-833c-9979c7d08b42"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "缓释热焊盘 (花焊盘) 与填充区的连接不完整 (层 F.Cu; 填充区 最小引线数量 2; 实际 1)",
+            "items": [
+                {
+                    "description": "填充区 'Copper Pour' [GND]在 F.Cu 和 B.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 50.0
+                    },
+                    "uuid": "b2153acb-e646-458f-947e-0d497a2a8a3d"
+                },
+                {
+                    "description": "J4 的PTH 焊盘 S1 [GND]",
+                    "pos": {
+                        "x": 91.0,
+                        "y": 75.93
+                    },
+                    "uuid": "00f1b0e2-d318-4753-973f-e25d9607a28d"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "缓释热焊盘 (花焊盘) 与填充区的连接不完整 (层 F.Cu; 填充区 最小引线数量 2; 实际 1)",
+            "items": [
+                {
+                    "description": "填充区 'Copper Pour' [GND]在 F.Cu 和 B.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 50.0
+                    },
+                    "uuid": "b2153acb-e646-458f-947e-0d497a2a8a3d"
+                },
+                {
+                    "description": "F.Cu 上 C8 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 67.23,
+                        "y": 66.25
+                    },
+                    "uuid": "30d11a3d-a11e-4d99-a9e6-45a8176e6b03"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "缓释热焊盘 (花焊盘) 与填充区的连接不完整 (层 F.Cu; 填充区 最小引线数量 2; 实际 1)",
+            "items": [
+                {
+                    "description": "填充区 'Copper Pour' [GND]在 F.Cu 和 B.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 50.0
+                    },
+                    "uuid": "b2153acb-e646-458f-947e-0d497a2a8a3d"
+                },
+                {
+                    "description": "F.Cu 上 C4 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 106.5,
+                        "y": 51.77
+                    },
+                    "uuid": "8cf9aeab-e995-4601-90c5-4430189d755c"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "缓释热焊盘 (花焊盘) 与填充区的连接不完整 (层 F.Cu; 填充区 最小引线数量 2; 实际 1)",
+            "items": [
+                {
+                    "description": "填充区 'Copper Pour' [GND]在 F.Cu 和 B.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 50.0
+                    },
+                    "uuid": "b2153acb-e646-458f-947e-0d497a2a8a3d"
+                },
+                {
+                    "description": "F.Cu 上 C9 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 67.23,
+                        "y": 67.25
+                    },
+                    "uuid": "24ef3103-1e3f-42f3-a81a-fc1993d122e8"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "缓释热焊盘 (花焊盘) 与填充区的连接不完整 (层 F.Cu; 填充区 最小引线数量 2; 实际 1)",
+            "items": [
+                {
+                    "description": "填充区 'Copper Pour' [GND]在 F.Cu 和 B.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 50.0
+                    },
+                    "uuid": "b2153acb-e646-458f-947e-0d497a2a8a3d"
+                },
+                {
+                    "description": "F.Cu 上 R8 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 78.51
+                    },
+                    "uuid": "465f03d6-c9ee-47a7-afd0-2fb2acf17175"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "缓释热焊盘 (花焊盘) 与填充区的连接不完整 (层 F.Cu; 填充区 最小引线数量 2; 实际 1)",
+            "items": [
+                {
+                    "description": "填充区 'Copper Pour' [GND]在 F.Cu 和 B.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 50.0
+                    },
+                    "uuid": "b2153acb-e646-458f-947e-0d497a2a8a3d"
+                },
+                {
+                    "description": "F.Cu 上 U3 的焊盘 7 [GND]",
+                    "pos": {
+                        "x": 89.0,
+                        "y": 94.75
+                    },
+                    "uuid": "6c9231c8-fe4c-4671-9792-d5f6ffb561f3"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "缓释热焊盘 (花焊盘) 与填充区的连接不完整 (层 B.Cu; 填充区 最小引线数量 2; 实际 1)",
+            "items": [
+                {
+                    "description": "填充区 'Copper Pour' [GND]在 F.Cu 和 B.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 50.0
+                    },
+                    "uuid": "b2153acb-e646-458f-947e-0d497a2a8a3d"
+                },
+                {
+                    "description": "J4 的PTH 焊盘 A1 [GND]",
+                    "pos": {
+                        "x": 85.75,
+                        "y": 73.3
+                    },
+                    "uuid": "1d9bb35a-efc4-4099-a2ac-76c2211c593b"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "填充区[<no net>]在 F.Cu, B.Cu 和 2 个更多上, 优先级 2",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 98.0
+                    },
+                    "uuid": "51866e11-103e-4bd4-8f48-b1ca5cf75bda"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "填充区[<no net>]在 F.Cu, B.Cu 和 2 个更多上, 优先级 2",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 98.0
+                    },
+                    "uuid": "51866e11-103e-4bd4-8f48-b1ca5cf75bda"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "填充区[<no net>]在 F.Cu, B.Cu 和 2 个更多上, 优先级 2",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 98.0
+                    },
+                    "uuid": "51866e11-103e-4bd4-8f48-b1ca5cf75bda"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "填充区[<no net>]在 F.Cu, B.Cu 和 2 个更多上, 优先级 2",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 98.0
+                    },
+                    "uuid": "51866e11-103e-4bd4-8f48-b1ca5cf75bda"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "填充区[<no net>]在 F.Cu, B.Cu 和 2 个更多上, 优先级 2",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 98.0
+                    },
+                    "uuid": "e6d9a3b3-96ae-4f87-8eba-6cb9e38aaea2"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "填充区[<no net>]在 F.Cu, B.Cu 和 2 个更多上, 优先级 2",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 98.0
+                    },
+                    "uuid": "e6d9a3b3-96ae-4f87-8eba-6cb9e38aaea2"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "填充区[<no net>]在 F.Cu, B.Cu 和 2 个更多上, 优先级 2",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 98.0
+                    },
+                    "uuid": "e6d9a3b3-96ae-4f87-8eba-6cb9e38aaea2"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "填充区[<no net>]在 F.Cu, B.Cu 和 2 个更多上, 优先级 2",
+                    "pos": {
+                        "x": 101.5,
+                        "y": 98.0
+                    },
+                    "uuid": "e6d9a3b3-96ae-4f87-8eba-6cb9e38aaea2"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 线段",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 50.0
+                    },
+                    "uuid": "dd7759cc-34bb-4830-abb3-68ebc29a993e"
+                },
+                {
+                    "description": "J3 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 127.595,
+                        "y": 82.75
+                    },
+                    "uuid": "e7c38a5a-92c0-4b91-8faf-c06976acbeac"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 线段",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 50.0
+                    },
+                    "uuid": "dd7759cc-34bb-4830-abb3-68ebc29a993e"
+                },
+                {
+                    "description": "J3 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 129.105,
+                        "y": 73.85
+                    },
+                    "uuid": "d147afaa-d86e-4c66-86c5-b6a47bcd4607"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 线段",
+                    "pos": {
+                        "x": 117.5,
+                        "y": 85.0
+                    },
+                    "uuid": "82755f2e-4b40-4195-aeac-31c55d08ce68"
+                },
+                {
+                    "description": "EINK1 的 矩形, 位于 B.Silkscreen",
+                    "pos": {
+                        "x": 60.356,
+                        "y": 54.904
+                    },
+                    "uuid": "f9e63dca-c03a-4098-b19c-364d08ab1c6f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C10",
+                    "pos": {
+                        "x": 68.44375,
+                        "y": 72.35
+                    },
+                    "uuid": "002d91ff-1af3-4f6b-8a9c-5ef5542fb9cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0402_1005Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R10",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 64.0
+                    },
+                    "uuid": "009a107f-1056-4668-87ad-ac5c4cdcad43"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "当前配置中不包含封装库 'Babldev'",
+            "items": [
+                {
+                    "description": "封装 G***",
+                    "pos": {
+                        "x": 58.5,
+                        "y": 52.5
+                    },
+                    "uuid": "061cca00-64d8-4634-aba4-94653b0aefcd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C7",
+                    "pos": {
+                        "x": 115.5,
+                        "y": 74.0
+                    },
+                    "uuid": "0876840a-3ac3-41f5-ae4f-6e557e5fdca7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'L_Sunlord_SWPA3010S' 与库 'Inductor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 L1",
+                    "pos": {
+                        "x": 68.75,
+                        "y": 69.75
+                    },
+                    "uuid": "0d6d5c0d-14d9-4407-a49d-8d96985d4d38"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C5",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 52.25
+                    },
+                    "uuid": "1b1ef629-7fbd-4e38-b7ea-a0b643d895ab"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'LED_0603_1608Metric' 与库 'LED_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 D1",
+                    "pos": {
+                        "x": 100.5,
+                        "y": 69.5
+                    },
+                    "uuid": "1f2c1f9b-d9f7-467e-8614-e535e1064620"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0402_1005Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R6",
+                    "pos": {
+                        "x": 68.44375,
+                        "y": 77.35
+                    },
+                    "uuid": "23d33f8e-b3eb-4f29-9234-1919870192f8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C25",
+                    "pos": {
+                        "x": 76.5,
+                        "y": 68.5
+                    },
+                    "uuid": "24ce7d0d-8b2b-41f9-a7bf-21f17e1f1654"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0402_1005Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R4",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 65.5
+                    },
+                    "uuid": "25d94bf6-baa8-46e8-bde5-699fd496225b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C1",
+                    "pos": {
+                        "x": 96.5,
+                        "y": 64.3875
+                    },
+                    "uuid": "33c84bc5-de2f-476f-9c25-1f62d72765e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C18",
+                    "pos": {
+                        "x": 115.5,
+                        "y": 89.0
+                    },
+                    "uuid": "382f6ddd-7df7-408e-9ce0-9e08f2f2199e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0402_1005Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R3",
+                    "pos": {
+                        "x": 93.0375,
+                        "y": 56.5
+                    },
+                    "uuid": "43630b91-2b30-4431-a0c5-657c72c8550f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'Sensirion_SCD4x-1EP_10.1x10.1mm_P1.25mm_EP4.8x4.8mm' 与库 'Sensor' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 U4",
+                    "pos": {
+                        "x": 109.0,
+                        "y": 90.85
+                    },
+                    "uuid": "45aaef6f-e6da-4cac-a0d4-48a7c173e893"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0402_1005Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R5",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 71.5
+                    },
+                    "uuid": "4ab75458-d06d-4506-ab8c-ba9117ab84ab"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C17",
+                    "pos": {
+                        "x": 66.75,
+                        "y": 65.25
+                    },
+                    "uuid": "4debf1ac-fb48-4c54-a4a1-040eed774fea"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C20",
+                    "pos": {
+                        "x": 86.75,
+                        "y": 94.0
+                    },
+                    "uuid": "5031af72-f496-4db4-af3a-9086ad1bd6fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C14",
+                    "pos": {
+                        "x": 66.75,
+                        "y": 62.25
+                    },
+                    "uuid": "5248e5b6-8bdc-4134-a596-9cfb7792d1b3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C15",
+                    "pos": {
+                        "x": 66.75,
+                        "y": 63.25
+                    },
+                    "uuid": "568bb13d-00e1-4a50-a771-371d24d7dbea"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C2",
+                    "pos": {
+                        "x": 105.52,
+                        "y": 55.5
+                    },
+                    "uuid": "593d9554-f87e-4bff-b3cd-637a87b9b32e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'SOT-23' 与库 'Package_TO_SOT_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 Q1",
+                    "pos": {
+                        "x": 68.44375,
+                        "y": 74.85
+                    },
+                    "uuid": "5c113cf0-a2b3-4570-9ae5-dae0b4114b1a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C16",
+                    "pos": {
+                        "x": 66.75,
+                        "y": 64.25
+                    },
+                    "uuid": "6023dc15-f569-4a72-9440-b7cda30f0cb7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0402_1005Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R1",
+                    "pos": {
+                        "x": 105.5,
+                        "y": 54.5
+                    },
+                    "uuid": "63ab6ff0-981f-4f02-9b86-a922e02c1fe6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C13",
+                    "pos": {
+                        "x": 66.75,
+                        "y": 61.25
+                    },
+                    "uuid": "698dbf80-1b16-42bc-baf1-c96022f3f20a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "当前配置中不包含封装库 'PCM_Espressif'",
+            "items": [
+                {
+                    "description": "封装 U2",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 59.75
+                    },
+                    "uuid": "6d77ea1c-245c-415c-a3da-31f9ec016878"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C21",
+                    "pos": {
+                        "x": 91.25,
+                        "y": 95.0
+                    },
+                    "uuid": "7454776f-d182-48fc-977b-03a9fca4d488"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'LED_0603_1608Metric' 与库 'LED_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 D2",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 56.5
+                    },
+                    "uuid": "874975e1-a9f8-4bc5-bbd4-905790b0b783"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "当前配置中不包含封装库 'Babldev'",
+            "items": [
+                {
+                    "description": "封装 J1",
+                    "pos": {
+                        "x": 63.5,
+                        "y": 67.3
+                    },
+                    "uuid": "9590187d-790b-4a3a-9c6d-fa0c44d4e16f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "当前配置中不包含封装库 'EasyEDA2Kicad'",
+            "items": [
+                {
+                    "description": "封装 J4",
+                    "pos": {
+                        "x": 89.0,
+                        "y": 74.0
+                    },
+                    "uuid": "967dd938-86e9-4535-866b-ff4d6d534fd3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "封装 'R_0402_1005Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R11",
+                    "pos": {
+                        "x": 90.0,
+                        "y": 64.0
+                    },
+                    "uuid": "9750fb75-8844-4813-8874-8d74bcb31d11"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R7",
+                    "pos": {
+                        "x": 89.5,
+                        "y": 92.25
+                    },
+                    "uuid": "9ab69600-1fc0-496a-83c0-7a05992a93a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C19",
+                    "pos": {
+                        "x": 66.75,
+                        "y": 95.25
+                    },
+                    "uuid": "a228e519-959b-4512-b21b-445b8feb1acf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C8",
+                    "pos": {
+                        "x": 66.75,
+                        "y": 66.25
+                    },
+                    "uuid": "a8471af5-ae93-4d50-bf14-dc45b9b74159"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C22",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 68.0
+                    },
+                    "uuid": "b11e4233-e0f5-4672-b921-0e1c44015ec7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C4",
+                    "pos": {
+                        "x": 106.5,
+                        "y": 52.25
+                    },
+                    "uuid": "b9dc19ff-1208-4533-bd81-c6791addedf6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C12",
+                    "pos": {
+                        "x": 66.75,
+                        "y": 60.25
+                    },
+                    "uuid": "bb20773e-b016-46c3-9fd0-5c1a691c7a2c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C3",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 60.1375
+                    },
+                    "uuid": "bd0b531e-23e5-4562-ab8e-184449788801"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0402_1005Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R12",
+                    "pos": {
+                        "x": 123.75,
+                        "y": 71.5
+                    },
+                    "uuid": "c468f508-9a5e-4ea4-9975-ab5dcfc46332"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C26",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 62.0
+                    },
+                    "uuid": "c6f5866c-a51b-43f3-9ba9-0026854a5b97"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C9",
+                    "pos": {
+                        "x": 66.75,
+                        "y": 67.25
+                    },
+                    "uuid": "c944e0f0-8e51-44c6-b787-01d3c462910b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm' 与库 'Package_SON' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 U1",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 62.3875
+                    },
+                    "uuid": "ce757355-dbd9-4259-b140-d93b4006bceb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C24",
+                    "pos": {
+                        "x": 75.5,
+                        "y": 68.5
+                    },
+                    "uuid": "d2a472da-fd19-4a87-9087-32b1ecda12fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0402_1005Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R2",
+                    "pos": {
+                        "x": 100.5,
+                        "y": 71.5
+                    },
+                    "uuid": "e6bbed24-8544-458f-a6e9-983a70656f96"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "当前配置中不包含封装库 'EasyEDA2Kicad'",
+            "items": [
+                {
+                    "description": "封装 J3",
+                    "pos": {
+                        "x": 124.105,
+                        "y": 78.3
+                    },
+                    "uuid": "e6d32c3d-bdae-43f6-8602-243f7bee4d99"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C11",
+                    "pos": {
+                        "x": 66.25,
+                        "y": 70.5
+                    },
+                    "uuid": "e75f5b5f-c037-4b9e-9ce5-6d3b47766719"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C27",
+                    "pos": {
+                        "x": 90.0,
+                        "y": 62.0
+                    },
+                    "uuid": "e7bd27cc-1219-41e8-a74d-bfc7009b1db6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0402_1005Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R9",
+                    "pos": {
+                        "x": 90.5,
+                        "y": 78.0
+                    },
+                    "uuid": "f3f44e3b-3417-438b-8836-83601a892c5e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0402_1005Metric' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R8",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 78.0
+                    },
+                    "uuid": "f5efa20c-d17d-400a-8b47-c3261cad1e1e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "当前配置中不包含封装库 'EasyEDA2Kicad'",
+            "items": [
+                {
+                    "description": "封装 J2",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 68.4
+                    },
+                    "uuid": "f9f172ce-b955-4473-af28-0f331b5edf09"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "当前配置中不包含封装库 'Babldev'",
+            "items": [
+                {
+                    "description": "封装 U3",
+                    "pos": {
+                        "x": 89.0,
+                        "y": 94.75
+                    },
+                    "uuid": "fa01aa8e-2740-4a3b-9a33-698f5364194d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "封装 'C_0402_1005Metric' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C23",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 66.5
+                    },
+                    "uuid": "fb2cc313-747e-4e2d-bedf-7bcda77edc6a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "当前配置中不包含封装库 'Babldev'",
+            "items": [
+                {
+                    "description": "封装 EINK1",
+                    "pos": {
+                        "x": 86.25,
+                        "y": 74.0
+                    },
+                    "uuid": "803dd2b1-391c-4713-ad5d-40081f1fb2ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "J1 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 65.4,
+                        "y": 60.3
+                    },
+                    "uuid": "0ba1d541-4ae3-46ea-8e27-619ae653dfe0"
+                },
+                {
+                    "description": "EINK1 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 57.75,
+                        "y": 61.0
+                    },
+                    "uuid": "1a8d9ba7-a175-4f71-81b3-975d73124387"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "EINK1 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 57.75,
+                        "y": 61.0
+                    },
+                    "uuid": "1a8d9ba7-a175-4f71-81b3-975d73124387"
+                },
+                {
+                    "description": "J1 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 61.6,
+                        "y": 61.1
+                    },
+                    "uuid": "aaf59ea3-07ec-4505-97b1-34be0a9869ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "J1 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 65.4,
+                        "y": 60.3
+                    },
+                    "uuid": "0ba1d541-4ae3-46ea-8e27-619ae653dfe0"
+                },
+                {
+                    "description": "EINK1 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 57.75,
+                        "y": 73.5
+                    },
+                    "uuid": "4da025cb-6158-4b0b-b347-74e459ba76d9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C11 的参考字段",
+                    "pos": {
+                        "x": 66.25,
+                        "y": 73.0
+                    },
+                    "uuid": "2c7297a1-70c6-4840-a225-e6351d8a9037"
+                },
+                {
+                    "description": "EINK1 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 57.75,
+                        "y": 73.5
+                    },
+                    "uuid": "4da025cb-6158-4b0b-b347-74e459ba76d9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "EINK1 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 57.75,
+                        "y": 73.5
+                    },
+                    "uuid": "4da025cb-6158-4b0b-b347-74e459ba76d9"
+                },
+                {
+                    "description": "J1 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 61.6,
+                        "y": 61.1
+                    },
+                    "uuid": "aaf59ea3-07ec-4505-97b1-34be0a9869ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "C11 的参考字段",
+                    "pos": {
+                        "x": 66.25,
+                        "y": 73.0
+                    },
+                    "uuid": "2c7297a1-70c6-4840-a225-e6351d8a9037"
+                },
+                {
+                    "description": "J1 的 圆形, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 65.9,
+                        "y": 73.0
+                    },
+                    "uuid": "3ef12c70-c4bf-4101-a9f3-622852c622fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C11 的参考字段",
+                    "pos": {
+                        "x": 66.25,
+                        "y": 73.0
+                    },
+                    "uuid": "2c7297a1-70c6-4840-a225-e6351d8a9037"
+                },
+                {
+                    "description": "F.Cu 上 Q1 的焊盘 1 [/Display Port/D_GDR]",
+                    "pos": {
+                        "x": 67.50625,
+                        "y": 73.9
+                    },
+                    "uuid": "2efa585a-a2cb-4fef-ad07-81589860232c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "EINK1 的 线段, 位于 B.Silkscreen",
+                    "pos": {
+                        "x": 121.46,
+                        "y": 51.1
+                    },
+                    "uuid": "75ba0a44-1d01-4c4a-b2c8-c08dbd9cd08a"
+                },
+                {
+                    "description": "J3 的PTH 焊盘 2 [GND]",
+                    "pos": {
+                        "x": 122.315,
+                        "y": 73.98
+                    },
+                    "uuid": "8a1cb2a2-1158-40af-b573-3a0cec0f8e96"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "EINK1 的 线段, 位于 B.Silkscreen",
+                    "pos": {
+                        "x": 121.46,
+                        "y": 51.1
+                    },
+                    "uuid": "75ba0a44-1d01-4c4a-b2c8-c08dbd9cd08a"
+                },
+                {
+                    "description": "J3 的PTH 焊盘 1 [GND]",
+                    "pos": {
+                        "x": 122.315,
+                        "y": 82.62
+                    },
+                    "uuid": "546328d2-37b8-40f7-84cf-35df02e445f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

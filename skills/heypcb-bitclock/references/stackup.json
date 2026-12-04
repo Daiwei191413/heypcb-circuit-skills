@@ -1,0 +1,459 @@
+{
+  "stackup": [
+    {
+      "name": "F.SilkS",
+      "type": "Top Silk Screen",
+      "thickness_mm": "",
+      "material": ""
+    },
+    {
+      "name": "F.Paste",
+      "type": "Top Solder Paste",
+      "thickness_mm": "",
+      "material": ""
+    },
+    {
+      "name": "F.Mask",
+      "type": "Top Solder Mask",
+      "thickness_mm": "0.03",
+      "material": ""
+    },
+    {
+      "name": "F.Cu",
+      "type": "copper",
+      "thickness_mm": "0.035",
+      "material": ""
+    },
+    {
+      "name": "dielectric 1",
+      "type": "prepreg",
+      "thickness_mm": "0.2104",
+      "material": "JLCPCB-7628"
+    },
+    {
+      "name": "In1.Cu",
+      "type": "copper",
+      "thickness_mm": "0.0152",
+      "material": ""
+    },
+    {
+      "name": "dielectric 2",
+      "type": "core",
+      "thickness_mm": "1.065",
+      "material": "JLCPCB-Core"
+    },
+    {
+      "name": "In2.Cu",
+      "type": "copper",
+      "thickness_mm": "0.0152",
+      "material": ""
+    },
+    {
+      "name": "dielectric 3",
+      "type": "prepreg",
+      "thickness_mm": "0.2104",
+      "material": "JLCPCB-7628"
+    },
+    {
+      "name": "B.Cu",
+      "type": "copper",
+      "thickness_mm": "0.035",
+      "material": ""
+    },
+    {
+      "name": "B.Mask",
+      "type": "Bottom Solder Mask",
+      "thickness_mm": "0.03",
+      "material": ""
+    },
+    {
+      "name": "B.Paste",
+      "type": "Bottom Solder Paste",
+      "thickness_mm": "",
+      "material": ""
+    },
+    {
+      "name": "B.SilkS",
+      "type": "Bottom Silk Screen",
+      "thickness_mm": "",
+      "material": ""
+    }
+  ],
+  "keepouts": [
+    {
+      "owner": "board",
+      "layers": [
+        "F.Cu"
+      ],
+      "rules": [
+        [
+          "tracks",
+          "allowed"
+        ],
+        [
+          "vias",
+          "allowed"
+        ],
+        [
+          "pads",
+          "allowed"
+        ],
+        [
+          "copperpour",
+          "allowed"
+        ],
+        [
+          "footprints",
+          "not_allowed"
+        ]
+      ],
+      "polygon": [
+        [
+          "pts",
+          [
+            "xy",
+            "50",
+            "63"
+          ],
+          [
+            "xy",
+            "55",
+            "58"
+          ],
+          [
+            "xy",
+            "55",
+            "55"
+          ],
+          [
+            "xy",
+            "103",
+            "55"
+          ],
+          [
+            "xy",
+            "103",
+            "50"
+          ],
+          [
+            "xy",
+            "50",
+            "50"
+          ]
+        ]
+      ]
+    },
+    {
+      "owner": "board",
+      "layers": [
+        "F.Cu"
+      ],
+      "rules": [
+        [
+          "tracks",
+          "allowed"
+        ],
+        [
+          "vias",
+          "allowed"
+        ],
+        [
+          "pads",
+          "allowed"
+        ],
+        [
+          "copperpour",
+          "allowed"
+        ],
+        [
+          "footprints",
+          "not_allowed"
+        ]
+      ],
+      "polygon": [
+        [
+          "pts",
+          [
+            "xy",
+            "128",
+            "98"
+          ],
+          [
+            "xy",
+            "116",
+            "98"
+          ],
+          [
+            "xy",
+            "116",
+            "93"
+          ],
+          [
+            "xy",
+            "123",
+            "93"
+          ],
+          [
+            "xy",
+            "123",
+            "73"
+          ],
+          [
+            "xy",
+            "128",
+            "73"
+          ]
+        ]
+      ]
+    },
+    {
+      "owner": "board",
+      "layers": [
+        "F.Cu"
+      ],
+      "rules": [
+        [
+          "tracks",
+          "allowed"
+        ],
+        [
+          "vias",
+          "allowed"
+        ],
+        [
+          "pads",
+          "allowed"
+        ],
+        [
+          "copperpour",
+          "allowed"
+        ],
+        [
+          "footprints",
+          "not_allowed"
+        ]
+      ],
+      "polygon": [
+        [
+          "pts",
+          [
+            "xy",
+            "50",
+            "83"
+          ],
+          [
+            "xy",
+            "50",
+            "98"
+          ],
+          [
+            "xy",
+            "62",
+            "98"
+          ],
+          [
+            "xy",
+            "62",
+            "93"
+          ],
+          [
+            "xy",
+            "55",
+            "93"
+          ],
+          [
+            "xy",
+            "55",
+            "83"
+          ]
+        ]
+      ]
+    },
+    {
+      "owner": "PCM_Espressif:ESP32-S3-WROOM-1",
+      "layers": [
+        "*.Cu"
+      ],
+      "rules": [
+        [
+          "tracks",
+          "not_allowed"
+        ],
+        [
+          "vias",
+          "not_allowed"
+        ],
+        [
+          "pads",
+          "not_allowed"
+        ],
+        [
+          "copperpour",
+          "not_allowed"
+        ],
+        [
+          "footprints",
+          "not_allowed"
+        ]
+      ],
+      "polygon": [
+        [
+          "pts",
+          [
+            "xy",
+            "126",
+            "49.95"
+          ],
+          [
+            "xy",
+            "108",
+            "49.95"
+          ],
+          [
+            "xy",
+            "108",
+            "44"
+          ],
+          [
+            "xy",
+            "126",
+            "44"
+          ]
+        ]
+      ]
+    },
+    {
+      "owner": "Sensor_Humidity:Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad",
+      "layers": [
+        "F.Cu"
+      ],
+      "rules": [
+        [
+          "tracks",
+          "not_allowed"
+        ],
+        [
+          "vias",
+          "not_allowed"
+        ],
+        [
+          "pads",
+          "allowed"
+        ],
+        [
+          "copperpour",
+          "not_allowed"
+        ],
+        [
+          "footprints",
+          "allowed"
+        ]
+      ],
+      "polygon": [
+        [
+          "pts",
+          [
+            "xy",
+            "65.5",
+            "94.7"
+          ],
+          [
+            "xy",
+            "65.2",
+            "94.7"
+          ],
+          [
+            "xy",
+            "65.2",
+            "95"
+          ],
+          [
+            "xy",
+            "65.5",
+            "95"
+          ],
+          [
+            "xy",
+            "65.5",
+            "95.5"
+          ],
+          [
+            "xy",
+            "65.2",
+            "95.5"
+          ],
+          [
+            "xy",
+            "65.2",
+            "95.8"
+          ],
+          [
+            "xy",
+            "65.5",
+            "95.8"
+          ],
+          [
+            "xy",
+            "65.5",
+            "96"
+          ],
+          [
+            "xy",
+            "64",
+            "96"
+          ],
+          [
+            "xy",
+            "64",
+            "95.8"
+          ],
+          [
+            "xy",
+            "64.3",
+            "95.8"
+          ],
+          [
+            "xy",
+            "64.3",
+            "95.5"
+          ],
+          [
+            "xy",
+            "64",
+            "95.5"
+          ],
+          [
+            "xy",
+            "64",
+            "95"
+          ],
+          [
+            "xy",
+            "64.3",
+            "95"
+          ],
+          [
+            "xy",
+            "64.3",
+            "94.7"
+          ],
+          [
+            "xy",
+            "64",
+            "94.7"
+          ],
+          [
+            "xy",
+            "64",
+            "94.5"
+          ],
+          [
+            "xy",
+            "65.5",
+            "94.5"
+          ]
+        ]
+      ]
+    }
+  ]
+}

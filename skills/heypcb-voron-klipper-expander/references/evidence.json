@@ -1,0 +1,1336 @@
+{
+  "board": "STM32_Klipper_Expander.kicad_pcb",
+  "copper_layers": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "footprints": [
+    {
+      "ref": "U3",
+      "value": "74LVC1G17",
+      "side": "F.Cu",
+      "xy_mm": [
+        192.978,
+        86.564
+      ],
+      "pads": {
+        "2": "Neopixel",
+        "3": "GND",
+        "4": "Net-(J11-Pad2)",
+        "5": "VCC"
+      }
+    },
+    {
+      "ref": "U2",
+      "value": "AP2127K-3.3",
+      "side": "F.Cu",
+      "xy_mm": [
+        189.509,
+        80.239
+      ],
+      "pads": {
+        "5": "+3V3",
+        "3": "VCC",
+        "2": "GND",
+        "1": "VCC"
+      }
+    },
+    {
+      "ref": "U1",
+      "value": "STM32F042F6Px",
+      "side": "F.Cu",
+      "xy_mm": [
+        171.75,
+        85.0
+      ],
+      "pads": {
+        "20": "/SWDCLK",
+        "19": "/SWDIO",
+        "18": "/D+",
+        "17": "/D-",
+        "16": "+3V3",
+        "15": "GND",
+        "14": "Neopixel",
+        "13": "GPIO",
+        "12": "T0",
+        "11": "T1",
+        "10": "/LED",
+        "9": "PWM3",
+        "8": "PWM2",
+        "7": "PWM1",
+        "6": "PWM0",
+        "5": "+3V3",
+        "4": "/~RESET",
+        "3": "/SCL",
+        "2": "/SDA",
+        "1": "/BOOT0"
+      }
+    },
+    {
+      "ref": "SW2",
+      "value": "SW_SPST",
+      "side": "F.Cu",
+      "xy_mm": [
+        142.94,
+        97.613
+      ],
+      "pads": {
+        "1": "GND",
+        "2": "/~RESET"
+      }
+    },
+    {
+      "ref": "R22",
+      "value": "4.7K",
+      "side": "F.Cu",
+      "xy_mm": [
+        104.205,
+        84.405
+      ],
+      "pads": {
+        "2": "/Vin",
+        "1": "Net-(D7-Pad2)"
+      }
+    },
+    {
+      "ref": "R21",
+      "value": "1K",
+      "side": "F.Cu",
+      "xy_mm": [
+        185.866,
+        82.5
+      ],
+      "pads": {
+        "2": "VCC",
+        "1": "Net-(D6-Pad2)"
+      }
+    },
+    {
+      "ref": "R20",
+      "value": "4.7K",
+      "side": "F.Cu",
+      "xy_mm": [
+        108.777,
+        93.549
+      ],
+      "pads": {
+        "2": "Net-(D5-Pad2)",
+        "1": "/Vin"
+      }
+    },
+    {
+      "ref": "R19",
+      "value": "4.7K",
+      "side": "F.Cu",
+      "xy_mm": [
+        118.937,
+        93.549
+      ],
+      "pads": {
+        "2": "Net-(D4-Pad2)",
+        "1": "/Vin"
+      }
+    },
+    {
+      "ref": "R18",
+      "value": "4.7K",
+      "side": "F.Cu",
+      "xy_mm": [
+        129.097,
+        93.549
+      ],
+      "pads": {
+        "2": "Net-(D3-Pad2)",
+        "1": "/Vin"
+      }
+    },
+    {
+      "ref": "R17",
+      "value": "4.7K",
+      "side": "F.Cu",
+      "xy_mm": [
+        179.75,
+        90.5
+      ],
+      "pads": {
+        "2": "+3V3",
+        "1": "T1"
+      }
+    },
+    {
+      "ref": "R16",
+      "value": "4.7K",
+      "side": "F.Cu",
+      "xy_mm": [
+        188.5,
+        90.5
+      ],
+      "pads": {
+        "2": "+3V3",
+        "1": "T0"
+      }
+    },
+    {
+      "ref": "R15",
+      "value": "4.7K",
+      "side": "F.Cu",
+      "xy_mm": [
+        139.257,
+        93.549
+      ],
+      "pads": {
+        "2": "Net-(D2-Pad2)",
+        "1": "/Vin"
+      }
+    },
+    {
+      "ref": "R14",
+      "value": "10K",
+      "side": "F.Cu",
+      "xy_mm": [
+        115.746,
+        90.5
+      ],
+      "pads": {
+        "2": "GND",
+        "1": "PWM3"
+      }
+    },
+    {
+      "ref": "R13",
+      "value": "10K",
+      "side": "F.Cu",
+      "xy_mm": [
+        125.906,
+        90.5
+      ],
+      "pads": {
+        "2": "GND",
+        "1": "PWM2"
+      }
+    },
+    {
+      "ref": "R12",
+      "value": "10K",
+      "side": "F.Cu",
+      "xy_mm": [
+        136.066,
+        90.5
+      ],
+      "pads": {
+        "2": "GND",
+        "1": "PWM1"
+      }
+    },
+    {
+      "ref": "R11",
+      "value": "10K",
+      "side": "F.Cu",
+      "xy_mm": [
+        146.226,
+        90.5
+      ],
+      "pads": {
+        "2": "GND",
+        "1": "PWM0"
+      }
+    },
+    {
+      "ref": "R10",
+      "value": "100",
+      "side": "F.Cu",
+      "xy_mm": [
+        115.746,
+        92.5
+      ],
+      "pads": {
+        "2": "Net-(Q4-Pad1)",
+        "1": "PWM3"
+      }
+    },
+    {
+      "ref": "R9",
+      "value": "100",
+      "side": "F.Cu",
+      "xy_mm": [
+        125.906,
+        92.5
+      ],
+      "pads": {
+        "2": "Net-(Q3-Pad1)",
+        "1": "PWM2"
+      }
+    },
+    {
+      "ref": "R8",
+      "value": "100",
+      "side": "F.Cu",
+      "xy_mm": [
+        136.066,
+        92.5
+      ],
+      "pads": {
+        "2": "Net-(Q2-Pad1)",
+        "1": "PWM1"
+      }
+    },
+    {
+      "ref": "R7",
+      "value": "100",
+      "side": "F.Cu",
+      "xy_mm": [
+        146.226,
+        92.5
+      ],
+      "pads": {
+        "2": "Net-(Q1-Pad1)",
+        "1": "PWM0"
+      }
+    },
+    {
+      "ref": "R6",
+      "value": "10K",
+      "side": "F.Cu",
+      "xy_mm": [
+        160.25,
+        96.75
+      ],
+      "pads": {
+        "2": "+3V3",
+        "1": "/SWDCLK"
+      }
+    },
+    {
+      "ref": "R5",
+      "value": "4.7K",
+      "side": "F.Cu",
+      "xy_mm": [
+        169.724,
+        93.576
+      ],
+      "pads": {
+        "2": "+3V3",
+        "1": "/SDA"
+      }
+    },
+    {
+      "ref": "R4",
+      "value": "4.7K",
+      "side": "F.Cu",
+      "xy_mm": [
+        165.66,
+        93.576
+      ],
+      "pads": {
+        "2": "+3V3",
+        "1": "/SCL"
+      }
+    },
+    {
+      "ref": "R3",
+      "value": "1K",
+      "side": "F.Cu",
+      "xy_mm": [
+        158.5,
+        92.25
+      ],
+      "pads": {
+        "2": "+3V3",
+        "1": "Net-(D1-Pad2)"
+      }
+    },
+    {
+      "ref": "R2",
+      "value": "10K",
+      "side": "F.Cu",
+      "xy_mm": [
+        148.528,
+        96.724
+      ],
+      "pads": {
+        "2": "/~RESET",
+        "1": "+3V3"
+      }
+    },
+    {
+      "ref": "R1",
+      "value": "10K",
+      "side": "F.Cu",
+      "xy_mm": [
+        175.75,
+        79.5
+      ],
+      "pads": {
+        "2": "/BOOT0",
+        "1": "GND"
+      }
+    },
+    {
+      "ref": "Q4",
+      "value": "IRLML6344TRPBF",
+      "side": "F.Cu",
+      "xy_mm": [
+        112.196,
+        91.25
+      ],
+      "pads": {
+        "3": "/Mosfet3",
+        "2": "GND",
+        "1": "Net-(Q4-Pad1)"
+      }
+    },
+    {
+      "ref": "Q3",
+      "value": "IRLML6344TRPBF",
+      "side": "F.Cu",
+      "xy_mm": [
+        122.356,
+        91.25
+      ],
+      "pads": {
+        "3": "/Mosfet2",
+        "2": "GND",
+        "1": "Net-(Q3-Pad1)"
+      }
+    },
+    {
+      "ref": "Q2",
+      "value": "IRLML6344TRPBF",
+      "side": "F.Cu",
+      "xy_mm": [
+        132.516,
+        91.25
+      ],
+      "pads": {
+        "3": "/Mosfet1",
+        "2": "GND",
+        "1": "Net-(Q2-Pad1)"
+      }
+    },
+    {
+      "ref": "Q1",
+      "value": "IRLML6344TRPBF",
+      "side": "F.Cu",
+      "xy_mm": [
+        142.676,
+        91.25
+      ],
+      "pads": {
+        "3": "/Mosfet0",
+        "2": "GND",
+        "1": "Net-(Q1-Pad1)"
+      }
+    },
+    {
+      "ref": "J12",
+      "value": "Conn_01x03",
+      "side": "F.Cu",
+      "xy_mm": [
+        176.341,
+        91.771
+      ],
+      "pads": {
+        "3": "GND",
+        "2": "+3V3",
+        "1": "GPIO"
+      }
+    },
+    {
+      "ref": "J11",
+      "value": "Conn_01x03",
+      "side": "F.Cu",
+      "xy_mm": [
+        197.25,
+        91.5
+      ],
+      "pads": {
+        "3": "GND",
+        "2": "Net-(J11-Pad2)",
+        "1": "Net-(J10-Pad1)"
+      }
+    },
+    {
+      "ref": "J10",
+      "value": "Conn_01x01",
+      "side": "F.Cu",
+      "xy_mm": [
+        197.25,
+        96.5
+      ],
+      "pads": {
+        "1": "Net-(J10-Pad1)"
+      }
+    },
+    {
+      "ref": "J9",
+      "value": "Conn_01x02",
+      "side": "F.Cu",
+      "xy_mm": [
+        183.0,
+        95.5
+      ],
+      "pads": {
+        "2": "T1",
+        "1": "GND"
+      }
+    },
+    {
+      "ref": "J8",
+      "value": "Conn_01x02",
+      "side": "F.Cu",
+      "xy_mm": [
+        191.75,
+        95.5
+      ],
+      "pads": {
+        "2": "T0",
+        "1": "GND"
+      }
+    },
+    {
+      "ref": "J7",
+      "value": "Conn_01x02",
+      "side": "F.Cu",
+      "xy_mm": [
+        170.0,
+        79.0
+      ],
+      "pads": {
+        "2": "/BOOT0",
+        "1": "+3V3"
+      }
+    },
+    {
+      "ref": "J6",
+      "value": "Screw_Terminal_01x08",
+      "side": "F.Cu",
+      "xy_mm": [
+        146.75,
+        82.5
+      ],
+      "pads": {
+        "1": "/Vin",
+        "2": "/Mosfet0",
+        "3": "/Vin",
+        "4": "/Mosfet1",
+        "5": "/Vin",
+        "6": "/Mosfet2",
+        "7": "/Vin",
+        "8": "/Mosfet3"
+      }
+    },
+    {
+      "ref": "J5",
+      "value": "Vin",
+      "side": "F.Cu",
+      "xy_mm": [
+        164.35,
+        82.5
+      ],
+      "pads": {
+        "2": "Net-(F1-Pad2)",
+        "1": "GND"
+      }
+    },
+    {
+      "ref": "J4",
+      "value": "Conn_01x03",
+      "side": "F.Cu",
+      "xy_mm": [
+        156.75,
+        96.75
+      ],
+      "pads": {
+        "3": "/~RESET",
+        "2": "/SWDCLK",
+        "1": "/SWDIO"
+      }
+    },
+    {
+      "ref": "J2",
+      "value": "Conn_01x04",
+      "side": "F.Cu",
+      "xy_mm": [
+        171.494,
+        96.778
+      ],
+      "pads": {
+        "4": "GND",
+        "3": "/SCL",
+        "2": "/SDA",
+        "1": "+3V3"
+      }
+    },
+    {
+      "ref": "J1",
+      "value": "USB_B_Micro",
+      "side": "F.Cu",
+      "xy_mm": [
+        181.742,
+        78.659
+      ],
+      "pads": {
+        "6": "GND",
+        "3": "/D+",
+        "4": "GND",
+        "5": "GND",
+        "1": "VCC",
+        "2": "/D-"
+      }
+    },
+    {
+      "ref": "H2",
+      "value": "MountingHole",
+      "side": "F.Cu",
+      "xy_mm": [
+        104.0,
+        80.0
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "H1",
+      "value": "MountingHole",
+      "side": "F.Cu",
+      "xy_mm": [
+        196.0,
+        80.0
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "F1",
+      "value": "Fuse",
+      "side": "F.Cu",
+      "xy_mm": [
+        153.0,
+        84.74
+      ],
+      "pads": {
+        "2": "Net-(F1-Pad2)",
+        "1": "/Vin"
+      }
+    },
+    {
+      "ref": "D7",
+      "value": "LED",
+      "side": "F.Cu",
+      "xy_mm": [
+        104.205,
+        86.437
+      ],
+      "pads": {
+        "2": "Net-(D7-Pad2)",
+        "1": "GND"
+      }
+    },
+    {
+      "ref": "D6",
+      "value": "LED",
+      "side": "F.Cu",
+      "xy_mm": [
+        185.866,
+        84.659
+      ],
+      "pads": {
+        "2": "Net-(D6-Pad2)",
+        "1": "GND"
+      }
+    },
+    {
+      "ref": "D5",
+      "value": "LED",
+      "side": "F.Cu",
+      "xy_mm": [
+        108.777,
+        89.993
+      ],
+      "pads": {
+        "2": "Net-(D5-Pad2)",
+        "1": "/Mosfet3"
+      }
+    },
+    {
+      "ref": "D4",
+      "value": "LED",
+      "side": "F.Cu",
+      "xy_mm": [
+        118.937,
+        89.993
+      ],
+      "pads": {
+        "2": "Net-(D4-Pad2)",
+        "1": "/Mosfet2"
+      }
+    },
+    {
+      "ref": "D3",
+      "value": "LED",
+      "side": "F.Cu",
+      "xy_mm": [
+        129.097,
+        89.993
+      ],
+      "pads": {
+        "2": "Net-(D3-Pad2)",
+        "1": "/Mosfet1"
+      }
+    },
+    {
+      "ref": "D2",
+      "value": "LED",
+      "side": "F.Cu",
+      "xy_mm": [
+        139.257,
+        89.993
+      ],
+      "pads": {
+        "2": "Net-(D2-Pad2)",
+        "1": "/Mosfet0"
+      }
+    },
+    {
+      "ref": "D1",
+      "value": "LED",
+      "side": "F.Cu",
+      "xy_mm": [
+        161.25,
+        90.5
+      ],
+      "pads": {
+        "2": "Net-(D1-Pad2)",
+        "1": "/LED"
+      }
+    },
+    {
+      "ref": "C6",
+      "value": "4.7uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        183.75,
+        90.5
+      ],
+      "pads": {
+        "2": "T1",
+        "1": "GND"
+      }
+    },
+    {
+      "ref": "C5",
+      "value": "4.7uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        192.5,
+        90.5
+      ],
+      "pads": {
+        "2": "T0",
+        "1": "GND"
+      }
+    },
+    {
+      "ref": "C4",
+      "value": "4.7uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        189.509,
+        83.414
+      ],
+      "pads": {
+        "2": "+3V3",
+        "1": "GND"
+      }
+    },
+    {
+      "ref": "C3",
+      "value": "0.1uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        170.0,
+        89.75
+      ],
+      "pads": {
+        "2": "+3V3",
+        "1": "GND"
+      }
+    },
+    {
+      "ref": "C2",
+      "value": "4.7uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        189.501,
+        77.24
+      ],
+      "pads": {
+        "2": "VCC",
+        "1": "GND"
+      }
+    },
+    {
+      "ref": "C1",
+      "value": "0.1uF",
+      "side": "F.Cu",
+      "xy_mm": [
+        179.5,
+        85.0
+      ],
+      "pads": {
+        "2": "+3V3",
+        "1": "GND"
+      }
+    },
+    {
+      "ref": "G***",
+      "value": "LOGO",
+      "side": "F.Cu",
+      "xy_mm": [
+        104.713,
+        91.644
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "G***",
+      "value": "LOGO",
+      "side": "F.Cu",
+      "xy_mm": [
+        119.953,
+        96.597
+      ],
+      "pads": {}
+    }
+  ],
+  "routes": {
+    "+3V3": {
+      "tracks": 11,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GND": {
+      "tracks": 52,
+      "vias": 60,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "Net-(D1-Pad2)": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "/SCL": {
+      "tracks": 12,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "/SDA": {
+      "tracks": 12,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "/D+": {
+      "tracks": 7,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/D-": {
+      "tracks": 7,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.2
+      ]
+    },
+    "/~RESET": {
+      "tracks": 17,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "/SWDCLK": {
+      "tracks": 13,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "/SWDIO": {
+      "tracks": 10,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "/BOOT0": {
+      "tracks": 9,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "/Mosfet3": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25,
+        2.0
+      ]
+    },
+    "/Mosfet2": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25,
+        2.0
+      ]
+    },
+    "/Mosfet1": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25,
+        2.0
+      ]
+    },
+    "/Mosfet0": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25,
+        2.0
+      ]
+    },
+    "PWM0": {
+      "tracks": 11,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "PWM1": {
+      "tracks": 12,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "PWM2": {
+      "tracks": 17,
+      "vias": 4,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "PWM3": {
+      "tracks": 21,
+      "vias": 4,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "/LED": {
+      "tracks": 6,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "/Vin": {
+      "tracks": 5,
+      "vias": 1,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "Net-(Q1-Pad1)": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "Net-(Q2-Pad1)": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "Net-(Q3-Pad1)": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "Net-(Q4-Pad1)": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "Net-(F1-Pad2)": {
+      "tracks": 3,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        2.0
+      ]
+    },
+    "T0": {
+      "tracks": 11,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "T1": {
+      "tracks": 11,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "Neopixel": {
+      "tracks": 6,
+      "vias": 2,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "GPIO": {
+      "tracks": 7,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "VCC": {
+      "tracks": 20,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25,
+        0.4
+      ]
+    },
+    "Net-(J10-Pad1)": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        2.0
+      ]
+    },
+    "Net-(J11-Pad2)": {
+      "tracks": 5,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "Net-(D2-Pad2)": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "Net-(D3-Pad2)": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "Net-(D4-Pad2)": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "Net-(D5-Pad2)": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "Net-(D6-Pad2)": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    },
+    "Net-(D7-Pad2)": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.25
+      ]
+    }
+  },
+  "zones": [
+    {
+      "net": "GND",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "/Vin",
+      "layers": [
+        "B.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "+3V3",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "B.Cu"
+      ],
+      "rule_area": false
+    }
+  ],
+  "edge_control_point_span_mm": [
+    100.0,
+    24.0
+  ],
+  "netlist_compare_2plus": {
+    "sch": 39,
+    "pcb": 39,
+    "shared": 39,
+    "schematic_only": [],
+    "pcb_only": []
+  },
+  "schematic_values": {
+    "C1": "0.1uF",
+    "C3": "0.1uF",
+    "U1": "STM32F042F6Px",
+    "U2": "AP2127K-3.3",
+    "C4": "4.7uF",
+    "C2": "4.7uF",
+    "J1": "USB_B_Micro",
+    "SW2": "SW_SPST",
+    "R2": "10K",
+    "Q1": "IRLML6344TRPBF",
+    "R5": "4.7K",
+    "R4": "4.7K",
+    "J2": "Conn_01x04",
+    "R7": "100",
+    "J5": "Vin",
+    "J6": "Screw_Terminal_01x08",
+    "J7": "Conn_01x02",
+    "F1": "Fuse",
+    "J8": "Conn_01x02",
+    "C5": "4.7uF",
+    "J9": "Conn_01x02",
+    "C6": "4.7uF",
+    "U3": "74LVC1G17",
+    "J10": "Conn_01x01",
+    "J11": "Conn_01x03",
+    "J12": "Conn_01x03",
+    "H1": "MountingHole",
+    "H2": "MountingHole",
+    "D1": "LED",
+    "R3": "1K",
+    "R1": "10K",
+    "R13": "10K",
+    "R12": "10K",
+    "R11": "10K",
+    "R8": "100",
+    "R9": "100",
+    "Q3": "IRLML6344TRPBF",
+    "Q2": "IRLML6344TRPBF",
+    "R6": "10K",
+    "J4": "Conn_01x03",
+    "D2": "LED",
+    "R15": "4.7K",
+    "D4": "LED",
+    "R19": "4.7K",
+    "D3": "LED",
+    "R18": "4.7K",
+    "R14": "10K",
+    "R10": "100",
+    "Q4": "IRLML6344TRPBF",
+    "D5": "LED",
+    "R20": "4.7K",
+    "D7": "LED",
+    "R22": "4.7K",
+    "D6": "LED",
+    "R21": "1K",
+    "R16": "4.7K",
+    "R17": "4.7K"
+  }
+}

@@ -1,0 +1,468 @@
+{
+  "board": "passive3-rpi-hub75-adapter.kicad_pcb",
+  "copper_layers": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "footprints": [
+    {
+      "ref": "P1",
+      "value": "CONN_02X20",
+      "side": "F.Cu",
+      "xy_mm": [
+        107.95,
+        43.18
+      ],
+      "pads": {
+        "2": "VCC",
+        "3": "p2_g1",
+        "4": "VCC",
+        "5": "p2_b1",
+        "6": "GND",
+        "7": "strobe",
+        "8": "p2_r1",
+        "11": "clock",
+        "12": "OE",
+        "13": "p0_g1",
+        "14": "GND",
+        "15": "row_A",
+        "16": "row_B",
+        "18": "row_C",
+        "19": "p0_b2",
+        "20": "GND",
+        "21": "p0_g2",
+        "22": "row_D",
+        "23": "p0_r1",
+        "24": "p0_r2",
+        "25": "GND",
+        "26": "p0_b1",
+        "29": "p1_g1",
+        "31": "p1_b1",
+        "32": "p1_r1",
+        "33": "p1_g2",
+        "34": "GND",
+        "35": "p1_r2",
+        "36": "p2_g2",
+        "37": "p2_r2",
+        "38": "p1_b2",
+        "39": "GND",
+        "40": "p2_b2"
+      }
+    },
+    {
+      "ref": "Panel-1",
+      "value": "CONN_02X08",
+      "side": "F.Cu",
+      "xy_mm": [
+        88.9,
+        54.61
+      ],
+      "pads": {
+        "1": "p0_r1",
+        "2": "p0_g1",
+        "3": "p0_b1",
+        "4": "GND",
+        "5": "p0_r2",
+        "6": "p0_g2",
+        "7": "p0_b2",
+        "8": "GND",
+        "9": "row_A",
+        "10": "row_B",
+        "11": "row_C",
+        "12": "row_D",
+        "13": "clock",
+        "14": "strobe",
+        "15": "OE",
+        "16": "GND"
+      }
+    },
+    {
+      "ref": "Panel-2",
+      "value": "CONN_02X08",
+      "side": "F.Cu",
+      "xy_mm": [
+        116.84,
+        54.61
+      ],
+      "pads": {
+        "1": "p1_r1",
+        "2": "p1_g1",
+        "3": "p1_b1",
+        "4": "GND",
+        "5": "p1_r2",
+        "6": "p1_g2",
+        "7": "p1_b2",
+        "8": "GND",
+        "9": "row_A",
+        "10": "row_B",
+        "11": "row_C",
+        "12": "row_D",
+        "13": "clock",
+        "14": "strobe",
+        "15": "OE",
+        "16": "GND"
+      }
+    },
+    {
+      "ref": "Panel-3",
+      "value": "CONN_02X08",
+      "side": "F.Cu",
+      "xy_mm": [
+        144.78,
+        54.61
+      ],
+      "pads": {
+        "1": "p2_r1",
+        "2": "p2_g1",
+        "3": "p2_b1",
+        "4": "GND",
+        "5": "p2_r2",
+        "6": "p2_g2",
+        "7": "p2_b2",
+        "8": "GND",
+        "9": "row_A",
+        "10": "row_B",
+        "11": "row_C",
+        "12": "row_D",
+        "13": "clock",
+        "14": "strobe",
+        "15": "OE",
+        "16": "GND"
+      }
+    },
+    {
+      "ref": "P2",
+      "value": "CONN_01X01",
+      "side": "F.Cu",
+      "xy_mm": [
+        103.08,
+        41.91
+      ],
+      "pads": {}
+    },
+    {
+      "ref": "P3",
+      "value": "CONN_01X01",
+      "side": "F.Cu",
+      "xy_mm": [
+        161.08,
+        41.91
+      ],
+      "pads": {}
+    }
+  ],
+  "routes": {
+    "VCC": {
+      "tracks": 1,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "GND": {
+      "tracks": 81,
+      "vias": 0,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "p2_g1": {
+      "tracks": 14,
+      "vias": 0,
+      "layers": [
+        "B.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "p2_b1": {
+      "tracks": 23,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "strobe": {
+      "tracks": 24,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "p2_r1": {
+      "tracks": 13,
+      "vias": 0,
+      "layers": [
+        "B.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "p2_r2": {
+      "tracks": 6,
+      "vias": 0,
+      "layers": [
+        "B.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "p0_r1": {
+      "tracks": 13,
+      "vias": 0,
+      "layers": [
+        "B.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "p0_g1": {
+      "tracks": 7,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "OE": {
+      "tracks": 26,
+      "vias": 0,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "p0_b1": {
+      "tracks": 9,
+      "vias": 0,
+      "layers": [
+        "B.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "p0_r2": {
+      "tracks": 15,
+      "vias": 0,
+      "layers": [
+        "B.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "p0_g2": {
+      "tracks": 12,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "row_D": {
+      "tracks": 27,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "row_C": {
+      "tracks": 26,
+      "vias": 0,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "p0_b2": {
+      "tracks": 16,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "clock": {
+      "tracks": 18,
+      "vias": 0,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "row_B": {
+      "tracks": 27,
+      "vias": 0,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "row_A": {
+      "tracks": 16,
+      "vias": 0,
+      "layers": [
+        "B.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "p1_g1": {
+      "tracks": 9,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "p1_b1": {
+      "tracks": 11,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "p1_r1": {
+      "tracks": 13,
+      "vias": 1,
+      "layers": [
+        "B.Cu",
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "p1_r2": {
+      "tracks": 6,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "p1_b2": {
+      "tracks": 8,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "p2_b2": {
+      "tracks": 9,
+      "vias": 0,
+      "layers": [
+        "B.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "p1_g2": {
+      "tracks": 7,
+      "vias": 0,
+      "layers": [
+        "F.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    },
+    "p2_g2": {
+      "tracks": 2,
+      "vias": 0,
+      "layers": [
+        "B.Cu"
+      ],
+      "width_mm": [
+        0.254
+      ]
+    }
+  },
+  "zones": [
+    {
+      "net": "GND",
+      "layers": [
+        "F.Cu"
+      ],
+      "rule_area": false
+    },
+    {
+      "net": "GND",
+      "layers": [
+        "B.Cu"
+      ],
+      "rule_area": false
+    }
+  ],
+  "edge_control_point_span_mm": [
+    80.0,
+    23.0
+  ],
+  "netlist_compare_2plus": {
+    "sch": 27,
+    "pcb": 27,
+    "shared": 27,
+    "schematic_only": [],
+    "pcb_only": []
+  },
+  "schematic_values": {
+    "Panel-1": "CONN_02X08",
+    "P1": "CONN_02X20",
+    "Panel-2": "CONN_02X08",
+    "Panel-3": "CONN_02X08"
+  }
+}

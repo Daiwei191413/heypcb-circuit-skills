@@ -1,0 +1,1097 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-29T16:31:52",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.7",
+    "schematic_parity": [
+        {
+            "description": "焊盘网络 (Net-(C7-Pad1)) 与原理图 (Net-(U3A-BAT)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 C7 的焊盘 1 [Net-(C7-Pad1)]",
+                    "pos": {
+                        "x": 134.323,
+                        "y": 77.978
+                    },
+                    "uuid": "69b1c4e9-3d89-4cb0-aafa-a2ecc37b3fda"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(D1-Pad2)) 与原理图 (Net-(D1-A)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 D1 的焊盘 2 [Net-(D1-Pad2)]",
+                    "pos": {
+                        "x": 114.3,
+                        "y": 81.929
+                    },
+                    "uuid": "d0e0953e-eb1f-4a26-8826-f7cf8e56adbf"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(D1-Pad2)) 与原理图 (Net-(D1-A)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 D2 的焊盘 1 [Net-(D1-Pad2)]",
+                    "pos": {
+                        "x": 116.84,
+                        "y": 81.929
+                    },
+                    "uuid": "8b6f818e-378a-44e7-8fa3-cd691e98c554"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(D3-Pad2)) 与原理图 (Net-(D3-A)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 D3 的焊盘 2 [Net-(D3-Pad2)]",
+                    "pos": {
+                        "x": 119.38,
+                        "y": 81.929
+                    },
+                    "uuid": "638facf0-be51-489a-9452-7775290136a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(D3-Pad2)) 与原理图 (Net-(D3-A)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 D4 的焊盘 1 [Net-(D3-Pad2)]",
+                    "pos": {
+                        "x": 121.92,
+                        "y": 81.929
+                    },
+                    "uuid": "b02baffd-43fa-4f82-bf61-76c018787dd8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '', 原理图: '~')",
+            "items": [
+                {
+                    "description": "封装 J1",
+                    "pos": {
+                        "x": 66.8925,
+                        "y": 69.85
+                    },
+                    "uuid": "35993a69-7430-4b18-804c-3c2a95c8f7e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "字段 'Datasheet' 不一致: (PCB: '', 原理图: 'https://www.usb.org/sites/default/files/documents/usb_type-c.zip')",
+            "items": [
+                {
+                    "description": "封装 J2",
+                    "pos": {
+                        "x": 162.56,
+                        "y": 70.358
+                    },
+                    "uuid": "666719c5-d201-4647-aabd-1741888c2b94"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "焊盘网络 (unconnected-(J2-PadA5)) 与原理图 (unconnected-(J2-CC1-PadA5)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "B.Cu 上 J2 的焊盘 A5 [unconnected-(J2-PadA5)]",
+                    "pos": {
+                        "x": 158.835,
+                        "y": 69.108
+                    },
+                    "uuid": "99583b0e-3d5d-4213-a19c-9e4cbeddbb52"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (unconnected-(J2-PadA6)) 与原理图 (unconnected-(J2-D+-PadA6)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "B.Cu 上 J2 的焊盘 A6 [unconnected-(J2-PadA6)]",
+                    "pos": {
+                        "x": 158.835,
+                        "y": 70.108
+                    },
+                    "uuid": "0df10bf3-0979-4a70-a86c-266999014095"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (unconnected-(J2-PadA7)) 与原理图 (unconnected-(J2-D--PadA7)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "B.Cu 上 J2 的焊盘 A7 [unconnected-(J2-PadA7)]",
+                    "pos": {
+                        "x": 158.835,
+                        "y": 70.608
+                    },
+                    "uuid": "9baee9e7-03e8-4e35-83c5-da3f5f611ed9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (unconnected-(J2-PadA8)) 与原理图 (unconnected-(J2-SBU1-PadA8)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "B.Cu 上 J2 的焊盘 A8 [unconnected-(J2-PadA8)]",
+                    "pos": {
+                        "x": 158.835,
+                        "y": 71.608
+                    },
+                    "uuid": "61eb5e9d-88b2-484b-ae63-90e56d0cbd88"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (unconnected-(J2-PadB5)) 与原理图 (unconnected-(J2-CC2-PadB5)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "B.Cu 上 J2 的焊盘 B5 [unconnected-(J2-PadB5)]",
+                    "pos": {
+                        "x": 158.835,
+                        "y": 72.108
+                    },
+                    "uuid": "d6faa8bc-1b29-45ca-97aa-2a8d0c6208b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (unconnected-(J2-PadB6)) 与原理图 (unconnected-(J2-D+-PadB6)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "B.Cu 上 J2 的焊盘 B6 [unconnected-(J2-PadB6)]",
+                    "pos": {
+                        "x": 158.835,
+                        "y": 71.108
+                    },
+                    "uuid": "1c838494-7466-4ac2-aa45-09452066c0e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (unconnected-(J2-PadB7)) 与原理图 (unconnected-(J2-D--PadB7)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "B.Cu 上 J2 的焊盘 B7 [unconnected-(J2-PadB7)]",
+                    "pos": {
+                        "x": 158.835,
+                        "y": 69.608
+                    },
+                    "uuid": "2b776391-7a0d-4fe9-ac2e-dcf041d38781"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (unconnected-(J2-PadB8)) 与原理图 (unconnected-(J2-SBU2-PadB8)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "B.Cu 上 J2 的焊盘 B8 [unconnected-(J2-PadB8)]",
+                    "pos": {
+                        "x": 158.835,
+                        "y": 68.608
+                    },
+                    "uuid": "7d50fab5-0624-474b-81c9-5a116e1c65dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(JP1-Pad2)) 与原理图 (Net-(JP1-C)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 JP1 的焊盘 2 [Net-(JP1-Pad2)]",
+                    "pos": {
+                        "x": 112.014,
+                        "y": 73.63
+                    },
+                    "uuid": "4aed4202-caee-4cba-9196-3dd5dce63632"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(L1-Pad1)) 与原理图 (Net-(U3A-SW)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 L1 的焊盘 1 [Net-(L1-Pad1)]",
+                    "pos": {
+                        "x": 125.774,
+                        "y": 72.39
+                    },
+                    "uuid": "36e513e3-5924-451f-9e78-58f8bfe89f77"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(R4-Pad1)) 与原理图 (Net-(U3A-KEY)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R4 的焊盘 1 [Net-(R4-Pad1)]",
+                    "pos": {
+                        "x": 122.428,
+                        "y": 76.5575
+                    },
+                    "uuid": "0867fc8e-4e84-4b71-a77b-cbb4e8980b2c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(C7-Pad1)) 与原理图 (Net-(U3A-BAT)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 R5 的焊盘 2 [Net-(C7-Pad1)]",
+                    "pos": {
+                        "x": 129.3895,
+                        "y": 78.232
+                    },
+                    "uuid": "7d481a92-09d0-42a6-94ab-ec4e5dc471eb"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (unconnected-(U1-Pad2)) 与原理图 (unconnected-(U1-GPIO1-Pad2)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 2 [unconnected-(U1-Pad2)]",
+                    "pos": {
+                        "x": 147.8995,
+                        "y": 78.359
+                    },
+                    "uuid": "8775aa68-e995-44c5-942d-faf877139884"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (unconnected-(U1-Pad3)) 与原理图 (unconnected-(U1-GPIO2-Pad3)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 3 [unconnected-(U1-Pad3)]",
+                    "pos": {
+                        "x": 150.4395,
+                        "y": 78.359
+                    },
+                    "uuid": "94e8fb53-0559-4abe-ac71-0becb265f39a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (unconnected-(U1-Pad6)) 与原理图 (unconnected-(U1-3V3-Pad6)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 6 [unconnected-(U1-Pad6)]",
+                    "pos": {
+                        "x": 158.0195,
+                        "y": 78.359
+                    },
+                    "uuid": "3d02b271-293f-4aa2-8a1d-56ced3d50c8d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (unconnected-(U1-Pad13)) 与原理图 (unconnected-(U1-GPIO9-Pad13)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 13 [unconnected-(U1-Pad13)]",
+                    "pos": {
+                        "x": 152.9395,
+                        "y": 61.979
+                    },
+                    "uuid": "a3f95c23-fd20-4bb5-83e0-ad45511aade0"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (unconnected-(U2-Pad8)) 与原理图 (unconnected-(U2-DIO2-Pad8)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U2 的焊盘 8 [unconnected-(U2-Pad8)]",
+                    "pos": {
+                        "x": 98.966,
+                        "y": 82.104
+                    },
+                    "uuid": "718d0824-3e51-4af5-bc0b-89ef28ff9f48"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(JP1-Pad2)) 与原理图 (Net-(JP1-C)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U3 的焊盘 1 [Net-(JP1-Pad2)]",
+                    "pos": {
+                        "x": 116.651,
+                        "y": 69.977
+                    },
+                    "uuid": "8ff9c1bb-1958-49a3-9a05-faca18dd43ea"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(D1-Pad2)) 与原理图 (Net-(D1-A)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U3 的焊盘 2 [Net-(D1-Pad2)]",
+                    "pos": {
+                        "x": 116.651,
+                        "y": 71.247
+                    },
+                    "uuid": "c49b0764-cdf9-4360-9806-0e0d13172841"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(D3-Pad2)) 与原理图 (Net-(D3-A)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U3 的焊盘 3 [Net-(D3-Pad2)]",
+                    "pos": {
+                        "x": 116.651,
+                        "y": 72.517
+                    },
+                    "uuid": "4343b6c7-f706-489a-b403-11712852df9f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(R4-Pad1)) 与原理图 (Net-(U3A-KEY)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U3 的焊盘 5 [Net-(R4-Pad1)]",
+                    "pos": {
+                        "x": 121.601,
+                        "y": 73.787
+                    },
+                    "uuid": "e2305afd-1f19-404e-ac0b-5d61fca2543c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(C7-Pad1)) 与原理图 (Net-(U3A-BAT)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U3 的焊盘 6 [Net-(C7-Pad1)]",
+                    "pos": {
+                        "x": 121.601,
+                        "y": 72.517
+                    },
+                    "uuid": "e1040f1a-ee7a-4a51-98ac-83f4b1e13b9e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "焊盘网络 (Net-(L1-Pad1)) 与原理图 (Net-(U3A-SW)) 指定的网络不匹配",
+            "items": [
+                {
+                    "description": "F.Cu 上 U3 的焊盘 7 [Net-(L1-Pad1)]",
+                    "pos": {
+                        "x": 121.601,
+                        "y": 71.247
+                    },
+                    "uuid": "61313797-acb3-40f4-8fc8-9c257ea11c44"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        }
+    ],
+    "source": "esp32_loraprs_c3.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.1751 mm)",
+            "items": [
+                {
+                    "description": "B.Cu 上 J2 的焊盘 A1 [GND]",
+                    "pos": {
+                        "x": 158.835,
+                        "y": 67.158
+                    },
+                    "uuid": "c8ed9a9f-6320-4978-9f47-57de545f608c"
+                },
+                {
+                    "description": "J2 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 159.955,
+                        "y": 67.468
+                    },
+                    "uuid": "38336d57-03c4-4c04-8771-3c3ef5028ed4"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.2099 mm)",
+            "items": [
+                {
+                    "description": "B.Cu 上 J2 的焊盘 B9 [+5V_VIN]",
+                    "pos": {
+                        "x": 158.835,
+                        "y": 67.958
+                    },
+                    "uuid": "c74711e7-2693-46a9-9aad-6ed5a63337a2"
+                },
+                {
+                    "description": "J2 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 159.955,
+                        "y": 67.468
+                    },
+                    "uuid": "38336d57-03c4-4c04-8771-3c3ef5028ed4"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.2099 mm)",
+            "items": [
+                {
+                    "description": "B.Cu 上 J2 的焊盘 A4 [+5V_VIN]",
+                    "pos": {
+                        "x": 158.835,
+                        "y": 67.958
+                    },
+                    "uuid": "57cba719-ea66-4db1-aab4-8e741bbdbb35"
+                },
+                {
+                    "description": "J2 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 159.955,
+                        "y": 67.468
+                    },
+                    "uuid": "38336d57-03c4-4c04-8771-3c3ef5028ed4"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.2099 mm)",
+            "items": [
+                {
+                    "description": "B.Cu 上 J2 的焊盘 A9 [+5V_VIN]",
+                    "pos": {
+                        "x": 158.835,
+                        "y": 72.758
+                    },
+                    "uuid": "8beb3d06-ec72-411b-9126-00d67a3dd26c"
+                },
+                {
+                    "description": "J2 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 159.955,
+                        "y": 73.248
+                    },
+                    "uuid": "704eb1a9-df0a-4dca-9e25-5270e6327291"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.1751 mm)",
+            "items": [
+                {
+                    "description": "B.Cu 上 J2 的焊盘 B1 [GND]",
+                    "pos": {
+                        "x": 158.835,
+                        "y": 73.558
+                    },
+                    "uuid": "a6186586-03df-4796-99d5-0a43099c43a6"
+                },
+                {
+                    "description": "J2 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 159.955,
+                        "y": 73.248
+                    },
+                    "uuid": "704eb1a9-df0a-4dca-9e25-5270e6327291"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.1751 mm)",
+            "items": [
+                {
+                    "description": "B.Cu 上 J2 的焊盘 A12 [GND]",
+                    "pos": {
+                        "x": 158.835,
+                        "y": 73.558
+                    },
+                    "uuid": "4ad30f4b-820c-41bf-a4e3-ceb4903c7a5b"
+                },
+                {
+                    "description": "J2 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 159.955,
+                        "y": 73.248
+                    },
+                    "uuid": "704eb1a9-df0a-4dca-9e25-5270e6327291"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.2099 mm)",
+            "items": [
+                {
+                    "description": "B.Cu 上 J2 的焊盘 B4 [+5V_VIN]",
+                    "pos": {
+                        "x": 158.835,
+                        "y": 72.758
+                    },
+                    "uuid": "54214d73-8481-4e35-9654-da6c11284a54"
+                },
+                {
+                    "description": "J2 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 159.955,
+                        "y": 73.248
+                    },
+                    "uuid": "704eb1a9-df0a-4dca-9e25-5270e6327291"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.1751 mm)",
+            "items": [
+                {
+                    "description": "B.Cu 上 J2 的焊盘 B12 [GND]",
+                    "pos": {
+                        "x": 158.835,
+                        "y": 67.158
+                    },
+                    "uuid": "33930033-1c4f-46b5-9dd2-b066093083e5"
+                },
+                {
+                    "description": "J2 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 159.955,
+                        "y": 67.468
+                    },
+                    "uuid": "38336d57-03c4-4c04-8771-3c3ef5028ed4"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "封装元件类型与封装焊盘不匹配 (应当为 '贴片', 实际为 '通孔')",
+            "items": [
+                {
+                    "description": "封装 U2",
+                    "pos": {
+                        "x": 89.916,
+                        "y": 70.104
+                    },
+                    "uuid": "79d03ed3-a718-4618-8c11-60235b0ab173"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "封装元件类型与封装焊盘不匹配 (应当为 '通孔', 实际为 '贴片')",
+            "items": [
+                {
+                    "description": "封装 J2",
+                    "pos": {
+                        "x": 162.56,
+                        "y": 70.358
+                    },
+                    "uuid": "666719c5-d201-4647-aabd-1741888c2b94"
+                }
+            ],
+            "severity": "error",
+            "type": "footprint_type_mismatch"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 线段",
+                    "pos": {
+                        "x": 165.1,
+                        "y": 57.404
+                    },
+                    "uuid": "3cddb9f7-b43b-485a-b460-61b9fc19b036"
+                },
+                {
+                    "description": "J2 的 线段, 位于 B.Silkscreen",
+                    "pos": {
+                        "x": 166.345,
+                        "y": 65.778
+                    },
+                    "uuid": "4ddc82b7-7947-4df3-b0a6-1d9dbd5d21e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 线段",
+                    "pos": {
+                        "x": 165.1,
+                        "y": 57.404
+                    },
+                    "uuid": "3cddb9f7-b43b-485a-b460-61b9fc19b036"
+                },
+                {
+                    "description": "J2 的 线段, 位于 B.Silkscreen",
+                    "pos": {
+                        "x": 164.64,
+                        "y": 74.938
+                    },
+                    "uuid": "bad5da8b-6fd8-4646-bbdb-909d2e4d1f60"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "封装 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C5",
+                    "pos": {
+                        "x": 124.968,
+                        "y": 65.278
+                    },
+                    "uuid": "0c63cba1-b53f-4551-81e2-c2472463e498"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder' 与库 'LED_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 D2",
+                    "pos": {
+                        "x": 116.84,
+                        "y": 82.804
+                    },
+                    "uuid": "11b4fa4e-0189-44f3-8ed4-9aa0e277b059"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric_Pad1.08x0.95mm_HandSolder' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C2",
+                    "pos": {
+                        "x": 110.998,
+                        "y": 78.74
+                    },
+                    "uuid": "16b3484f-ec77-4b2b-8517-2b818b0d8eb7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric_Pad0.98x0.95mm_HandSolder' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R4",
+                    "pos": {
+                        "x": 122.428,
+                        "y": 77.47
+                    },
+                    "uuid": "18a940eb-cf9e-462d-af97-7ac9aaa957a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C7",
+                    "pos": {
+                        "x": 135.3605,
+                        "y": 77.978
+                    },
+                    "uuid": "18e2b70b-a4e0-48e4-ab62-9f4941d47105"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric_Pad0.98x0.95mm_HandSolder' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R1",
+                    "pos": {
+                        "x": 147.066,
+                        "y": 81.788
+                    },
+                    "uuid": "2df38738-4bb4-443a-b235-eabe93572d04"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "在库 'Connector_Coaxial' 中找不到封装 'SMA_Samtec_SMA-J-P-X-ST-EM1_EdgeMount'",
+            "items": [
+                {
+                    "description": "封装 J1",
+                    "pos": {
+                        "x": 66.8925,
+                        "y": 69.85
+                    },
+                    "uuid": "35993a69-7430-4b18-804c-3c2a95c8f7e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric_Pad0.98x0.95mm_HandSolder' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R5",
+                    "pos": {
+                        "x": 130.302,
+                        "y": 78.232
+                    },
+                    "uuid": "374fc48e-16a0-4c10-8f14-5d06d9702e38"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder' 与库 'LED_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 D1",
+                    "pos": {
+                        "x": 114.3,
+                        "y": 82.804
+                    },
+                    "uuid": "3a57b4a4-1ecc-4ef4-a7f1-ab6770a48ef5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C3",
+                    "pos": {
+                        "x": 115.824,
+                        "y": 65.278
+                    },
+                    "uuid": "41610461-da7b-4bd9-a08c-960491eaf536"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C9",
+                    "pos": {
+                        "x": 135.128,
+                        "y": 71.374
+                    },
+                    "uuid": "450e6427-d47a-4b72-a1a5-e620b76efacd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder' 与库 'LED_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 D4",
+                    "pos": {
+                        "x": 121.92,
+                        "y": 82.804
+                    },
+                    "uuid": "87672559-23bd-49b3-944f-9b38b74f6a76"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.3x2.3mm' 与库 'Package_SO' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 U3",
+                    "pos": {
+                        "x": 119.126,
+                        "y": 71.882
+                    },
+                    "uuid": "87afa57e-7906-4dd5-968c-d49066cf6095"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder' 与库 'LED_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 D3",
+                    "pos": {
+                        "x": 119.38,
+                        "y": 82.804
+                    },
+                    "uuid": "ca0bd31e-2244-4fab-bf6f-79bc591219f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm_NumberLabels' 与库 'Jumper' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 JP1",
+                    "pos": {
+                        "x": 112.014,
+                        "y": 73.63
+                    },
+                    "uuid": "d058eb69-07d7-4258-bed5-ff3b16db3de9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C6",
+                    "pos": {
+                        "x": 120.396,
+                        "y": 65.278
+                    },
+                    "uuid": "e25af12e-cd7c-4fe6-93d3-7e2aca9ae25f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric_Pad0.98x0.95mm_HandSolder' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R2",
+                    "pos": {
+                        "x": 151.638,
+                        "y": 81.788
+                    },
+                    "uuid": "ff38d714-8c8f-405a-bd21-c6be0037afa3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C8",
+                    "pos": {
+                        "x": 129.54,
+                        "y": 65.278
+                    },
+                    "uuid": "ff880d9e-f9f8-4860-a920-3ace813c666b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C10",
+                    "pos": {
+                        "x": 156.972,
+                        "y": 57.912
+                    },
+                    "uuid": "13b9f3bc-077b-4dbe-9e01-be00857dff8f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0805_2012Metric_Pad1.18x1.45mm_HandSolder' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C4",
+                    "pos": {
+                        "x": 160.528,
+                        "y": 61.468
+                    },
+                    "uuid": "614114f3-f2d8-42ef-a5d3-2427fb15c90b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'USB_C_Receptacle_G-Switch_GT-USB-7010ASV' 与库 'Connector_USB' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 J2",
+                    "pos": {
+                        "x": 162.56,
+                        "y": 70.358
+                    },
+                    "uuid": "666719c5-d201-4647-aabd-1741888c2b94"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'R_0603_1608Metric_Pad0.98x0.95mm_HandSolder' 与库 'Resistor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 R6",
+                    "pos": {
+                        "x": 156.718,
+                        "y": 61.468
+                    },
+                    "uuid": "a3042e38-55e7-4c46-b3c8-9d65b22c5b57"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'C_0603_1608Metric_Pad1.08x0.95mm_HandSolder' 与库 'Capacitor_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 C1",
+                    "pos": {
+                        "x": 156.464,
+                        "y": 82.804
+                    },
+                    "uuid": "ca2fb8bf-9eb8-4f3c-9712-e4f9c778cdff"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<connectivity-comparison board="LNA915" source_revision="6166455ade2685559d2472e8ec8e178f5279bd14" method="Legacy SCH wire geometry and cached symbol pins compared to PCB pad net assignments">
+  <matched-net pcb_name="GND">
+    <pin ref="C10" number="1" name="~" sch_x="5500" sch_y="3650" />
+    <pin ref="C11" number="1" name="~" sch_x="7000" sch_y="4150" />
+    <pin ref="C3" number="1" name="~" sch_x="3100" sch_y="2750" />
+    <pin ref="C4" number="1" name="~" sch_x="8700" sch_y="4050" />
+    <pin ref="C9" number="2" name="~" sch_x="9000" sch_y="2850" />
+    <pin ref="D1" number="1" name="A1" sch_x="9750" sch_y="3650" />
+    <pin ref="D2" number="1" name="A1" sch_x="2200" sch_y="4300" />
+    <pin ref="D4" number="1" name="K" sch_x="9300" sch_y="5700" />
+    <pin ref="P1" number="2" name="SHIELD" sch_x="10050" sch_y="3450" />
+    <pin ref="P1" number="4" name="SHIELD" sch_x="1300" sch_y="4100" />
+    <pin ref="U1" number="5" name="GND" sch_x="4400" sch_y="3150" />
+    <pin ref="U1" number="7" name="GND" sch_x="4000" sch_y="2850" />
+    <pin ref="U2" number="5" name="GND" sch_x="7800" sch_y="3350" />
+    <pin ref="U2" number="7" name="GND" sch_x="8200" sch_y="3650" />
+    <pin ref="U3" number="7" name="GND" sch_x="6250" sch_y="2550" />
+    <pin ref="U4" number="2" name="GND" sch_x="2800" sch_y="4450" />
+    <pin ref="U4" number="3" name="GND" sch_x="3000" sch_y="4450" />
+    <pin ref="U4" number="5" name="GND" sch_x="2800" sch_y="3350" />
+  </matched-net>
+  <matched-net pcb_name="Net-(C1-Pad1)">
+    <pin ref="C1" number="1" name="~" sch_x="3100" sch_y="3250" />
+    <pin ref="U4" number="4" name="OUT" sch_x="3000" sch_y="3350" />
+  </matched-net>
+  <matched-net pcb_name="Net-(C1-Pad2)">
+    <pin ref="C1" number="2" name="~" sch_x="3400" sch_y="3250" />
+    <pin ref="U1" number="3" name="RFC" sch_x="3600" sch_y="3250" />
+  </matched-net>
+  <matched-net pcb_name="Net-(C10-Pad2)">
+    <pin ref="C10" number="2" name="~" sch_x="5500" sch_y="3350" />
+    <pin ref="L3" number="2" name="2" sch_x="5400" sch_y="3150" />
+    <pin ref="U3" number="2" name="BIAS" sch_x="5600" sch_y="3150" />
+  </matched-net>
+  <matched-net pcb_name="Net-(C2-Pad1)">
+    <pin ref="C2" number="1" name="~" sch_x="9100" sch_y="3250" />
+    <pin ref="C9" number="1" name="~" sch_x="9000" sch_y="3150" />
+    <pin ref="U2" number="3" name="RFC" sch_x="8600" sch_y="3250" />
+  </matched-net>
+  <matched-net pcb_name="Net-(C2-Pad2)">
+    <pin ref="C2" number="2" name="~" sch_x="9400" sch_y="3250" />
+    <pin ref="D1" number="2" name="A2" sch_x="9750" sch_y="3350" />
+    <pin ref="L1" number="1" name="1" sch_x="9650" sch_y="3150" />
+    <pin ref="P1" number="1" name="RF" sch_x="9850" sch_y="3250" />
+  </matched-net>
+  <matched-net pcb_name="Net-(C5-Pad1)">
+    <pin ref="C5" number="1" name="~" sch_x="1800" sch_y="3900" />
+    <pin ref="L2" number="1" name="1" sch_x="1700" sch_y="3800" />
+    <pin ref="P1" number="3" name="RF" sch_x="1500" sch_y="3900" />
+  </matched-net>
+  <matched-net pcb_name="Net-(C5-Pad2)">
+    <pin ref="C5" number="2" name="~" sch_x="2100" sch_y="3900" />
+    <pin ref="D2" number="2" name="A2" sch_x="2200" sch_y="4000" />
+    <pin ref="U4" number="1" name="IN" sch_x="2300" sch_y="3900" />
+  </matched-net>
+  <matched-net pcb_name="Net-(C6-Pad1)">
+    <pin ref="C6" number="1" name="~" sch_x="7200" sch_y="3250" />
+    <pin ref="L4" number="2" name="2" sch_x="7000" sch_y="3350" />
+    <pin ref="U3" number="4" name="RFOUT" sch_x="6900" sch_y="3250" />
+  </matched-net>
+  <matched-net pcb_name="Net-(C6-Pad2)">
+    <pin ref="C6" number="2" name="~" sch_x="7500" sch_y="3250" />
+    <pin ref="U2" number="4" name="RF1" sch_x="7800" sch_y="3250" />
+  </matched-net>
+  <matched-net pcb_name="Net-(C7-Pad1)">
+    <pin ref="C7" number="1" name="~" sch_x="6050" sch_y="1900" />
+    <pin ref="U1" number="6" name="RF2" sch_x="4400" sch_y="3050" />
+  </matched-net>
+  <matched-net pcb_name="Net-(C7-Pad2)">
+    <pin ref="C7" number="2" name="~" sch_x="6350" sch_y="1900" />
+    <pin ref="U2" number="6" name="RF2" sch_x="7800" sch_y="3450" />
+  </matched-net>
+  <matched-net pcb_name="Net-(C8-Pad1)">
+    <pin ref="C8" number="1" name="~" sch_x="4600" sch_y="3250" />
+    <pin ref="U1" number="4" name="RF1" sch_x="4400" sch_y="3250" />
+  </matched-net>
+  <matched-net pcb_name="Net-(C8-Pad2)">
+    <pin ref="C8" number="2" name="~" sch_x="4900" sch_y="3250" />
+    <pin ref="L3" number="1" name="1" sch_x="5100" sch_y="3150" />
+    <pin ref="U3" number="3" name="RFIN" sch_x="5600" sch_y="3250" />
+  </matched-net>
+  <matched-net pcb_name="Net-(D4-Pad2)">
+    <pin ref="D4" number="2" name="A" sch_x="9300" sch_y="5400" />
+    <pin ref="R2" number="2" name="~" sch_x="9300" sch_y="5300" />
+  </matched-net>
+  <matched-net pcb_name="Net-(R1-Pad2)">
+    <pin ref="R1" number="2" name="~" sch_x="7000" sch_y="2950" />
+    <pin ref="U3" number="6" name="ADJ" sch_x="6900" sch_y="3050" />
+  </matched-net>
+  <matched-net pcb_name="VCC">
+    <pin ref="C11" number="2" name="~" sch_x="7000" sch_y="3850" />
+    <pin ref="C3" number="2" name="~" sch_x="3400" sch_y="2750" />
+    <pin ref="C4" number="2" name="~" sch_x="8700" sch_y="3750" />
+    <pin ref="L1" number="2" name="2" sch_x="9650" sch_y="2850" />
+    <pin ref="L2" number="2" name="2" sch_x="1700" sch_y="3500" />
+    <pin ref="L4" number="1" name="1" sch_x="7000" sch_y="3650" />
+    <pin ref="R1" number="1" name="~" sch_x="7000" sch_y="2650" />
+    <pin ref="R2" number="1" name="~" sch_x="9300" sch_y="5000" />
+    <pin ref="U1" number="1" name="VSEL" sch_x="3600" sch_y="3050" />
+    <pin ref="U1" number="2" name="VDD" sch_x="3600" sch_y="3150" />
+    <pin ref="U2" number="1" name="VSEL" sch_x="8600" sch_y="3450" />
+    <pin ref="U2" number="2" name="VDD" sch_x="8600" sch_y="3350" />
+    <pin ref="U3" number="1" name="VCC" sch_x="5600" sch_y="3050" />
+    <pin ref="U3" number="5" name="VCTRL" sch_x="6900" sch_y="3150" />
+  </matched-net>
+</connectivity-comparison>
